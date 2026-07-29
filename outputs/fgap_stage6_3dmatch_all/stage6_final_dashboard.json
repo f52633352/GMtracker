@@ -1,0 +1,290 @@
+{
+  "command": "python experiments\\fgap_stage6\\run_stage6_3dmatch_all.py --search_roots D:\\coding\\C . data datasets external --max_pairs 10 --max_points 256 --methods full_matching random_topk affinity_topk sensitivity_topk --k_values 1 2 3 --probe_budget_values 4 8 --use_budgeted_sensitivity --probe_budget_nodes 8 --output_dir outputs\\fgap_stage6_3dmatch_all",
+  "status": "ok",
+  "actual_3dmatch_data_used": true,
+  "original_gmtracker_source_files_modified": false,
+  "num_scenes_detected": 8,
+  "pairs_evaluated": 10,
+  "feature_modes": [
+    "descriptor_official_3dmatch"
+  ],
+  "methods": [
+    "full_matching",
+    "random_topk",
+    "affinity_topk",
+    "sensitivity_topk"
+  ],
+  "has_gt": true,
+  "descriptors_features_exist": true,
+  "gt_transforms_correspondences_exist": true,
+  "candidate_reduction_range": [
+    0.9861953735351563,
+    0.9892471313476563
+  ],
+  "has_nan_or_inf": false,
+  "stage6a_audit": {
+    "label": "controlled 3DMatch-mini audit, not full 3DMatch benchmark",
+    "search_roots_requested": [
+      "D:\\coding\\C",
+      ".",
+      "data",
+      "datasets",
+      "external"
+    ],
+    "search_roots_resolved": [
+      "D:\\coding\\C",
+      "D:\\coding\\C\\GMTracker",
+      "D:\\coding\\C\\GMTracker\\data",
+      "D:\\coding\\C\\GMTracker\\external"
+    ],
+    "detected_3dmatch_roots": [
+      "D:\\coding\\C\\3DMatch",
+      "D:\\coding\\C\\3DMatch\\7-scenes-redkitchen",
+      "D:\\coding\\C\\3DMatch\\7-scenes-redkitchen-evaluation",
+      "D:\\coding\\C\\3DMatch\\7-scenes-redkitchen\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch\\metadata",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_at-home_at_scan1_2013_jan_1",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_at-home_at_scan1_2013_jan_1-evaluation",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_at-home_at_scan1_2013_jan_1\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_md-home_md_scan9_2012_sep_30",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_md-home_md_scan9_2012_sep_30-evaluation",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_md-home_md_scan9_2012_sep_30\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_uc-scan3",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_uc-scan3-evaluation",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_uc-scan3\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel1",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel1-evaluation",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel1\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel3",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel3-evaluation",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel3\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_76_studyroom-76-1studyroom2",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_76_studyroom-76-1studyroom2-evaluation",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_76_studyroom-76-1studyroom2\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika-evaluation",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika\\3dmatch-registration-results",
+      "D:\\coding\\C\\3DMatch_raw",
+      "D:\\coding\\C\\3DMatch_raw\\downloads",
+      "D:\\coding\\C\\3DMatch_raw\\extracted",
+      "D:\\coding\\C\\3dmatch_registration",
+      "D:\\coding\\C\\3dmatch_registration\\descriptors",
+      "D:\\coding\\C\\3dmatch_registration\\fragments",
+      "D:\\coding\\C\\3dmatch_registration\\gt_transforms",
+      "D:\\coding\\C\\3dmatch_registration\\keypoints",
+      "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all",
+      "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6a_audit",
+      "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs",
+      "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks",
+      "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6c_matching",
+      "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6d_ablation",
+      "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6e_registration",
+      "D:\\coding\\C\\scannet_subset_image_matching\\descriptors",
+      "D:\\coding\\C\\scannet_subset_image_matching\\keypoints"
+    ],
+    "scene_folders": [
+      "D:\\coding\\C\\3DMatch\\7-scenes-redkitchen",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_at-home_at_scan1_2013_jan_1",
+      "D:\\coding\\C\\3DMatch\\sun3d-home_md-home_md_scan9_2012_sep_30",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_uc-scan3",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel1",
+      "D:\\coding\\C\\3DMatch\\sun3d-hotel_umd-maryland_hotel3",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_76_studyroom-76-1studyroom2",
+      "D:\\coding\\C\\3DMatch\\sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika"
+    ],
+    "num_scene_folders": 8,
+    "num_ply_fragments": 433,
+    "example_scene_structure": {
+      "scene": "D:\\coding\\C\\3DMatch\\7-scenes-redkitchen",
+      "directories": [
+        "3dmatch-registration-results"
+      ],
+      "files": [
+        "cloud_bin_0.desc.3dmatch.bin",
+        "cloud_bin_0.keypts.bin",
+        "cloud_bin_0.ply",
+        "cloud_bin_0.tdf.bin",
+        "cloud_bin_1.desc.3dmatch.bin",
+        "cloud_bin_1.keypts.bin",
+        "cloud_bin_1.ply",
+        "cloud_bin_1.tdf.bin",
+        "cloud_bin_10.desc.3dmatch.bin",
+        "cloud_bin_10.keypts.bin",
+        "cloud_bin_10.ply",
+        "cloud_bin_10.tdf.bin",
+        "cloud_bin_11.desc.3dmatch.bin",
+        "cloud_bin_11.keypts.bin",
+        "cloud_bin_11.ply",
+        "cloud_bin_11.tdf.bin",
+        "cloud_bin_12.desc.3dmatch.bin",
+        "cloud_bin_12.keypts.bin",
+        "cloud_bin_12.ply",
+        "cloud_bin_12.tdf.bin"
+      ]
+    },
+    "has_gt_log_or_gt_info": true,
+    "has_pair_lists_or_manifests": true,
+    "has_feature_files": true,
+    "has_descriptors_or_keypoints": true,
+    "has_gt_transformations": true,
+    "direct_mini_experiment_can_run": true,
+    "feature_extraction_would_be_required": false,
+    "prepared_pair_manifests": [
+      "D:\\coding\\C\\3dmatch_registration\\pairs.jsonl",
+      "D:\\coding\\C\\scannet_subset_image_matching\\pairs.jsonl"
+    ],
+    "recommended_next_stage": "run descriptor-based controlled 3DMatch-mini matching",
+    "counts": {
+      "other": 117545,
+      "features_or_descriptors": 678,
+      "keypoints": 433,
+      "ply_fragment": 433,
+      "gt_log_or_transform_log": 17,
+      "gt_info": 8,
+      "pair_or_manifest": 59
+    }
+  },
+  "stage6b_pairs": {
+    "num_pairs": 10,
+    "load_failures": [
+      {
+        "pair_id": "sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39",
+        "error": "ValueError('non-finite point or descriptor values')"
+      }
+    ]
+  },
+  "stage6c_matching": {
+    "summary_rows": [
+      {
+        "method": "affinity_topk",
+        "k": 2,
+        "probe_budget_nodes": 8,
+        "num_pairs": 10,
+        "candidate_reduction": 0.987945556640625,
+        "correspondence_retention": 0.0632771213592275,
+        "match_accuracy": 0.025012536334554025,
+        "candidate_gt_retention": 0.06628242074927954,
+        "agreement_with_full": 0.15771274424721016,
+        "inlier_ratio": 0.09548970720577886,
+        "runtime_ms": 9.492459986358881,
+        "has_nan": false,
+        "has_inf": false
+      },
+      {
+        "method": "full_matching",
+        "k": 0,
+        "probe_budget_nodes": 8,
+        "num_pairs": 10,
+        "candidate_reduction": 0.0,
+        "correspondence_retention": 1.0,
+        "match_accuracy": 0.023989467862452273,
+        "candidate_gt_retention": 1.0,
+        "agreement_with_full": 1.0,
+        "inlier_ratio": 0.0828125,
+        "runtime_ms": 5.351800005882978,
+        "has_nan": false,
+        "has_inf": false
+      },
+      {
+        "method": "random_topk",
+        "k": 2,
+        "probe_budget_nodes": 8,
+        "num_pairs": 10,
+        "candidate_reduction": 0.9892471313476563,
+        "correspondence_retention": 0.00832040016437648,
+        "match_accuracy": 0.0027054937375400887,
+        "candidate_gt_retention": 0.008645533141210375,
+        "agreement_with_full": 0.001962334278171962,
+        "inlier_ratio": 0.0231454218171505,
+        "runtime_ms": 11.383320030290633,
+        "has_nan": false,
+        "has_inf": false
+      },
+      {
+        "method": "sensitivity_topk",
+        "k": 2,
+        "probe_budget_nodes": 8,
+        "num_pairs": 10,
+        "candidate_reduction": 0.9861953735351563,
+        "correspondence_retention": 0.06832184512453142,
+        "match_accuracy": 0.01775040356526011,
+        "candidate_gt_retention": 0.07300672430355427,
+        "agreement_with_full": 0.12487499233359309,
+        "inlier_ratio": 0.09329134585218471,
+        "runtime_ms": 11.530409986153245,
+        "has_nan": false,
+        "has_inf": false
+      }
+    ],
+    "sens_minus_random_retention": 0.06000144496015494,
+    "sens_minus_random_accuracy": 0.015044909827720023
+  },
+  "stage6d_ablation": {
+    "best_sensitivity_by_retention": {
+      "max_points": 128,
+      "k": 3,
+      "probe_budget_nodes": 4,
+      "method": "sensitivity_topk",
+      "num_pairs": 10,
+      "candidate_reduction": 0.96082763671875,
+      "correspondence_retention": 0.12232370095440086,
+      "match_accuracy": 0.026785714285714284,
+      "candidate_gt_retention": 0.11969111969111969,
+      "agreement_with_full": 0.172437369106443,
+      "inlier_ratio": 0.07560961929816187,
+      "runtime_ms": 3.8781200302764773,
+      "has_nan": false,
+      "has_inf": false
+    },
+    "best_sensitivity_by_accuracy": {
+      "max_points": 128,
+      "k": 3,
+      "probe_budget_nodes": 4,
+      "method": "sensitivity_topk",
+      "num_pairs": 10,
+      "candidate_reduction": 0.96082763671875,
+      "correspondence_retention": 0.12232370095440086,
+      "match_accuracy": 0.026785714285714284,
+      "candidate_gt_retention": 0.11969111969111969,
+      "agreement_with_full": 0.172437369106443,
+      "inlier_ratio": 0.07560961929816187,
+      "runtime_ms": 3.8781200302764773,
+      "has_nan": false,
+      "has_inf": false
+    },
+    "sensitivity_beats_random_retention": true,
+    "sensitivity_beats_random_accuracy": false,
+    "sensitivity_competitive_with_affinity": false,
+    "candidate_reduction_range": [
+      0.9608154296875,
+      0.9941299438476563
+    ],
+    "runtime_sec": 4.104471400030889
+  },
+  "stage6e_registration": {
+    "affinity_topk": {
+      "pairs": 10,
+      "mean_rotation_error_deg": 16.025451395437116,
+      "mean_translation_error_m": 0.36240962186307135,
+      "mean_inlier_ratio": 0.09548970720577886,
+      "registration_recall": 0.4
+    },
+    "full_matching": {
+      "pairs": 10,
+      "mean_rotation_error_deg": 30.587347999145173,
+      "mean_translation_error_m": 0.6913935064819187,
+      "mean_inlier_ratio": 0.0828125,
+      "registration_recall": 0.2
+    },
+    "sensitivity_topk": {
+      "pairs": 10,
+      "mean_rotation_error_deg": 14.332890220966883,
+      "mean_translation_error_m": 0.3701568503522013,
+      "mean_inlier_ratio": 0.09329134585218471,
+      "registration_recall": 0.4
+    }
+  },
+  "runtime_sec": 6.815742400009185,
+  "usable_as_3dmatch_mini_evidence": true,
+  "caveat": "controlled 3DMatch-mini, not full benchmark"
+}

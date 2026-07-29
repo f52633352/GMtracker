@@ -1,0 +1,83 @@
+{
+  "command": "python experiments\\fgap_stage4\\run_stage4e_scannet_descriptor_ablation.py --descriptor_npz_dir outputs\\fgap_stage4d_scannet_descriptor_mini\\descriptor_npz --max_keypoints_values 64 128 --k_values 1 2 3 --probe_budget_values 4 8 --methods full_matching random_topk affinity_topk sensitivity_topk --output_dir outputs\\fgap_stage4e_scannet_descriptor_ablation",
+  "label": "descriptor-based controlled ScanNet-mini ablation",
+  "not_full_scannet_benchmark": true,
+  "descriptor_source": "outputs\\fgap_stage4d_scannet_descriptor_mini\\descriptor_npz",
+  "output_dir": "outputs\\fgap_stage4e_scannet_descriptor_ablation",
+  "num_descriptor_pairs": 15,
+  "num_settings_evaluated": 48,
+  "num_ablation_cells": 12,
+  "methods": [
+    "full_matching",
+    "random_topk",
+    "affinity_topk",
+    "sensitivity_topk"
+  ],
+  "max_keypoints_values": [
+    64,
+    128
+  ],
+  "k_values": [
+    1,
+    2,
+    3
+  ],
+  "probe_budget_values": [
+    4,
+    8
+  ],
+  "feature_modes": [
+    "descriptor"
+  ],
+  "has_nan": false,
+  "has_inf": false,
+  "nan_count": 0,
+  "inf_count": 0,
+  "best_sensitivity_by_match_retention": {
+    "max_keypoints": 64,
+    "k": 3,
+    "probe_budget_nodes": 4,
+    "method": "sensitivity_topk",
+    "num_pairs": 15,
+    "candidate_reduction": 0.9278483072916667,
+    "match_retention": 0.44734977324263037,
+    "match_accuracy": 0.13357426303854875,
+    "agreement_with_full": 0.3604480461861534,
+    "candidate_gt_retention": 0.4661016949152542,
+    "runtime_ms": 1.5466733525196712,
+    "has_nan": false,
+    "has_inf": false
+  },
+  "best_sensitivity_by_match_accuracy": {
+    "max_keypoints": 64,
+    "k": 1,
+    "probe_budget_nodes": 4,
+    "method": "sensitivity_topk",
+    "num_pairs": 15,
+    "candidate_reduction": 0.9732421875,
+    "match_retention": 0.29308390022675734,
+    "match_accuracy": 0.22243480725623582,
+    "agreement_with_full": 0.35223863660870575,
+    "candidate_gt_retention": 0.2966101694915254,
+    "runtime_ms": 1.369739999063313,
+    "has_nan": false,
+    "has_inf": false
+  },
+  "sensitivity_consistently_beats_random_retention": true,
+  "sensitivity_consistently_beats_random_accuracy": true,
+  "sensitivity_competitive_with_affinity": true,
+  "sensitivity_affinity_retention_wins": 2,
+  "sensitivity_affinity_accuracy_wins": 10,
+  "sensitivity_minus_affinity_retention_range": [
+    -0.02824439092407144,
+    0.007157029478458088
+  ],
+  "sensitivity_minus_affinity_accuracy_range": [
+    -0.08212868480725624,
+    0.10643424036281178
+  ],
+  "load_failures": [],
+  "runtime_sec": 2.391745499917306,
+  "original_gmtracker_source_files_modified": false,
+  "caveat": "descriptor-based controlled ScanNet-mini ablation, not full ScanNet benchmark"
+}

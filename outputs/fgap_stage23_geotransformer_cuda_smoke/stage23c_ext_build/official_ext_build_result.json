@@ -1,0 +1,12 @@
+{
+  "official_ext_build_attempted": false,
+  "official_ext_build_success": false,
+  "geotransformer_ext_import_ready": false,
+  "blockers": [
+    "CUDA_ENV_NOT_READY"
+  ],
+  "setup_py_exists": true,
+  "uses_cuda_extension": true,
+  "documented_build_command": "python setup.py build develop",
+  "expected_module": "geotransformer.ext"
+}

@@ -1,0 +1,38 @@
+# Requirement Inventory
+
+- core_method:  LLM Teacher
+- core_method:  Student importance
+- core_method:  importance vs sensitivity separation
+- core_method:  diffusion-style node forgetting
+- core_method:  edge forgetting
+- core_method:  measured sensitivity
+- core_method:  sensitivity-weighted partition
+- core_method:  local matching / aggregation
+- core_method:  candidate reduction
+- core_method:  fresh metrics from actual retained IDs where applicable
+- metric: MOT17 MOTA
+- metric: MOT17 IDF1
+- metric: MOT17 FP
+- metric: MOT17 FN
+- metric: MOT17 IDs
+- metric: MOT17 Precision
+- metric: MOT17 Recall
+- metric: MOT17 HOTA
+- metric: MOT17 MT
+- metric: MOT17 ML
+- metric: ScanNet AUC@5
+- metric: ScanNet AUC@10
+- metric: ScanNet AUC@20
+- metric: ScanNet P
+- metric: ScanNet MS
+- metric: 3DMatch PIR
+- metric: 3DMatch FMR
+- metric: 3DMatch IR
+- metric: 3DMatch RR
+- metric: 3DMatch RRE
+- metric: 3DMatch RTE
+- reproduction:  original ScanNet/GMatcher track
+- reproduction:  original 3DMatch/GeoTransformer official CUDA track
+- reproduction:  MOT official benchmark if required
+- reproduction:  same-split baseline vs method
+- reproduction:  final locked rerun

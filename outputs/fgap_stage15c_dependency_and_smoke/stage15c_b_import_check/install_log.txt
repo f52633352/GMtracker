@@ -1,0 +1,166 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting einops==0.3.0
+  Using cached einops-0.3.0-py2.py3-none-any.whl.metadata (10 kB)
+Collecting yacs>=0.1.8
+  Using cached yacs-0.1.8-py3-none-any.whl.metadata (639 bytes)
+Collecting kornia==0.4.1
+  Using cached kornia-0.4.1-py2.py3-none-any.whl.metadata (11 kB)
+Collecting pytorch-lightning==1.3.5
+  Using cached pytorch_lightning-1.3.5-py3-none-any.whl.metadata (24 kB)
+Requirement already satisfied: numpy in c:\programdata\anaconda3\lib\site-packages (from kornia==0.4.1) (2.1.3)
+Requirement already satisfied: torch>=1.6.0 in c:\users\fx\appdata\roaming\python\python313\site-packages (from kornia==0.4.1) (2.11.0)
+Collecting future>=0.17.1 (from pytorch-lightning==1.3.5)
+  Using cached future-1.0.0-py3-none-any.whl.metadata (4.0 kB)
+Requirement already satisfied: tqdm>=4.41.0 in c:\programdata\anaconda3\lib\site-packages (from pytorch-lightning==1.3.5) (4.67.1)
+Collecting PyYAML<=5.4.1,>=5.1 (from pytorch-lightning==1.3.5)
+  Using cached PyYAML-5.4.1.tar.gz (175 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\wheel\bdist_wheel.py:4: FutureWarning: The 'wheel' package is no longer the canonical location of the 'bdist_wheel' command, and will be removed in a future release. Please update to setuptools v70.1 or later which contains an integrated version of this command.
+    warn(
+  C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib3\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib3\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib3\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\ProgramData\anaconda3\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\ProgramData\anaconda3\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\ProgramData\anaconda3\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\build_meta.py", line 333, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 271, in <module>
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\__init__.py", line 117, in setup
+      return distutils.core.setup(**attrs)  # type: ignore[return-value]
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1000, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\dist.py", line 1107, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1019, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 542, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 580, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\command\sdist.py", line 110, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\fx\AppData\Local\Temp\pip-build-env-aff8hs5x\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 201, in get_source_files
+  AttributeError: 'build_ext' object has no attribute 'cython_sources'
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: subprocess-exited-with-error
+
+Getting requirements to build wheel did not run successfully.
+exit code: 1
+
+See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
+
+
+===== COMPATIBILITY OVERRIDE RETRY =====
+Defaulting to user installation because normal site-packages is not writeable
+Collecting einops==0.3.0
+  Using cached einops-0.3.0-py2.py3-none-any.whl.metadata (10 kB)
+Collecting yacs>=0.1.8
+  Using cached yacs-0.1.8-py3-none-any.whl.metadata (639 bytes)
+Collecting kornia==0.4.1
+  Using cached kornia-0.4.1-py2.py3-none-any.whl.metadata (11 kB)
+Collecting pytorch-lightning
+  Downloading pytorch_lightning-2.6.5-py3-none-any.whl.metadata (21 kB)
+Requirement already satisfied: numpy in c:\programdata\anaconda3\lib\site-packages (from kornia==0.4.1) (2.1.3)
+Requirement already satisfied: torch>=1.6.0 in c:\users\fx\appdata\roaming\python\python313\site-packages (from kornia==0.4.1) (2.11.0)
+Requirement already satisfied: PyYAML in c:\programdata\anaconda3\lib\site-packages (from yacs>=0.1.8) (6.0.2)
+Requirement already satisfied: tqdm>=4.57.0 in c:\programdata\anaconda3\lib\site-packages (from pytorch-lightning) (4.67.1)
+Requirement already satisfied: fsspec>=2022.5.0 in c:\programdata\anaconda3\lib\site-packages (from fsspec[http]>=2022.5.0->pytorch-lightning) (2025.3.2)
+Collecting torchmetrics>0.7.0 (from pytorch-lightning)
+  Downloading torchmetrics-1.9.0-py3-none-any.whl.metadata (23 kB)
+Requirement already satisfied: packaging>=23.0 in c:\programdata\anaconda3\lib\site-packages (from pytorch-lightning) (24.2)
+Requirement already satisfied: typing-extensions>4.5.0 in c:\users\fx\appdata\roaming\python\python313\site-packages (from pytorch-lightning) (4.15.0)
+Collecting lightning-utilities>=0.10.0 (from pytorch-lightning)
+  Downloading lightning_utilities-0.15.3-py3-none-any.whl.metadata (5.5 kB)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in c:\programdata\anaconda3\lib\site-packages (from fsspec[http]>=2022.5.0->pytorch-lightning) (3.11.10)
+Requirement already satisfied: aiohappyeyeballs>=2.3.0 in c:\programdata\anaconda3\lib\site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (2.4.4)
+Requirement already satisfied: aiosignal>=1.1.2 in c:\programdata\anaconda3\lib\site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (1.2.0)
+Requirement already satisfied: attrs>=17.3.0 in c:\programdata\anaconda3\lib\site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (24.3.0)
+Requirement already satisfied: frozenlist>=1.1.1 in c:\programdata\anaconda3\lib\site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (1.5.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in c:\programdata\anaconda3\lib\site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (6.1.0)
+Requirement already satisfied: propcache>=0.2.0 in c:\programdata\anaconda3\lib\site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (0.3.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in c:\programdata\anaconda3\lib\site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (1.18.0)
+Requirement already satisfied: idna>=2.0 in c:\programdata\anaconda3\lib\site-packages (from yarl<2.0,>=1.17.0->aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]>=2022.5.0->pytorch-lightning) (3.7)
+Requirement already satisfied: filelock in c:\programdata\anaconda3\lib\site-packages (from torch>=1.6.0->kornia==0.4.1) (3.17.0)
+Requirement already satisfied: setuptools<82 in c:\programdata\anaconda3\lib\site-packages (from torch>=1.6.0->kornia==0.4.1) (72.1.0)
+Requirement already satisfied: sympy>=1.13.3 in c:\programdata\anaconda3\lib\site-packages (from torch>=1.6.0->kornia==0.4.1) (1.13.3)
+Requirement already satisfied: networkx>=2.5.1 in c:\programdata\anaconda3\lib\site-packages (from torch>=1.6.0->kornia==0.4.1) (3.4.2)
+Requirement already satisfied: jinja2 in c:\programdata\anaconda3\lib\site-packages (from torch>=1.6.0->kornia==0.4.1) (3.1.6)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in c:\programdata\anaconda3\lib\site-packages (from sympy>=1.13.3->torch>=1.6.0->kornia==0.4.1) (1.3.0)
+Requirement already satisfied: colorama in c:\programdata\anaconda3\lib\site-packages (from tqdm>=4.57.0->pytorch-lightning) (0.4.6)
+Requirement already satisfied: MarkupSafe>=2.0 in c:\programdata\anaconda3\lib\site-packages (from jinja2->torch>=1.6.0->kornia==0.4.1) (3.0.2)
+Downloading einops-0.3.0-py2.py3-none-any.whl (25 kB)
+Downloading kornia-0.4.1-py2.py3-none-any.whl (225 kB)
+Downloading yacs-0.1.8-py3-none-any.whl (14 kB)
+Downloading pytorch_lightning-2.6.5-py3-none-any.whl (852 kB)
+   --------------------------------------- 852.4/852.4 kB 12.6 MB/s eta 0:00:00
+Downloading lightning_utilities-0.15.3-py3-none-any.whl (31 kB)
+Downloading torchmetrics-1.9.0-py3-none-any.whl (983 kB)
+   --------------------------------------- 983.4/983.4 kB 27.7 MB/s eta 0:00:00
+Installing collected packages: einops, yacs, lightning-utilities, torchmetrics, kornia, pytorch-lightning
+
+Successfully installed einops-0.3.0 kornia-0.4.1 lightning-utilities-0.15.3 pytorch-lightning-2.6.5 torchmetrics-1.9.0 yacs-0.1.8

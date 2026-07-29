@@ -1,0 +1,2 @@
+pair_set,directly_comparable,reason,superglue_AUC@5,superglue_AUC@10,superglue_AUC@20,superglue_P,superglue_MS,fapmatcher_sg_AUC@5,fapmatcher_sg_AUC@10,fapmatcher_sg_AUC@20,fapmatcher_sg_P,fapmatcher_sg_MS
+selected_3pair_superglue_smoke_vs_stage11d_heldout6,False,SuperGlue smoke uses selected 3 tune pairs; Stage 11D metrics are held-out 6 pairs.,17.483098637825282,25.408215985579307,29.370774659456316,48.074231177094376,12.760416666666666,23.606352857116484,36.803176428558245,59.28133286394532,98.70064967516242,25.651041666666668

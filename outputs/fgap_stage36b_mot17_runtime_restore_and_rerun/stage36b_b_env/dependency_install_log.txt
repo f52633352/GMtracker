@@ -1,0 +1,38 @@
+free_disk_bytes=668766281728
+
+estimated_package_size_risk=torch_cpu_wheel_can_exceed_200MB
+
+local_temp_dir=C:\code\C\GMTracker\outputs\fgap_stage36b_mot17_runtime_restore_and_rerun\stage36b_tmp
+
+$ python -m pip --version
+pip 26.1.2 from C:\code\C\GMTracker\.venv_mot17_stage36b\Lib\site-packages\pip (python 3.12)
+
+
+
+$ C:\code\C\GMTracker\.venv_mot17_stage36b\Scripts\python.exe -m pip install --upgrade pip
+Requirement already satisfied: pip in .\.venv_mot17_stage36b\Lib\site-packages (26.1.2)
+
+
+$ C:\code\C\GMTracker\.venv_mot17_stage36b\Scripts\python.exe -m pip install numpy pandas scipy motmetrics
+Requirement already satisfied: numpy in .\.venv_mot17_stage36b\Lib\site-packages (2.5.0)
+Requirement already satisfied: pandas in .\.venv_mot17_stage36b\Lib\site-packages (3.0.3)
+Requirement already satisfied: scipy in .\.venv_mot17_stage36b\Lib\site-packages (1.18.0)
+Requirement already satisfied: motmetrics in .\.venv_mot17_stage36b\Lib\site-packages (1.4.0)
+Requirement already satisfied: python-dateutil>=2.8.2 in .\.venv_mot17_stage36b\Lib\site-packages (from pandas) (2.9.0.post0)
+Requirement already satisfied: tzdata in .\.venv_mot17_stage36b\Lib\site-packages (from pandas) (2026.2)
+Requirement already satisfied: xmltodict>=0.12.0 in .\.venv_mot17_stage36b\Lib\site-packages (from motmetrics) (1.0.4)
+Requirement already satisfied: six>=1.5 in .\.venv_mot17_stage36b\Lib\site-packages (from python-dateutil>=2.8.2->pandas) (1.17.0)
+
+
+$ C:\code\C\GMTracker\.venv_mot17_stage36b\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+Looking in indexes: https://download.pytorch.org/whl/cpu
+Requirement already satisfied: torch in .\.venv_mot17_stage36b\Lib\site-packages (2.12.1+cpu)
+Requirement already satisfied: filelock in .\.venv_mot17_stage36b\Lib\site-packages (from torch) (3.29.0)
+Requirement already satisfied: typing-extensions>=4.10.0 in .\.venv_mot17_stage36b\Lib\site-packages (from torch) (4.15.0)
+Requirement already satisfied: setuptools<82 in .\.venv_mot17_stage36b\Lib\site-packages (from torch) (70.2.0)
+Requirement already satisfied: sympy>=1.13.3 in .\.venv_mot17_stage36b\Lib\site-packages (from torch) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in .\.venv_mot17_stage36b\Lib\site-packages (from torch) (3.6.1)
+Requirement already satisfied: jinja2 in .\.venv_mot17_stage36b\Lib\site-packages (from torch) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in .\.venv_mot17_stage36b\Lib\site-packages (from torch) (2026.4.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in .\.venv_mot17_stage36b\Lib\site-packages (from sympy>=1.13.3->torch) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in .\.venv_mot17_stage36b\Lib\site-packages (from jinja2->torch) (3.0.3)

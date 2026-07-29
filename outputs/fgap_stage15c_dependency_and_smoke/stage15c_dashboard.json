@@ -1,0 +1,62 @@
+{
+  "protected_source_diff": "CLEAN",
+  "dependencies_installed": true,
+  "install_result": {
+    "install_attempted": true,
+    "install_success": true,
+    "returncode": 0,
+    "missing_before": [
+      "einops",
+      "yacs",
+      "kornia",
+      "pytorch_lightning"
+    ],
+    "command": "C:\\ProgramData\\anaconda3\\python.exe -m pip install einops==0.3.0 yacs>=0.1.8 kornia==0.4.1 pytorch-lightning==1.3.5",
+    "compatible_override_used": true,
+    "compatible_override_command": "C:\\ProgramData\\anaconda3\\python.exe -m pip install einops==0.3.0 yacs>=0.1.8 kornia==0.4.1 pytorch-lightning"
+  },
+  "import_check_pass": true,
+  "loftr_checkpoint_available": true,
+  "loftr_smoke_run": true,
+  "loftr_auc5": 0.0,
+  "loftr_auc10": 0.0,
+  "loftr_auc20": 0.0,
+  "loftr_P": 33.33333333333333,
+  "loftr_MS": 33.33333333333333,
+  "quadtree_checkpoint_available": true,
+  "quadtree_smoke_run": false,
+  "quadtree_auc5": "NA",
+  "quadtree_auc10": "NA",
+  "quadtree_auc20": "NA",
+  "quadtree_P": "NA",
+  "quadtree_MS": "NA",
+  "superglue_smoke_metrics": {
+    "num_pairs": 3,
+    "AUC@5": 17.483098637825282,
+    "AUC@10": 25.408215985579307,
+    "AUC@20": 29.370774659456316,
+    "P": 48.074231177094376,
+    "MS": 12.760416666666666,
+    "method": "SuperGlue baseline"
+  },
+  "fapmatcher_sg_same_pair_metrics_available": true,
+  "fapmatcher_sg_same_pair_metrics": {
+    "num_pairs": 3,
+    "AUC@5": 0.0,
+    "AUC@10": 34.963686133999985,
+    "AUC@20": 50.815176400333314,
+    "P": 71.47826086956522,
+    "MS": 19.791666666666664,
+    "method": "FAPMatcher-SG Anchor-Preserving same3",
+    "Cand.Red.Full": 0.9920857747395834,
+    "Cand.Red.SGMatch": -2.7921809826793917,
+    "Cand.Red.Expanded": 0.5438252776002797,
+    "mean_anchors": 0.0,
+    "mean_retained_candidates": 129.66666666666666
+  },
+  "same_pair_comparison_available": true,
+  "next_recommended_action": "Resolve blockers, then rerun Stage 15C.",
+  "blockers": [
+    "BLOCKED_RUNTIME_ERROR:ModuleNotFoundError:No module named 'timm'"
+  ]
+}

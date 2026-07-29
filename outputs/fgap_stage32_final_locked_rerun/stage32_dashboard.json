@@ -1,0 +1,20 @@
+{
+  "protected_source_diff": "CLEAN",
+  "llm_api_called": false,
+  "cuda_attempted": false,
+  "mot_rerun_status": "MOT_RERUN_NOT_AVAILABLE",
+  "scannet_rerun_status": "SCANNET_RERUN_NOT_AVAILABLE",
+  "threedmatch_rerun_status": "THREEDMATCH_RERUN_SUCCESS",
+  "metric_diff_passed": true,
+  "metric_mismatch_count": 0,
+  "official_claims_preserved_as_not_allowed": true,
+  "cpu_smoke_label_preserved": true,
+  "controlled_subset_label_preserved": true,
+  "external_baseline_label_preserved": true,
+  "final_reproducibility_status": "PARTIAL_LOCKED_RERUN_PASS",
+  "blockers": [
+    "MOT_LOCKED_RERUN_COMMAND_NOT_AVAILABLE",
+    "SCANNET_LOCKED_RERUN_COMMAND_NOT_AVAILABLE"
+  ],
+  "recommended_next_action": "Start paper experiment-section revision using Stage 30/31 ledger and Stage 32 3DMatch locked rerun; complete concrete MOT/ScanNet rerun commands only if full locked rerun is required."
+}

@@ -1,0 +1,19 @@
+{
+  "protected_source_diff": "CLEAN",
+  "mot17_status": "CONTROLLED_SUBSET_REPRODUCED",
+  "scannet_status": "AVAILABLE_EXTERNAL_BASELINE",
+  "threedmatch_status": "MINI_PROXY_ONLY",
+  "mot17_baseline_reproduced": false,
+  "scannet_baseline_reproduced": false,
+  "threedmatch_baseline_reproduced": false,
+  "mot17_full_fapmatcher_available": false,
+  "scannet_full_fapmatcher_available": true,
+  "threedmatch_full_fapmatcher_available": false,
+  "metrics_aligned_mot17": true,
+  "metrics_aligned_scannet": true,
+  "metrics_aligned_3dmatch": true,
+  "can_claim_reproduced_and_improved_mot17": false,
+  "can_claim_reproduced_and_improved_scannet": false,
+  "can_claim_reproduced_and_improved_3dmatch": false,
+  "recommended_next_action": "Reproduce original dataset-specific baselines/checkpoints for ScanNet and 3DMatch before claiming original-paper-level improvements; use current MOT17 and ScanNet results only as controlled/external-baseline subset evidence."
+}

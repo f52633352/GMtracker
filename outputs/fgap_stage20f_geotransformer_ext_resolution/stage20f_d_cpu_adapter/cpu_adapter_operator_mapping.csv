@@ -1,0 +1,4 @@
+operator,adapter,patched
+grid_subsampling,numpy voxel mean,
+radius_neighbors,sklearn.neighbors.NearestNeighbors radius query,
+torch.Tensor.cuda,no-op for CPU smoke only,True

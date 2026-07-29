@@ -1,0 +1,16 @@
+pair_id,keypoints0_min_x,keypoints0_max_x,keypoints0_min_y,keypoints0_max_y,keypoints1_min_x,keypoints1_max_x,keypoints1_min_y,keypoints1_max_y,coordinate_range_inferred
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,68.0,623.0,13.0,465.0,11.0,617.0,26.0,460.0,resized_640x480_like
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,55.0,622.0,311.0,467.0,197.0,611.0,17.0,466.0,resized_640x480_like
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,28.0,616.0,12.0,457.0,8.0,619.0,24.0,463.0,resized_640x480_like
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,15.0,530.0,51.0,465.0,14.0,622.0,15.0,464.0,resized_640x480_like
+scene0726_00_frame-000135_scene0726_00_frame-000210_matches,29.0,562.0,43.0,459.0,39.0,618.0,12.0,467.0,resized_640x480_like
+scene0737_00_frame-000930_scene0737_00_frame-001095_matches,14.0,625.0,10.0,455.0,66.0,570.0,12.0,382.0,resized_640x480_like
+scene0738_00_frame-000885_scene0738_00_frame-001065_matches,23.0,630.0,29.0,456.0,73.0,618.0,27.0,462.0,resized_640x480_like
+scene0743_00_frame-000000_scene0743_00_frame-001275_matches,18.0,598.0,16.0,465.0,23.0,623.0,14.0,465.0,resized_640x480_like
+scene0744_00_frame-000585_scene0744_00_frame-002310_matches,19.0,624.0,19.0,452.0,16.0,620.0,21.0,467.0,resized_640x480_like
+scene0747_00_frame-000000_scene0747_00_frame-001530_matches,12.0,620.0,11.0,466.0,18.0,616.0,8.0,462.0,resized_640x480_like
+scene0752_00_frame-000075_scene0752_00_frame-001440_matches,13.0,626.0,12.0,468.0,14.0,624.0,17.0,458.0,resized_640x480_like
+scene0755_00_frame-000120_scene0755_00_frame-002055_matches,20.0,613.0,18.0,458.0,45.0,620.0,10.0,466.0,resized_640x480_like
+scene0758_00_frame-000165_scene0758_00_frame-000510_matches,37.0,620.0,19.0,465.0,16.0,612.0,17.0,462.0,resized_640x480_like
+scene0768_00_frame-001095_scene0768_00_frame-003435_matches,70.0,615.0,8.0,446.0,107.0,537.0,22.0,359.0,resized_640x480_like
+scene0806_00_frame-000225_scene0806_00_frame-001095_matches,17.0,624.0,10.0,469.0,8.0,623.0,8.0,434.0,resized_640x480_like

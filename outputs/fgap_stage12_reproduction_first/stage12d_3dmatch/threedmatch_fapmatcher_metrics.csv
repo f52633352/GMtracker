@@ -1,0 +1,2 @@
+method,result_type,num_pairs,PIR,PIR_proxy,FMR,IR,RR,RRE,RTE,CandidateReduction,Retention,metric_status,metric_notes
+FAPMatcher 3DMatch-mini proxy,MINI_PROXY_ONLY,10.0,NA,0.01167667112527939,0.0,0.013066576660041972,0.4,14.332890220966883,0.3701568503522013,0.9861953735351563,0.06832184512453142,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"

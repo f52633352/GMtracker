@@ -1,0 +1,5 @@
+task,lota,reason
+MOT17,LoTA-B-,controlled-core same-split MOT metrics with candidate reduction; not official
+ScanNet,LoTA-B,"metric-aligned LoFTR external baseline, same split, strong metrics and reduction"
+3DMatch,LoTA-C,"CPU-smoke only, exact PIR missing, candidate reduction and mixed metric gain"
+Overall,LoTA-B/C,good controlled/external evidence with explicit caveats; not LoTA-A

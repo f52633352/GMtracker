@@ -1,0 +1,4 @@
+pair_id,node_id,graph_side,relaxed_l1_shift,nontrivial_shift,diffusion_counterfactual_used
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,0,source,1.0058047337224707e-06,True,True
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,0,source,1.0527128324611112e-07,True,True
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,0,source,7.474573067156598e-07,True,True

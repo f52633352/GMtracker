@@ -1,0 +1,17 @@
+{
+  "protected_source_diff": "CLEAN",
+  "official_cuda_route_status": "OFFICIAL_CUDA_ROUTE_POSSIBLE_WITH_APPROVAL",
+  "cuda_approval_needed": true,
+  "exact_pir_available": false,
+  "pir_proxy_only": true,
+  "llm_prompts_prepared": true,
+  "llm_approval_needed": true,
+  "estimated_llm_cases": 5,
+  "estimated_llm_cost": 0.0175,
+  "recommended_route": "Ask for approval to configure CUDA/toolchain and CUDA torch, then rerun official extension route.",
+  "blockers": [
+    "OFFICIAL_CUDA_ROUTE_POSSIBLE_WITH_APPROVAL",
+    "EXACT_PIR_LABELS_NOT_CONFIRMED",
+    "LLM_APPROVAL_REQUIRED_BEFORE_API_CALL"
+  ]
+}

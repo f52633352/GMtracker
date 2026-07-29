@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Ablation variants and available experimental evidence.}
+\label{tab:ablation_module_map}
+\begin{tabular}{p{3.4cm}p{3.8cm}ccccp{2.2cm}}
+\toprule
+Variant & Evidence configuration & Diffusion & Teacher & Distill & Overlap & Candidate Reduction \\
+\midrule
+Full FAPMatcher & \texttt{final\_fapmatcher\_calibrated} & Yes & Offline & Yes & Yes & 0.4126 \\
+w/o Diffusion Forgetting & Missing exact single-factor run & No & Yes & Yes & Yes & NA \\
+w/o LLM Teacher & \texttt{fgap\_no\_llm} & Yes & No & No & No & 0.3796 \\
+w/o Student Distillation & \texttt{llm\_hybrid} & Yes & Direct & No & No & 0.5295 \\
+w/o Patch Overlap Correction & \texttt{best\_edge\_fusion} & Yes & No & No & No & 0.4238 \\
+Random Pruning & \texttt{random\_topk} & No & No & No & No & task-specific \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：表中数值均来自已有评估输出。``Offline'' 表示 teacher signal 通过 Student Distillation 使用，推理阶段不调用 LLM。w/o Diffusion Forgetting 当前缺少完整方法下仅移除 diffusion forgetting 的严格单因素实验；\texttt{random\_topk} 是随机剪枝 baseline，不等价于完整方法的单模块删除。}
+\end{table}

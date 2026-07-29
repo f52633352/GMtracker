@@ -1,0 +1,12 @@
+source_name,expected_path,exists,status,note
+mot_paper_metrics.csv,outputs\fgap_paper_metric_aligned/mot_paper_metrics.csv,True,present,required paper-aligned file
+scannet_paper_metrics.csv,outputs\fgap_paper_metric_aligned/scannet_paper_metrics.csv,True,present,required paper-aligned file
+threedmatch_paper_metrics.csv,outputs\fgap_paper_metric_aligned/threedmatch_paper_metrics.csv,True,present,required paper-aligned file
+paper_metric_manifest.csv,outputs\fgap_paper_metric_aligned/paper_metric_manifest.csv,True,present,required paper-aligned file
+combined_paper_metric_summary.csv,outputs\fgap_paper_metric_aligned/combined_paper_metric_summary.csv,True,present,required paper-aligned file
+paper_metric_aligned_report.md,outputs\fgap_paper_metric_aligned/paper_metric_aligned_report.md,True,present,required paper-aligned file
+MOT17-04 exact runtime-blocked,outputs\fgap_stage3b_all7_summary\stage3b_all7_report.md,True,partial,MOT17-04 exact/large run remained runtime-blocked or partial in controlled all-seven summary.
+HOTA/MT/ML missing,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,True,partial,Columns exist with NA where controlled evaluator did not emit HOTA/MT/ML.
+full ScanNet benchmark not run,outputs\fgap_paper_metric_aligned\scannet_paper_metrics.csv,True,out_of_scope,Only controlled ScanNet-mini descriptor outputs were used.
+full 3DMatch benchmark not run,outputs\fgap_paper_metric_aligned\threedmatch_paper_metrics.csv,True,out_of_scope,Only controlled 3DMatch-mini outputs were used.
+MOT16/MOT20 not run,outputs,True,out_of_scope,Not part of final scope per instruction; no MOT16/MOT20 experiments were run.

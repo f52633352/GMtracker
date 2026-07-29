@@ -1,0 +1,179 @@
+{
+  "zip_path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage42_server_handoff_package\\GMTracker_3DMatch_server_handoff.zip",
+  "included_file_count": 29,
+  "included_files": [
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__init__.py",
+      "bytes": 86
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/collect_geotransformer_metrics.py",
+      "bytes": 3024
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/export_stage42_server_results.py",
+      "bytes": 2267
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/run_fapmatcher_on_official_outputs_if_available.py",
+      "bytes": 2656
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/run_geotransformer_official_3dmatch_baseline.py",
+      "bytes": 3826
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/run_stage42_server.py",
+      "bytes": 2763
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/server_asset_audit.py",
+      "bytes": 4681
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/server_env_audit.py",
+      "bytes": 5802
+    },
+    {
+      "path": "outputs/fgap_stage41a_metric_coverage_patch/stage41a_e_3dmatch_table/final_3dmatch_metric_complete_table.md",
+      "bytes": 1723
+    },
+    {
+      "path": "outputs/fgap_stage41a_metric_coverage_patch/stage41a_f_missing_metrics/final_missing_metric_reason_table.md",
+      "bytes": 130
+    },
+    {
+      "path": "outputs/fgap_stage42a_official_3dmatch_completion/stage42a_a_audit/official_3dmatch_route_audit.md",
+      "bytes": 558
+    },
+    {
+      "path": "outputs/fgap_stage42a_official_3dmatch_completion/stage42a_d_tables/final_3dmatch_stage42a_official_route_table.md",
+      "bytes": 2274
+    },
+    {
+      "path": "outputs/fgap_stage42a_official_3dmatch_completion/stage42a_dashboard.json",
+      "bytes": 3053
+    },
+    {
+      "path": "outputs/fgap_stage42a_official_3dmatch_completion/stage42a_e_claims/paper_safe_3dmatch_claims.md",
+      "bytes": 436
+    },
+    {
+      "path": "scripts/package_stage42_server_handoff.py",
+      "bytes": 7256
+    },
+    {
+      "path": "server_scripts/00_check_login_node.sh",
+      "bytes": 861
+    },
+    {
+      "path": "server_scripts/01_check_gpu_and_modules.sh",
+      "bytes": 1007
+    },
+    {
+      "path": "server_scripts/02_create_conda_env_geotransformer38.sh",
+      "bytes": 791
+    },
+    {
+      "path": "server_scripts/03_install_geotransformer_and_build_ext.sh",
+      "bytes": 1479
+    },
+    {
+      "path": "server_scripts/04_check_3dmatch_layout.sh",
+      "bytes": 823
+    },
+    {
+      "path": "server_scripts/05_run_official_geotransformer_baseline.sh",
+      "bytes": 1104
+    },
+    {
+      "path": "server_scripts/06_run_fapmatcher_if_baseline_outputs_exist.sh",
+      "bytes": 659
+    },
+    {
+      "path": "server_scripts/07_pack_results_for_windows.sh",
+      "bytes": 768
+    },
+    {
+      "path": "server_scripts/QUICK_START_BEGINNER.md",
+      "bytes": 3592
+    },
+    {
+      "path": "server_scripts/README_SERVER_HANDOFF.md",
+      "bytes": 8463
+    },
+    {
+      "path": "server_scripts/run_stage42b_geotransformer_baseline.sbatch",
+      "bytes": 887
+    },
+    {
+      "path": "handoff_manifest.json",
+      "bytes": "generated"
+    },
+    {
+      "path": "handoff_report.md",
+      "bytes": "generated"
+    },
+    {
+      "path": "protected_source_diff_status.txt",
+      "bytes": "generated"
+    }
+  ],
+  "excluded_files": [
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__pycache__/collect_geotransformer_metrics.cpython-313.pyc",
+      "reason": "excluded_by_policy"
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__pycache__/export_stage42_server_results.cpython-313.pyc",
+      "reason": "excluded_by_policy"
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__pycache__/run_fapmatcher_on_official_outputs_if_available.cpython-313.pyc",
+      "reason": "excluded_by_policy"
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__pycache__/run_geotransformer_official_3dmatch_baseline.cpython-313.pyc",
+      "reason": "excluded_by_policy"
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__pycache__/run_stage42_server.cpython-313.pyc",
+      "reason": "excluded_by_policy"
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__pycache__/server_asset_audit.cpython-313.pyc",
+      "reason": "excluded_by_policy"
+    },
+    {
+      "path": "experiments/fgap_stage42_server_handoff/__pycache__/server_env_audit.cpython-313.pyc",
+      "reason": "excluded_by_policy"
+    }
+  ],
+  "excluded_policy": {
+    "names": [
+      ".git",
+      "__pycache__",
+      "checkpoints",
+      "data",
+      "downloads",
+      "npy",
+      "npytrain_gt",
+      "weights"
+    ],
+    "suffixes": [
+      ".bin",
+      ".ckpt",
+      ".npy",
+      ".npz",
+      ".pkl",
+      ".pt",
+      ".pth"
+    ],
+    "max_file_bytes": 2000000
+  },
+  "protected_source_diff_status": "CLEAN",
+  "notes": [
+    "No datasets, checkpoints, credentials, .git directory, __pycache__, or large binary outputs are included.",
+    "CPU-smoke summaries are included only as context and must not be treated as official 3DMatch."
+  ]
+}

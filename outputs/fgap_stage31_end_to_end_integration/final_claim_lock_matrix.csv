@@ -1,0 +1,13 @@
+claim,classification,locked,source
+FAPMatcher reduces candidate space,SUPPORTED,True,stage30_claim_audit
+FAPMatcher preserves matching/tracking quality,WEAK_SUPPORTED,True,stage30_claim_audit
+FAPMatcher improves matching quality,WEAK_SUPPORTED,True,stage30_claim_audit
+LLM/Student has causal effect,SUPPORTED,True,stage30_claim_audit
+LLM/Student improves metrics,WEAK_SUPPORTED,True,stage30_claim_audit
+Forgetting sensitivity is useful,WEAK_SUPPORTED,True,stage30_claim_audit
+ScanNet metric-aligned improvement is supported,SUPPORTED,True,stage30_claim_audit
+3DMatch CPU-smoke candidate reduction is supported,SUPPORTED,True,stage30_claim_audit
+3DMatch official benchmark is reproduced,NOT_ALLOWED,True,stage30_claim_audit
+Original GMatcher / GeoTransformer official reproduction is achieved,NOT_ALLOWED,True,stage30_claim_audit
+SOTA is achieved,NOT_ALLOWED,True,stage30_claim_audit
+Full benchmark evaluation is complete,NOT_ALLOWED,True,stage30_claim_audit

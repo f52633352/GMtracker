@@ -1,0 +1,2 @@
+sequence,strategy,baseline_MOTA,strategy_MOTA,delta_MOTA,baseline_IDF1,strategy_IDF1,delta_IDF1,baseline_switches,strategy_switches,delta_switches,baseline_misses,strategy_misses,delta_misses
+MOT17-04,adaptive_k_affinity_motion_union,0.8632478632478633,0.862298195631529,-0.0009496676163343043,0.9169638308711157,0.9164544065206317,-0.0005094243504839557,2.0,4.0,2.0,286.0,286.0,0.0

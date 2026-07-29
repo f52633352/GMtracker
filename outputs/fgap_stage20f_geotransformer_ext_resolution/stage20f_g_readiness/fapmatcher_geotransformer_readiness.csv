@@ -1,0 +1,8 @@
+component,ready,notes
+clean_geotransformer_correspondences,True,Requires forward output.
+score_outputs,True,GeoTransformer output should include corr_scores.
+embeddings_or_descriptors,True,Coarse/fine features are available only after forward.
+geometric_graph,True,Collate neighbors available if adapter/extension validates.
+measured_sensitivity_future,True,Requires rerunnable clean/forgotten forward path.
+local_partition_future,True,Requires candidate correspondences and local graph.
+metric_adapter,True,IR/FMR/RR/RRE/RTE require forward outputs; exact PIR unavailable.

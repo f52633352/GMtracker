@@ -1,0 +1,13 @@
+stage,purpose,data_setting,cases_or_frames,best_method,key_accuracy_or_metric,candidate_reduction,invariant_status,repair_status,conclusion,caveat
+Stage 1A GraphPack extraction,Expose original GraphNet internals,synthetic,12,identity_cross_graph debug adapter,0.9722,NA,no NaN/Inf reported,CPU SCS fallback allowed,GraphPack extraction usable,synthetic smoke only
+Stage 1B Forgetting sensitivity,Node perturbation sensitivity,synthetic,NA,mean_mask sensitivity,non-constant sensitivity,NA,clean,NA,Sensitivity signal available,no pruning yet
+Stage 1C Synthetic pruning,Strict pruning vs partitioning,synthetic,96,sensitivity_topk,beats random under strict pruning,0.4936,strict invariants passed,reported,Synthetic pruning validated,controlled equal-size graphs
+Stage 2A Real pairwise adapter,Build real MOT pairwise cases,MOT17 GT feature npy,10,pairwise adapter,pairwise cases extracted,NA,clean if evaluated,NA,Real feature interface works,not full tracking
+Stage 2B Checkpoint-backed pairwise,Real pairwise pruning,50 pairwise cases,50,sensitivity_topk,beats random; competitive with affinity,0.7029,passed,non-random repair low,Checkpoint pairwise validated,pairwise only
+Stage 2C Sequence dry-run,Oracle-state sequence frames,MOT17-05/09,2560,sensitivity_topk,0.9931,0.6711,passed,low/zero,Dry-run stable,oracle state
+Stage 2D Tracking smoke,Experimental online loop,MOT17-05/09,600,fgap_dry_log/fgap_strict,dry-log unchanged baseline,0.4993,passed,initial repair overcount,Integration smoke safe,not official metrics
+Stage 2D-fix Repair diagnosis,Repair accounting and feasibility,tracking smoke,800,sensitivity_topk_fixed,true repair frames=0,0.5164,passed,fixed,Repair blocker resolved,experimental tracker
+Stage 2E Controlled metric eval,MOT-style metric smoke,MOT17-05/09 50f,100 frames,fixed k=2,dMOTA 0.0000; dIDF1 0.0015,NA,passed,0,Two-seq metric behavior stable,controlled internal
+Stage 2F Larger metric eval,4-seq controlled metrics,MOT17-02/05/09/10 50f,200 frames,fixed k=2,dMOTA -0.0053; dIDF1 -0.0133; dSw 22.0000,0.6750,passed,0.0050,Switch regression found,not ready for claims
+Stage 2G Selective fallback,Risk expansion/fallback tuning,4-seq validation,200 frames,adaptive_k_expand_on_risk,dMOTA -0.0019; dIDF1 -0.0008; dSw 8.0000,0.3384,passed,0,MOTA/IDF1 close; switches high,Stage 3 not safe
+Stage 2H Motion-aware switch control,Add motion/IoU union,4-seq validation,200 frames,adaptive_k_affinity_motion_union,dMOTA 0.0003; dIDF1 -0.0010; dSw -1,0.3301,1.0000,0,Controlled metric target met,not official MOTChallenge

@@ -1,0 +1,6 @@
+pair_id,collate_ready,error
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,False,ModuleNotFoundError: No module named 'geotransformer.ext'
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,False,ModuleNotFoundError: No module named 'geotransformer.ext'
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,False,ModuleNotFoundError: No module named 'geotransformer.ext'
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,False,ModuleNotFoundError: No module named 'geotransformer.ext'
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,False,ModuleNotFoundError: No module named 'geotransformer.ext'

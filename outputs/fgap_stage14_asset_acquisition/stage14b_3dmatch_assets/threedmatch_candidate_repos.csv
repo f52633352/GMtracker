@@ -1,0 +1,3 @@
+name,url,task,priority,reason,clone_target,clone_status,commit,notes
+GeoTransformer,https://github.com/qinzheng93/GeoTransformer.git,3DMatch,1,official GeoTransformer baseline candidate for 3DMatch,external\threedmatch_baselines\GeoTransformer,not_attempted,,
+FCGF,https://github.com/chrischoy/FCGF.git,3DMatch,3,reproducible 3DMatch registration baseline candidate,external\threedmatch_baselines\FCGF,not_attempted,,

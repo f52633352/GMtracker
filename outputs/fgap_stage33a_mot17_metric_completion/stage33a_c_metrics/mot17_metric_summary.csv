@@ -1,0 +1,3 @@
+method,sequence,frames,MOTA,IDF1,HOTA,FP,FN,IDs,MT,ML,Frag,Precision,Recall,candidate_reduction,metric_status,metric_source,candidate_reduction_source
+baseline_full_gm_adapter,OVERALL,200.0,0.7330010478925109,0.7796627106328159,NA,0.0,707.0,15.0,NA,NA,19.0,1.0,0.7387319108726289,0.0,controlled_core_metric_aligned,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,outputs\fgap_stage3_tables\table6_best_final_controlled_tracking.csv
+FGAP_adaptive_k_affinity_motion_union,OVERALL,200.0,0.7333430548852284,0.7786159089044318,NA,0.0,707.0,14.0,NA,NA,19.0,1.0,0.7387319108726289,0.33008025653508455,controlled_core_metric_aligned,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,outputs\fgap_stage3_tables\table6_best_final_controlled_tracking.csv

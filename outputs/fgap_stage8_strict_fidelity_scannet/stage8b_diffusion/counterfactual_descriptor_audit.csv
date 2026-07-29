@@ -1,0 +1,4 @@
+pair_id,node_id,graph_side,diffusion_model_used,diffusion_counterfactual_used,descriptor_norm_before,descriptor_norm_after,descriptor_similarity_to_original,descriptor_similarity_to_replacement_source,identity_shift_score,nearest_descriptor_index,valid_for_full_method,invalid_reason
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,0,source,True,True,1.0,1.0,0.12995561957359314,0.12995561957359314,0.8700443804264069,0,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,0,source,True,True,1.0,0.9999999403953552,0.056466080248355865,0.056466080248355865,0.9435339197516441,128,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,0,source,True,True,1.0,1.0,0.18708479404449463,0.18708479404449463,0.8129152059555054,256,True,

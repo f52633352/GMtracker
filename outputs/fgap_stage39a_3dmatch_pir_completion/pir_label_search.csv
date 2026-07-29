@@ -1,0 +1,8 @@
+path,exists,exact_pir_label_candidate,status
+D:\coding\C\GMTracker\outputs\fgap_stage29_all80_cpu_smoke_locked_eval\overlap_labels,False,False,MISSING
+D:\coding\C\GMTracker\outputs\fgap_stage28_expand_20pair_cpu_smoke\overlap_labels,False,False,MISSING
+D:\coding\C\GMTracker\outputs\fgap_stage27_rawcorr_fresh_metric_recompute\overlap_labels,False,False,MISSING
+D:\coding\C\GMTracker\outputs\fgap_stage6g_3dmatch_paper_metrics\pir_labels,False,False,MISSING
+D:\coding\C\3DMatch\overlap,False,False,MISSING
+D:\coding\C\3DMatch\patches,False,False,MISSING
+D:\coding\C\3DMatch\superpoints,False,False,MISSING

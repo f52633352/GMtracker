@@ -1,0 +1,6 @@
+feature,importance
+candidate_confidence,0.25
+local_degree,0.2
+geometric_consistency,0.2
+ambiguity_margin,0.2
+component_statistics,0.15

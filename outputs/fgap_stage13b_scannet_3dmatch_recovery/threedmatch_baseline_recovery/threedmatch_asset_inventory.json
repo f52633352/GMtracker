@@ -1,0 +1,3910 @@
+{
+  "roots": [
+    "D:\\coding\\C\\3dmatch_registration",
+    "D:\\coding\\C\\GMTracker",
+    "data",
+    "datasets"
+  ],
+  "classification": {
+    "status": "MINI_PROXY_ONLY",
+    "original_assets_found": false,
+    "checkpoint_found": false,
+    "official_eval_found": false,
+    "overlap_labels_found": false,
+    "num_assets": 389,
+    "minimal_smoke_run": false,
+    "smoke_reason": "3DMatch smoke is only run when code/checkpoint/eval assets are available."
+  },
+  "assets": [
+    {
+      "path": "D:\\coding\\C\\3dmatch_registration\\meta.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch;registration",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\3dmatch_registration\\pairs.jsonl",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir;registration",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\3dmatch_registration\\README.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;registration",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\requirements.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\requirements.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\evaluation.rst",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\requirements.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_paper_metrics\\compute_3dmatch_paper_metrics.py",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage11\\fapmatcher_sg_anchor_eval.py",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage11\\fapmatcher_sg_eval.py",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage11\\fapmatcher_sg_expanded_eval.py",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage12\\reproduction_first_audit.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage12\\run_stage12_reproduction_first.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage13b\\run_stage13b_scannet_3dmatch_recovery.py",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\mot_pairwise_dataset.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\repair_diagnostics.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2a_pairwise.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2d_repair_fix.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2e_metric_eval.py",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\superpoint_descriptor_extractor.py",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "superpoint",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\run_stage6g_3dmatch_paper_metrics.py",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\run_stage6_3dmatch_all.py",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\edge_patch_calibration.py",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\patch_overlap_penalty.py",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "overlap;patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\run_stage7cd_edge_patch.py",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\run_stage7e_edge_patch_calibration.py",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\fapmatcher_match_direction_audit.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_pair_alignment_audit.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_superglue_eval_adapter.py",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_valid_pair_selector.py",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\current_result_classifier.py",
+      "role": "related_asset",
+      "matched_terms": "rr;rre",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\.gitignore",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\demo_superglue.py",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\LICENSE",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\match_pairs.py",
+      "role": "related_asset",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\README.md",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\requirements.txt",
+      "role": "related_asset",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_matches.gif",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\indoor_evaluation.png",
+      "role": "evaluation_script",
+      "matched_terms": "eval;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\indoor_matches.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\magicleap.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\megadepth_train_scenes.txt",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\megadepth_validation_scenes.txt",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\outdoor_matches.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_pairs.txt",
+      "role": "related_asset",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_test_pairs.txt",
+      "role": "evaluation_script",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_test_pairs_original.txt",
+      "role": "evaluation_script",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_pairs_with_gt.txt",
+      "role": "related_asset",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_test_pairs_with_gt.txt",
+      "role": "evaluation_script",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\teaser.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\yfcc_test_pairs_with_gt.txt",
+      "role": "evaluation_script",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\yfcc_test_pairs_with_gt_original.txt",
+      "role": "evaluation_script",
+      "matched_terms": "ir;pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847980.722988.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847981.726650.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847982.730674.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847983.738736.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847984.743352.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847985.746954.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847986.762616.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847987.758741.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847988.769740.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847989.802890.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847990.810771.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847991.814748.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847992.818723.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847993.826735.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847994.866828.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847995.870641.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\freiburg_sequence\\1341847996.874766.png",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\london_bridge_19481797_2295892421.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\london_bridge_49190386_5209386933.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\london_bridge_78916675_4568141288.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\london_bridge_94185272_3874562886.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\piazza_san_marco_06795901_3725050516.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\piazza_san_marco_15148634_5228701572.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\piazza_san_marco_18627786_5929294590.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\piazza_san_marco_43351518_2659980686.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\piazza_san_marco_58751010_4849458397.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\st_pauls_cathedral_30776973_2635313996.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\st_pauls_cathedral_37347628_10902811376.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\united_states_capitol_26757027_6717084061.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\phototourism_sample_images\\united_states_capitol_98169888_3347710852.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0711_00_frame-001680.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0711_00_frame-001995.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0713_00_frame-001320.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0713_00_frame-002025.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0721_00_frame-000375.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0721_00_frame-002745.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0722_00_frame-000045.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0722_00_frame-000735.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0726_00_frame-000135.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0726_00_frame-000210.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0737_00_frame-000930.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0737_00_frame-001095.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0738_00_frame-000885.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0738_00_frame-001065.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0743_00_frame-000000.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0743_00_frame-001275.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0744_00_frame-000585.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0744_00_frame-002310.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0747_00_frame-000000.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0747_00_frame-001530.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0752_00_frame-000075.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0752_00_frame-001440.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0755_00_frame-000120.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0755_00_frame-002055.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0758_00_frame-000165.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0758_00_frame-000510.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0768_00_frame-001095.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0768_00_frame-003435.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0806_00_frame-000225.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images\\scene0806_00_frame-001095.jpg",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\matching.py",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\superglue.py",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\superpoint.py",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "pretrained;superpoint",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\utils.py",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\__init__.py",
+      "role": "related_asset",
+      "matched_terms": "pretrained",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\weights\\superglue_indoor.pth",
+      "role": "checkpoint_or_weights",
+      "matched_terms": "pretrained;weights",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\weights\\superglue_outdoor.pth",
+      "role": "checkpoint_or_weights",
+      "matched_terms": "pretrained;weights",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\models\\weights\\superpoint_v1.pth",
+      "role": "checkpoint_or_weights",
+      "matched_terms": "pretrained;superpoint;weights",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_gmatcher_mini\\clean_vs_forgotten_pair_outputs.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_gmatcher_mini\\pair_list_format_audit.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_gmatcher_mini\\partition_pair_outputs.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_gmatcher_mini\\proxy_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_gmatcher_mini\\scannet_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_scannet_metric_improve\\pair_list_format_audit.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_scannet_metric_improve\\scannet_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage10_original_baseline_reproduction\\stage10b_scannet_baseline\\scannet_baseline_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage10_original_baseline_reproduction\\stage10e_optional_pilot\\baseline_plus_fapmatcher_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11b_fapmatcher_sg_ablation\\stage11b_a_sanity_baselines\\sanity_baseline_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11b_fapmatcher_sg_ablation\\stage11b_b_component_ablation\\component_ablation_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11b_fapmatcher_sg_ablation\\stage11b_d_all9_robustness\\all9_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11c_fapmatcher_sg_expanded\\stage11c_c_eval\\expanded_eval_pair_metrics.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11c_fapmatcher_sg_expanded\\stage11c_c_eval\\expanded_eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11c_fapmatcher_sg_expanded\\stage11c_c_eval\\expanded_eval_summary.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11c_fapmatcher_sg_expanded\\stage11c_c_eval\\auc_subrun\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11c_fapmatcher_sg_expanded\\stage11c_c_eval\\auc_subrun\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11c_fapmatcher_sg_expanded\\stage11c_c_eval\\balanced_subrun\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11c_fapmatcher_sg_expanded\\stage11c_c_eval\\balanced_subrun\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11d_anchor_preserving_sg\\stage11d_d_eval\\anchor_eval_pair_metrics.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11d_anchor_preserving_sg\\stage11d_d_eval\\anchor_eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11d_anchor_preserving_sg\\stage11d_d_eval\\anchor_eval_summary.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11d_anchor_preserving_sg\\stage11d_d_eval\\auc_subrun\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11d_anchor_preserving_sg\\stage11d_d_eval\\auc_subrun\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11d_anchor_preserving_sg\\stage11d_d_eval\\balanced_subrun\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11d_anchor_preserving_sg\\stage11d_d_eval\\balanced_subrun\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\eval_ablation_summary.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\eval_method_summary.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\eval_pair_metrics.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\auc_priority_subrun\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\auc_priority_subrun\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\balanced_subrun\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage11_fapmatcher_sg\\stage11d_eval\\balanced_subrun\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\protected_source_diff_stage12.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12_dashboard.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12a_global_gate\\reproduction_gate.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12a_global_gate\\reproduction_gate.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12a_global_gate\\reproduction_gate.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12b_mot17\\mot17_baseline_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12b_mot17\\mot17_baseline_vs_fapmatcher.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12b_mot17\\mot17_fapmatcher_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12b_mot17\\mot17_reproduction_status.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12b_mot17\\mot17_subset_definition.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12c_scannet\\scannet_asset_status.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12c_scannet\\scannet_baseline_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12c_scannet\\scannet_baseline_vs_fapmatcher.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12c_scannet\\scannet_candidate_reduction_denominators.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12c_scannet\\scannet_fapmatcher_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12c_scannet\\scannet_reproduction_status.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12d_3dmatch\\threedmatch_asset_status.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12d_3dmatch\\threedmatch_baseline_metrics.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12d_3dmatch\\threedmatch_baseline_vs_fapmatcher.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12d_3dmatch\\threedmatch_fapmatcher_metrics.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12d_3dmatch\\threedmatch_reproduction_status.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12e_method_fidelity\\method_fidelity_matrix.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage12_reproduction_first\\stage12e_method_fidelity\\method_fidelity_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\protected_source_diff_stage13b.txt",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\stage13b_dashboard.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\stage13b_report.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\scannet_baseline_recovery\\scannet_asset_inventory.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\scannet_baseline_recovery\\scannet_asset_inventory.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\scannet_baseline_recovery\\scannet_missing_assets.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\scannet_baseline_recovery\\scannet_recovery_status.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\scannet_fapmatcher_plan\\scannet_next_integration_plan.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\scannet_fapmatcher_plan\\scannet_next_integration_plan.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\threedmatch_baseline_recovery\\threedmatch_asset_inventory.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\threedmatch_baseline_recovery\\threedmatch_asset_inventory.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\threedmatch_baseline_recovery\\threedmatch_missing_assets.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\threedmatch_baseline_recovery\\threedmatch_recovery_status.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\threedmatch_fapmatcher_plan\\threedmatch_next_integration_plan.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage13b_scannet_3dmatch_recovery\\threedmatch_fapmatcher_plan\\threedmatch_next_integration_plan.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2a_pairwise\\data_audit.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2a_pairwise\\data_audit.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2a_pairwise\\pairwise_cases.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2a_pairwise\\pairwise_component_details.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2a_pairwise\\pairwise_pruning_results.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2a_pairwise\\stage2a_pairwise_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2a_pairwise\\stage2a_pairwise_summary.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\checkpoint_audit.json",
+      "role": "checkpoint_or_weights",
+      "matched_terms": "checkpoint;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\checkpoint_audit.md",
+      "role": "checkpoint_or_weights",
+      "matched_terms": "checkpoint;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\data_audit.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\data_audit.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\pairwise_cases.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\pairwise_component_details.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\pairwise_pruning_results.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\stage2a_pairwise_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\stage2a_pairwise_summary.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\stage2b_grouped_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\stage2b_hard_case_summary.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\stage2b_method_comparison.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\stage2b_pairwise_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2b_pairwise\\stage2b_pairwise_summary.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2d_repair_fix\\repair_diagnostics_component.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2d_repair_fix\\repair_diagnostics_frame.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2d_repair_fix\\repair_fix_summary.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2d_repair_fix\\stage2d_repair_fix_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2d_repair_fix\\stage2d_repair_fix_summary.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2d_repair_fix\\strategy_comparison.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\metric_comparison.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\metric_results.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\pruning_tracking_summary.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\stage2e_metric_eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\stage2e_metric_eval_summary.json",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\gt\\MOT17-05\\gt\\gt.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\gt\\MOT17-09\\gt\\gt.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\results\\baseline_full_gm_adapter\\MOT17-05.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\results\\baseline_full_gm_adapter\\MOT17-09.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\results\\fgap_strict_sensitivity_topk_fixed\\MOT17-05.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2e_metric_eval\\results\\fgap_strict_sensitivity_topk_fixed\\MOT17-09.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\metric_comparison.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\metric_results.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\pruning_tracking_summary.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\stage2f_metric_eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\stage2f_metric_eval_summary.json",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-02\\gt\\gt.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-04\\gt\\gt.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-05\\gt\\gt.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-09\\gt\\gt.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-10\\gt\\gt.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\baseline_full_gm_adapter\\MOT17-02.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\baseline_full_gm_adapter\\MOT17-04.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\baseline_full_gm_adapter\\MOT17-05.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\baseline_full_gm_adapter\\MOT17-09.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\baseline_full_gm_adapter\\MOT17-10.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\fgap_strict_sensitivity_topk_fixed\\MOT17-02.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\fgap_strict_sensitivity_topk_fixed\\MOT17-05.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\fgap_strict_sensitivity_topk_fixed\\MOT17-09.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage2f_metric_eval_larger\\results\\fgap_strict_sensitivity_topk_fixed\\MOT17-10.txt",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage3d_budgeted_validation\\paired_frame_comparison.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage3_tables\\table3_pairwise_results.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage4b_mini\\scannet_or_imagepair_mini_method_summary.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage4b_mini\\scannet_or_imagepair_mini_results.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage4b_mini\\scannet_or_imagepair_mini_summary.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage4b_mini\\image_pairs\\pairs.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage4b_mini\\image_pairs\\pair_sources.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage4c_scannet_mini\\pairs\\scannet_mini_pairs.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage4c_scannet_mini\\pairs\\scannet_mini_pair_sources.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6g_3dmatch_paper_metrics\\pairwise_3dmatch_metrics.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6g_3dmatch_paper_metrics\\registration_failures.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;registration",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6g_3dmatch_paper_metrics\\stage6g_3dmatch_paper_metric_report.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6g_3dmatch_paper_metrics\\summary_3dmatch_paper_metrics.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6_final_3dmatch_report.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6_final_dashboard.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6a_audit\\3dmatch_audit.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6a_audit\\3dmatch_audit.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6a_audit\\file_inventory.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\point_pair_cases.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_36_cloud_bin_54.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_45_cloud_bin_46.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_46_cloud_bin_47.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_47_cloud_bin_48.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_47_cloud_bin_49.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_48_cloud_bin_49.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_49_cloud_bin_53.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_50_cloud_bin_53.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_51_cloud_bin_52.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\7-scenes-redkitchen__cloud_bin_6_cloud_bin_7.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6b_pairs\\pairpacks\\sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16.npz",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6c_matching\\3dmatch_mini_report.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6c_matching\\3dmatch_mini_results.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6c_matching\\3dmatch_mini_summary.json",
+      "role": "config_or_metadata",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6d_ablation\\ablation_comparison.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6d_ablation\\ablation_results.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6d_ablation\\stage6d_ablation_report.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6e_registration\\registration_mini_report.md",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;registration",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6_3dmatch_all\\stage6e_registration\\registration_mini_results.csv",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch;registration",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7a_llm_guided_fgap\\llm_parse_errors.csv",
+      "role": "related_asset",
+      "matched_terms": "rr",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7a_llm_guided_fgap_api_budget\\llm_parse_errors.csv",
+      "role": "related_asset",
+      "matched_terms": "rr",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7a_llm_guided_fgap_api_smoke\\llm_parse_errors.csv",
+      "role": "related_asset",
+      "matched_terms": "rr",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7cd_dashboard.json",
+      "role": "config_or_metadata",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7cd_final_report.md",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7e_combined_comparison.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7c_edge_forgetting\\edge_probe_details.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7c_edge_forgetting\\node_vs_edge_vs_both.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7c_edge_forgetting\\stage7c_edge_forgetting_report.md",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty\\patch_overlap_details.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "overlap;patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty\\patch_penalty_results.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty\\stage7d_patch_penalty_report.md",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7e_edge_patch_calibration\\edge_fusion_ablation.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7e_edge_patch_calibration\\final_calibrated_comparison.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7e_edge_patch_calibration\\patch_parameter_ablation.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7e_edge_patch_calibration\\stage7e_calibration_dashboard.json",
+      "role": "config_or_metadata",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7e_edge_patch_calibration\\stage7e_calibration_report.md",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8h_strict_metric_improvement\\stage8h_a_metric_sanity\\metric_sanity_pair_report.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_a_alignment\\pair_list_parsed.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_a_alignment\\pair_npz_alignment_audit.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_b_superglue_official_eval\\existing_npz_superglue_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_b_superglue_official_eval\\fresh_npz_superglue_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_b_superglue_official_eval\\official_eval_command.txt",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_b_superglue_official_eval\\superglue_eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_b_superglue_official_eval\\superglue_official_style_summary.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_c_convention_search\\per_pair_best_convention_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_d_valid_pairs\\selected_3pair_ids.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_d_valid_pairs\\selected_5pair_ids.txt",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_d_valid_pairs\\valid_pair_candidates.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8i_d_valid_pairs\\valid_pair_selection_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_partition_calibration\\selected_valid_pair_config.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_partition_calibration\\selected_valid_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_partition_calibration\\valid_pair_calibration_grid.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_partition_calibration\\valid_pair_calibration_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_valid_pair_strict_fapmatcher\\combined_scannet_llm_parsed.jsonl",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_valid_pair_strict_fapmatcher\\cut_preference_diagnostics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_valid_pair_strict_fapmatcher\\fapmatcher_valid_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_valid_pair_strict_fapmatcher\\fapmatcher_valid_pair_summary.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_valid_pair_strict_fapmatcher\\partition_diagnostics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8ij_scannet_recovery\\stage8j_valid_pair_strict_fapmatcher\\valid_pair_fapmatcher_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_a_match_direction_audit\\duplicate_match_audit.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_a_match_direction_audit\\fapmatcher_mapping_audit.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_a_match_direction_audit\\local_index_remap_audit.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_a_match_direction_audit\\match_direction_audit_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_a_match_direction_audit\\selected_global_mapping_convention.json",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_b_valid_pair_split\\additional_llm_cost_report.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_b_valid_pair_split\\llm_label_coverage.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_b_valid_pair_split\\split_report.md",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_b_valid_pair_split\\valid_pair_split.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_d_tune_search\\selected_config_pair_metrics.csv",
+      "role": "config_or_metadata",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_e_eval_results\\eval_method_summary.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_e_eval_results\\eval_pair_metrics.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_e_eval_results\\eval_pose_errors.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval;rr",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8k_scannet_performance_optimization\\stage8k_e_eval_results\\eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\match_overlap_with_superglue.csv",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "overlap",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\strict_eval\\stage8d_measured_sensitivity\\edge_importance.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\strict_eval\\stage8d_measured_sensitivity\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\strict_eval\\stage8d_measured_sensitivity\\importance_vs_sensitivity_diagnostics.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\strict_eval\\stage8d_measured_sensitivity\\measured_sensitivity_report.md",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\strict_eval\\stage8d_measured_sensitivity\\node_importance.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\strict_eval\\stage8d_measured_sensitivity\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\eval_method_summary.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\eval_pair_metrics.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval;ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\eval_pose_errors.csv",
+      "role": "evaluation_script",
+      "matched_terms": "eval;rr",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\eval_report.md",
+      "role": "evaluation_script",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\auc_priority_subrun\\stage8d_measured_sensitivity\\edge_importance.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\auc_priority_subrun\\stage8d_measured_sensitivity\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\auc_priority_subrun\\stage8d_measured_sensitivity\\importance_vs_sensitivity_diagnostics.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\auc_priority_subrun\\stage8d_measured_sensitivity\\measured_sensitivity_report.md",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\auc_priority_subrun\\stage8d_measured_sensitivity\\node_importance.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\auc_priority_subrun\\stage8d_measured_sensitivity\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\balanced_subrun\\stage8d_measured_sensitivity\\edge_importance.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\balanced_subrun\\stage8d_measured_sensitivity\\edge_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\balanced_subrun\\stage8d_measured_sensitivity\\importance_vs_sensitivity_diagnostics.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\balanced_subrun\\stage8d_measured_sensitivity\\measured_sensitivity_report.md",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\balanced_subrun\\stage8d_measured_sensitivity\\node_importance.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_e_eval_results\\balanced_subrun\\stage8d_measured_sensitivity\\node_sensitivity.csv",
+      "role": "related_asset",
+      "matched_terms": "eval",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8_strict_fidelity_scannet\\stage8f_scannet_metrics\\scannet_pair_metrics.csv",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage9_reproduction_anchor_audit\\current_result_classification.csv",
+      "role": "related_asset",
+      "matched_terms": "rr;rre",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage9_reproduction_anchor_audit\\current_result_classification.md",
+      "role": "related_asset",
+      "matched_terms": "rr;rre",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\overleaf_fapmatcher\\tables\\table_3dmatch_mini.tex",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\overleaf_fapmatcher\\tables\\table_edge_patch.tex",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\overleaf_fapmatcher_submission_draft\\tables\\table_3dmatch_mini.tex",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\overleaf_fapmatcher_submission_draft\\tables\\table_edge_patch.tex",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\overleaf_fapmatcher_submission_v2\\tables\\table_3dmatch_mini.tex",
+      "role": "baseline_code_or_data_reference",
+      "matched_terms": "3dmatch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "3DMatch"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\overleaf_fapmatcher_submission_v2\\tables\\table_edge_patch.tex",
+      "role": "labels_or_overlap_asset",
+      "matched_terms": "patch",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\scs-python\\scs\\linsys\\cpu\\direct\\private.c",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\scs-python\\scs\\linsys\\cpu\\direct\\private.h",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\scs-python\\scs\\linsys\\cpu\\indirect\\private.c",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\scs-python\\scs\\linsys\\cpu\\indirect\\private.h",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\scs-python\\scs\\linsys\\gpu\\indirect\\private.c",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\scs-python\\scs\\linsys\\gpu\\indirect\\private.h",
+      "role": "related_asset",
+      "matched_terms": "ir",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\scs-python\\test\\scs_benchmarks.ipynb",
+      "role": "evaluation_script",
+      "matched_terms": "benchmark",
+      "is_original_or_geotransformer_code": false,
+      "is_official_eval_candidate": false,
+      "is_overlap_label_candidate": false,
+      "can_run_locally": true,
+      "required_dataset": "unknown"
+    }
+  ]
+}

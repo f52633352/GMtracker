@@ -1,0 +1,8 @@
+{
+  "llm_prior_weight": 0.5,
+  "anchor": "top75",
+  "target": 0.6,
+  "sensitivity_keep_weight": 2.0,
+  "patch": 0.0,
+  "overlap": 0.1
+}

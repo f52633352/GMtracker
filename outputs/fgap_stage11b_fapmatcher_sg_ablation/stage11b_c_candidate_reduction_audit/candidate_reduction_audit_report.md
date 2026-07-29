@@ -1,0 +1,1 @@
+Candidate Reduction in Stage 11 is measured relative to the full keypoint-pair candidate space. For SG-matches-only, reduction relative to the SuperGlue match list is near zero when all SG matches are retained.

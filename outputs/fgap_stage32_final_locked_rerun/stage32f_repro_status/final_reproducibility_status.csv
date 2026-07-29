@@ -1,0 +1,4 @@
+task,rerun_attempted,rerun_successful,metrics_matched_ledger,status_label_preserved,status,caveat
+MOT17,true,false,not_available,true,MOT_RERUN_NOT_AVAILABLE,"controlled subset, not official MOTChallenge benchmark"
+ScanNet,true,false,not_available,true,SCANNET_RERUN_NOT_AVAILABLE,"LoFTR-backed metric-aligned external baseline, not original GMatcher reproduction"
+3DMatch,true,true,true,true,THREEDMATCH_RERUN_SUCCESS,"GeoTransformer CPU-smoke, not official GeoTransformer or full 3DMatch benchmark"

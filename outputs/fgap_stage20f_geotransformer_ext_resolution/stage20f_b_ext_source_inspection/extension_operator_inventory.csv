@@ -1,0 +1,3 @@
+operator,wrapper,cpu_wrapper_comment,adapter_strategy
+grid_subsampling,D:\coding\C\GMTracker\external\threedmatch_baselines\GeoTransformer\geotransformer\modules\ops\grid_subsample.py,True,sklearn/open3d/numpy CPU smoke equivalent
+radius_neighbors,D:\coding\C\GMTracker\external\threedmatch_baselines\GeoTransformer\geotransformer\modules\ops\radius_search.py,True,sklearn/open3d/numpy CPU smoke equivalent

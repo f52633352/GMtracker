@@ -1,0 +1,24 @@
+# Stage 11B FAPMatcher-SG Ablation Report
+
+- protected_source_diff: CLEAN
+- blockers: []
+- full_fapmatcher_sg_metrics: {'num_pairs': 6, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'Full FAPMatcher-SG', 'Cand.Red.': 0.9979756673177084}
+- superglue_baseline_metrics: {'num_pairs': 6, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'superglue_all', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- confidence_top_p_metrics: {'num_pairs': 6, 'AUC@5': 9.371961503061485, 'AUC@10': 18.523883628768072, 'AUC@20': 37.65994197278385, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'confidence_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- descriptor_top_p_metrics: {'num_pairs': 6, 'AUC@5': 17.733119379221744, 'AUC@10': 30.955338853991453, 'AUC@20': 44.87198496489413, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'descriptor_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- spatial_uniform_pruning_metrics: {'num_pairs': 6, 'AUC@5': 8.792422980876747, 'AUC@10': 21.090041077540207, 'AUC@20': 35.41795793428387, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'spatial_uniform', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- random_pruning_metrics_mean_std: {'method': 'random_pruning_mean_std', 'num_seeds': 5, 'AUC@5_mean': 0.0, 'AUC@5_std': 0.0, 'AUC@10_mean': 13.617009258471843, 'AUC@10_std': 3.1155155010619864, 'AUC@20_mean': 32.7395251529756, 'AUC@20_std': 5.606788366739966, 'P_mean': 98.70064967516242, 'P_std': 0.0, 'MS_mean': 25.651041666666668, 'MS_std': 0.0, 'Cand.Red._mean': 0.9979756673177084, 'Cand.Red._std': 0.0}
+- candidate_reduction_denominator: full keypoint-pair candidate space
+- candidate_reduction_full_space: 0.9979756673177084
+- candidate_reduction_sg_candidate_space: 0.0
+- candidate_reduction_sg_match_space: 0.0
+- full_beats_confidence_pruning: True
+- full_beats_descriptor_pruning: True
+- full_beats_random_pruning: True
+- LLM_student_contribution_positive: False
+- diffusion_contribution_positive: True
+- sensitivity_partition_contribution_positive: True
+- patch_contribution_positive: False
+- can_claim_fapmatcher_sg_improvement: False
+- can_claim_component_effectiveness: True
+- can_update_chapter4_scannet_table: True

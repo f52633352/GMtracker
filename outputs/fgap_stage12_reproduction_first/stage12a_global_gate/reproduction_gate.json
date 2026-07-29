@@ -1,0 +1,38 @@
+[
+  {
+    "task": "MOT17",
+    "status": "CONTROLLED_SUBSET_REPRODUCED",
+    "baseline_method": "GMTracker / full graph matching controlled adapter",
+    "local_code_available": true,
+    "local_checkpoint_available": true,
+    "local_data_available": true,
+    "local_eval_available": true,
+    "previous_result_category": "controlled subset reproduction",
+    "fapmatcher_attachable_to_same_baseline": true,
+    "notes": "Controlled subset metrics exist; not an official public MOTChallenge reproduction."
+  },
+  {
+    "task": "ScanNet",
+    "status": "AVAILABLE_EXTERNAL_BASELINE",
+    "baseline_method": "SuperGlue-Sanity-RecoveredConvention",
+    "local_code_available": true,
+    "local_checkpoint_available": false,
+    "local_data_available": true,
+    "local_eval_available": true,
+    "previous_result_category": "SuperGlue-backed local valid-pair baseline; original GMatcher not reproduced",
+    "fapmatcher_attachable_to_same_baseline": true,
+    "notes": "Original ScanNet GMatcher/QuadTree assets are absent; only SuperGlue-backed integration can be reported."
+  },
+  {
+    "task": "3DMatch",
+    "status": "MINI_PROXY_ONLY",
+    "baseline_method": "3DMatch-mini descriptor / GeoTransformer reference table",
+    "local_code_available": true,
+    "local_checkpoint_available": false,
+    "local_data_available": false,
+    "local_eval_available": true,
+    "previous_result_category": "mini proxy / PIR_proxy result",
+    "fapmatcher_attachable_to_same_baseline": false,
+    "notes": "Exact PIR/full benchmark unavailable locally; only PIR_proxy mini results are present."
+  }
+]

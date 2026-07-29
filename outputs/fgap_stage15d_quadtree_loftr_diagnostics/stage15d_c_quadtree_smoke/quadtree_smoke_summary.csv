@@ -1,0 +1,2 @@
+method,status,num_pairs,AUC@5,AUC@10,AUC@20,P,MS
+QuadTree/LoFTR indoor baseline,BLOCKED_RUNTIME:ModuleNotFoundError:No module named 'score_computation_cuda',0,NA,NA,NA,NA,NA

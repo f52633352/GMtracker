@@ -1,0 +1,66 @@
+{
+  "protected_source_diff": "CLEAN",
+  "same_split_verified": true,
+  "api_key_file_found": true,
+  "api_key_loaded": true,
+  "api_gitignored": true,
+  "llm_teacher_used": true,
+  "llm_parse_success": 1.0,
+  "llm_cost": 0.0020479499999999993,
+  "student_trained": true,
+  "student_predictions_nonconstant": true,
+  "diffusion_forgetting_used": true,
+  "edge_forgetting_used": true,
+  "measured_sensitivity_used": true,
+  "sensitivity_partition_used": true,
+  "baseline_metrics": {
+    "method": "baseline_full_gm_adapter",
+    "MOTA": "0.7330010478925109",
+    "IDF1": "0.7796627106328159",
+    "FP": "0.0",
+    "FN": "707.0",
+    "IDs": "15.0",
+    "Precision": "1.0",
+    "Recall": "0.7387319108726289",
+    "candidate_reduction": "0.0",
+    "metric_status": "controlled_core_metric_aligned",
+    "metric_source": "outputs\\fgap_paper_metric_aligned\\mot_paper_metrics.csv"
+  },
+  "stage33a_metrics": {
+    "method": "Stage33A_FGAP_adaptive_k_affinity_motion_union",
+    "MOTA": "0.7333430548852284",
+    "IDF1": "0.7786159089044318",
+    "FP": "0.0",
+    "FN": "707.0",
+    "IDs": "14.0",
+    "Precision": "1.0",
+    "Recall": "0.7387319108726289",
+    "candidate_reduction": "0.33008025653508455",
+    "metric_status": "controlled_core_metric_aligned",
+    "metric_source": "outputs\\fgap_paper_metric_aligned\\mot_paper_metrics.csv"
+  },
+  "full_fidelity_mot17_metrics": {
+    "method": "MOT17_FULL_FIDELITY_FAPMATCHER",
+    "metric_status": "BLOCKED_FULL_FIDELITY_TRACKING_OUTPUT_NOT_GENERATED",
+    "candidate_reduction": 0.5
+  },
+  "confidence_top_p_metrics": {
+    "metric_status": "BLOCKED_FULL_FIDELITY_TRACKING_OUTPUT_NOT_GENERATED"
+  },
+  "random_metrics": {
+    "metric_status": "BLOCKED_FULL_FIDELITY_TRACKING_OUTPUT_NOT_GENERATED"
+  },
+  "candidate_reduction": 0.5,
+  "missing_mot_metrics": [
+    "HOTA/DetA/AssA/LocA=TOOL_UNAVAILABLE",
+    "MT/ML=NOT_EMITTED_BY_CONTROLLED_EVAL",
+    "full_fidelity_MOTA_IDF1=BLOCKED_FULL_FIDELITY_TRACKING_OUTPUT_NOT_GENERATED"
+  ],
+  "method_fidelity_status": "PARTIAL_FIDELITY_MOT17_CONTROLLED",
+  "can_claim_mot17_full_fidelity_controlled": false,
+  "can_claim_metric_improvement_over_stage33a": false,
+  "blockers": [
+    "BLOCKED_FULL_FIDELITY_TRACKING_OUTPUT_NOT_GENERATED"
+  ],
+  "recommended_next_action": "Implement a non-protected MOT controlled result emitter for retained associations, then recompute full-fidelity MOTA/IDF1 on the same split."
+}

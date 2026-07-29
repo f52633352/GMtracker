@@ -1,0 +1,2 @@
+method,rerun_success,MOTA,IDF1,FP,FN,IDs,Precision,Recall,candidate_reduction,status,blocker
+OLD_DEVICE_STAGE36B_FULL_FIDELITY,False,,,,,,,,,BLOCKED,OLD_DEVICE_STAGE36B_RERUN_BLOCKED_RETAINED_ASSOCIATION_EMITTER_MISSING

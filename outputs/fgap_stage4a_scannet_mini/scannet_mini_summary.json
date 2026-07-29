@@ -1,0 +1,13 @@
+{
+  "command": "python experiments\\fgap_stage4\\run_stage4a_scannet_mini.py --search_roots . data datasets D:\\coding\\C --max_pairs 30 --max_keypoints 128 --methods full_matching random_topk affinity_topk sensitivity_topk --k_values 2 --probe_budget_nodes 8 --output_dir outputs\\fgap_stage4a_scannet_mini",
+  "data_found": {
+    "detected_data_roots": [],
+    "npz_keypoint_files": 0,
+    "direct_mini_experiment_can_run": false
+  },
+  "pairs_evaluated": 0,
+  "gt_matches_available": false,
+  "summary_rows": [],
+  "reductions": [],
+  "caveat": "small controlled ScanNet subset; not full ScanNet benchmark"
+}

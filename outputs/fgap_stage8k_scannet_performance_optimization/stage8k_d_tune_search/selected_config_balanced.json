@@ -1,0 +1,23 @@
+{
+  "config_id": 20,
+  "candidate_reduction_target": 0.875,
+  "max_subgraph_size": 16,
+  "min_candidates_per_node": 4,
+  "sensitivity_keep_weight": 1.0,
+  "edge_sensitivity_keep_weight": 1.0,
+  "patch_protect_weight": 0.0,
+  "overlap_penalty_weight": 0.0,
+  "preserve_top_sensitivity_edges": 0.2,
+  "num_pairs": 3,
+  "AUC@5": 0.0,
+  "AUC@10": 0.0,
+  "AUC@20": 0.0,
+  "P": 29.6875,
+  "MS": 29.6875,
+  "method": "cfg_20",
+  "Cand.Red.": 0.875,
+  "local_graphnet_success_rate": 1.0,
+  "aggregation_success_rate": 1.0,
+  "low_minus_high_cut_rate": 0.011916949424303028,
+  "valid_config": true
+}

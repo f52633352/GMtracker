@@ -1,0 +1,8 @@
+component,ready,notes
+node_descriptors_available,True,Stage6 descriptors exist but need GeoTransformer pack-format adapter.
+local_geometric_graph_available,True,Can be derived from local fragments/keypoints.
+candidate_correspondences_available,True,Stage6 pair correspondences exist; GeoTransformer native correspondences require model smoke.
+clean_matching_scores_available,False,Requires GeoTransformer checkpoint load and forward pass.
+diffusion_forgetting_possible,True,Possible on descriptors after adapter.
+measured_sensitivity_possible,False,Requires clean-vs-forgotten GeoTransformer scores.
+local_matching_partition_possible,False,Requires baseline smoke and score/correspondence extraction.

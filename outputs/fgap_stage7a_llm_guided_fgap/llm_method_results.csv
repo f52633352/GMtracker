@@ -1,0 +1,6 @@
+method,branch,teacher_status,cases,candidate_reduction,delta_candidate_reduction_vs_frozen,component_cost_reduction,delta_component_cost_reduction_vs_frozen,assignment_agreement_with_frozen_baseline,probe_count,delta_probe_count_vs_frozen,graphnet_call_count,scs_call_count,runtime_ms,fallback_rate,invariant_pass_rate,repair_rate,NaN_count,Inf_count,MOTA,IDF1,switches,metric_note
+fgap_no_llm,frozen_non_llm_fgap,llm_dry_run_no_predictions,30,0.4031878779289493,0.0,0.0,0.0,1.0,8.0,0.0,9.0,9.0,267.6028066702808,0.0,1.0,0.0,0,0,,,,pairwise controlled run; MOT metric evaluator not invoked
+llm_probe_selection,llm_guided,not_run_no_llm_predictions,30,,,,,,,,,,,,,,,,,,,not_run_no_llm_predictions
+llm_candidate_prior,llm_guided,not_run_no_llm_predictions,30,,,,,,,,,,,,,,,,,,,not_run_no_llm_predictions
+llm_strategy_gate,llm_guided,not_run_no_llm_predictions,30,,,,,,,,,,,,,,,,,,,not_run_no_llm_predictions
+llm_hybrid,llm_guided,not_run_no_llm_predictions,30,,,,,,,,,,,,,,,,,,,not_run_no_llm_predictions

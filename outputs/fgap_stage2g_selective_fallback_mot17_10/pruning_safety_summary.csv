@@ -1,0 +1,7 @@
+strategy,sequence,candidate_reduction_ratio,component_cost_reduction_ratio,invariant_pass_rate,strict_assignment_subset_rate,repair_frame_rate,fallback_frame_rate,mean_final_k,mean_risk_score,high_risk_frame_rate,NaN_count,Inf_count,baseline_agreement
+baseline_full_gm_adapter,MOT17-10,0.0,0.0,1.0,1.0,0.0,0.0,2.0,0.0,0.0,0,0,1.0
+sensitivity_topk_adaptive_k,MOT17-10,0.7014393420341358,0.0,1.0,1.0,0.0,0.0,3.96,3.16,0.98,0,0,0.9387131465026202
+adaptive_k_selective_fullgm_fallback_conservative,MOT17-10,0.0,0.0,1.0,1.0,0.0,0.98,3.96,3.14,0.98,0,0,1.0
+adaptive_k_selective_fullgm_fallback_moderate,MOT17-10,0.0,0.0,1.0,1.0,0.0,0.98,3.96,3.14,0.98,0,0,1.0
+adaptive_k_affinity_union_on_risk,MOT17-10,0.6906249227299415,0.0,1.0,1.0,0.0,0.0,3.96,3.14,0.98,0,0,0.9413324219640009
+adaptive_k_expand_on_risk,MOT17-10,0.636090596072224,0.0,1.0,1.0,0.0,0.0,4.94,3.12,0.98,0,0,0.9460031897926635

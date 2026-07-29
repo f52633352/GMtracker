@@ -1,0 +1,2 @@
+task,status,status_label,reason,official_benchmark
+MOT17,MOT_RERUN_NOT_AVAILABLE,MOT17_CONTROLLED_SUBSET,Stage 31 reproducibility package does not include a concrete final MOT controlled-subset rerun command.,False

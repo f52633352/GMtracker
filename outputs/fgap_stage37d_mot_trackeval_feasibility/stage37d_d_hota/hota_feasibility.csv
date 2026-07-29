@@ -1,0 +1,5 @@
+metric,computed,reason,detail
+HOTA,False,TOOL_UNAVAILABLE,TrackEval or equivalent HOTA implementation is not importable/found locally.
+DetA,False,TOOL_UNAVAILABLE,Requires TrackEval/equivalent HOTA implementation.
+AssA,False,TOOL_UNAVAILABLE,Requires TrackEval/equivalent HOTA implementation.
+LocA,False,TOOL_UNAVAILABLE,Requires TrackEval/equivalent HOTA implementation.

@@ -1,0 +1,5 @@
+- recovers_sg_auc: True (59.28133286394532)
+- expanded_graph_reduction_nonzero: True (0.5093157457765671)
+- improves_ms_over_sg: False (25.651041666666668)
+- beats_confidence_top_p: True (48.21168643816491)
+- beats_descriptor_top_p: True (11.097401076073403)

@@ -1,0 +1,11 @@
+method,sequence,frames,metric_source,run_or_recovered
+baseline_full_gm_adapter,MOT17-02,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+FGAP_adaptive_k_affinity_motion_union,MOT17-02,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+baseline_full_gm_adapter,MOT17-05,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+FGAP_adaptive_k_affinity_motion_union,MOT17-05,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+baseline_full_gm_adapter,MOT17-09,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+FGAP_adaptive_k_affinity_motion_union,MOT17-09,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+baseline_full_gm_adapter,MOT17-10,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+FGAP_adaptive_k_affinity_motion_union,MOT17-10,50.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+baseline_full_gm_adapter,OVERALL,200.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered
+FGAP_adaptive_k_affinity_motion_union,OVERALL,200.0,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,recovered

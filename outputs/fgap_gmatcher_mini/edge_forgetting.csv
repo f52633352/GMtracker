@@ -1,0 +1,13 @@
+pair_id,edge_id,graph_side,edge_forgetting_mode,edge_removed,edge_masked,edge_weight_before,edge_weight_after,valid_edge_forgetting,invalid_reason
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,231,src,drop_or_mask,True,False,1.0,0.0,True,
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,14,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,62,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,105,src,drop_or_mask,True,False,1.0,0.0,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,133,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,211,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,164,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,223,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,139,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,182,tgt,drop_or_mask,True,False,1.0,0.0,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,83,src,drop_or_mask,True,False,1.0,0.0,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,239,src,drop_or_mask,True,False,1.0,0.0,True,

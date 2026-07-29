@@ -1,0 +1,1 @@
+pair_id,image0,image1,confidence_threshold,num_keypoints0,num_keypoints1,image0_resized_shape,image1_resized_shape,scales0,scales1,num_matches,num_inliers,precision,matching_score,pose_error_R,pose_error_t,pose_error_max,metric_status,metric_notes

@@ -1,0 +1,13 @@
+os,nvidia_smi_path,nvidia_smi_available,nvidia_smi_output,nvcc_path,nvcc_available,nvcc_output,CUDA_HOME,CUDA_HOME_set,current_python_torch_probe,geotransformer_env_torch_probe,setup_uses_CUDAExtension,setup_uses_CppExtension,documented_build_command
+Windows-11-10.0.26200-SP0,C:\WINDOWS\system32\nvidia-smi.EXE,True,"Mon Jun 29 22:45:35 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 581.29                 Driver Version: 581.29         CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3060 ...  WDDM  |   00000000:01:00.0  On |                  N/A |
+| N/A   43C    P5             17W /   92W |    1915MiB /   6144MiB |     21%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+-----",,False,,,False,3.13.5 | 2.11.0+cpu | False | None,3.8.20 | 2.4.1+cpu | False | None,True,False,python setup.py build develop

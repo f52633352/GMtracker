@@ -1,0 +1,150 @@
+# Original Experiment Inventory
+
+## MOT17
+
+- original_paper_baseline_methods: ['GMTracker', 'GMT_CT', 'published MOT17 Table I methods']
+- original_code_exists_locally: True
+- original_checkpoint_exists_locally: True
+- checkpoint_paths: ['D:/coding/C/GMTracker/experiments/moving/params/0001/params.pt', 'D:/coding/C/GMTracker/experiments/moving/params/0001/fold0/params.pt', 'D:/coding/C/GMTracker/experiments/moving/params/0001/fold1/params.pt', 'D:/coding/C/GMTracker/experiments/moving/params/0001/fold2/params.pt', 'D:/coding/C/GMTracker/experiments/static/params/0001/params.pt', 'D:/coding/C/GMTracker/experiments/static/params/0001/fold0/params.pt', 'D:/coding/C/GMTracker/experiments/static/params/0001/fold1/params.pt', 'D:/coding/C/GMTracker/experiments/static/params/0001/fold2/params.pt']
+- original_training_script_exists_locally: True
+- original_evaluation_script_exists_locally: True
+- required_dataset_exists_locally: True
+- dataset_root: D:\coding\C\MOT17\train
+- official_metric_code_exists_locally: True
+- previous_runs_used_original_code_path: True
+- previous_runs_used_adapter_proxy_code: True
+- previous_results_can_be_called_reproduction: False
+- reason: Local GMTracker code/checkpoints exist, but previous FGAP outputs are controlled subset/adapter experiments, not full official MOT17 reproduction unless full data and TrackEval protocol are verified.
+
+## ScanNet
+
+- original_paper_baseline_methods: ['NN+mutual', 'NN+GMS', 'NN+PointCN', 'NN+OANet', 'SuperGlue', 'GMatcher', 'LoFTR', 'LoFTR+QuadTree', 'QuadTree+Ours']
+- original_code_exists_locally: True
+- original_checkpoint_exists_locally: True
+- original_training_script_exists_locally: False
+- original_evaluation_script_exists_locally: True
+- required_dataset_exists_locally: True
+- full_dataset_exists_locally: False
+- dataset_root: external/SuperGluePretrainedNetwork/assets/scannet_sample_images
+- official_metric_code_exists_locally: True
+- previous_runs_used_original_code_path: False
+- previous_runs_used_adapter_proxy_code: True
+- previous_results_can_be_called_reproduction: False
+- reason: Only sample ScanNet pairs/SuperGlue utilities are present; Stage 8 uses frozen MOT GraphNet through a ScanNet adapter, not reproduced original ScanNet GMatcher/QuadTree pipeline.
+
+## 3DMatch
+
+- original_paper_baseline_methods: ['GeoTransformer', 'GeoTransformer+Graph Matching']
+- original_code_exists_locally: True
+- original_checkpoint_exists_locally: False
+- original_training_script_exists_locally: False
+- original_evaluation_script_exists_locally: True
+- required_dataset_exists_locally: True
+- full_dataset_exists_locally: False
+- official_metric_code_exists_locally: True
+- previous_runs_used_original_code_path: False
+- previous_runs_used_adapter_proxy_code: True
+- previous_results_can_be_called_reproduction: False
+- reason: Current 3DMatch results are mini/proxy outputs; exact official PIR labels/full benchmark assets are not verified locally.
+
+## Asset Hit Sample
+- D:\coding\C\GMTracker\.gitignore :: ['GMTracker']
+- D:\coding\C\GMTracker\.gitmodules :: ['GMTracker']
+- D:\coding\C\GMTracker\cross_validation.py :: ['GMTracker']
+- D:\coding\C\GMTracker\gmtracker_app.py :: ['GMTracker']
+- D:\coding\C\GMTracker\LICENSE :: ['GMTracker']
+- D:\coding\C\GMTracker\linear_interpolation.py :: ['GMTracker']
+- D:\coding\C\GMTracker\motchallenge_tracking.py :: ['GMTracker']
+- D:\coding\C\GMTracker\README.md :: ['GMTracker']
+- D:\coding\C\GMTracker\requirements.txt :: ['GMTracker']
+- D:\coding\C\GMTracker\show_results.py :: ['GMTracker']
+- D:\coding\C\GMTracker\trainGMMOT.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\.flake8 :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\.git :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\.gitignore :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\.isort.cfg :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\.style.yapf :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\LICENSE :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\linter.sh :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\README.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\requirements.txt :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\setup.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_osnet_ain_x1_0_softmax_256x128_amsgrad_cosine.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_osnet_ibn_x1_0_softmax_256x128_amsgrad.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_osnet_x0_25_softmax_256x128_amsgrad.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_osnet_x0_5_softmax_256x128_amsgrad.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_osnet_x0_75_softmax_256x128_amsgrad.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_osnet_x1_0_softmax_256x128_amsgrad.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_osnet_x1_0_softmax_256x128_amsgrad_cosine.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_r50fc512_softmax_256x128_amsgrad.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\configs\im_r50_softmax_256x128_amsgrad.yaml :: ['GMTracker', 'config', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\docs\AWESOME_REID.md :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\conf.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\datasets.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\evaluation.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\index.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\Makefile :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\MODEL_ZOO.md :: ['GMTracker', 'model']
+- D:\coding\C\GMTracker\deep-person-reid\docs\requirements.txt :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\user_guide.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\figures\actmap.jpg :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\figures\ranking_results.jpg :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\pkg\data.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\pkg\engine.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\pkg\losses.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\pkg\metrics.rst :: ['GMTracker', 'metrics']
+- D:\coding\C\GMTracker\deep-person-reid\docs\pkg\models.rst :: ['GMTracker', 'model']
+- D:\coding\C\GMTracker\deep-person-reid\docs\pkg\optim.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\docs\pkg\utils.rst :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\README.md :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\default_parser.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\main.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\README.md :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\train.sh :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\datasets\dataset.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\datasets\pa100k.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\datasets\__init__.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\models\osnet.py :: ['GMTracker', 'model']
+- D:\coding\C\GMTracker\deep-person-reid\projects\attribute_recognition\models\__init__.py :: ['GMTracker', 'model']
+- D:\coding\C\GMTracker\deep-person-reid\projects\DML\default_config.py :: ['GMTracker', 'config']
+- D:\coding\C\GMTracker\deep-person-reid\projects\DML\dml.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\DML\im_osnet_x1_0_dml_256x128_amsgrad_cosine.yaml :: ['GMTracker', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\projects\DML\main.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\DML\README.md :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\OSNet_AIN\default_config.py :: ['GMTracker', 'config']
+- D:\coding\C\GMTracker\deep-person-reid\projects\OSNet_AIN\main.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\OSNet_AIN\nas.yaml :: ['GMTracker', 'yaml']
+- D:\coding\C\GMTracker\deep-person-reid\projects\OSNet_AIN\osnet_child.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\OSNet_AIN\osnet_search.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\OSNet_AIN\README.md :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\projects\OSNet_AIN\softmax_nas.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\scripts\default_config.py :: ['GMTracker', 'config']
+- D:\coding\C\GMTracker\deep-person-reid\scripts\main.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\tools\compute_mean_std.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\tools\visualize_actmap.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\__init__.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datamanager.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\sampler.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\transforms.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\__init__.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\dataset.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\__init__.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\cuhk01.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\cuhk02.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\cuhk03.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\dukemtmcreid.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\grid.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\ilids.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\market1501.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\msmt17.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\prid.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\sensereid.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\viper.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\image\__init__.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\video\dukemtmcvidreid.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\video\ilidsvid.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\video\mars.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\video\prid2011.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\data\datasets\video\__init__.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\engine\engine.py :: ['GMTracker']
+- D:\coding\C\GMTracker\deep-person-reid\torchreid\engine\__init__.py :: ['GMTracker']

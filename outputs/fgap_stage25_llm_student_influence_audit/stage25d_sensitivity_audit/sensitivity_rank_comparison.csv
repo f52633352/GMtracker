@@ -1,0 +1,6 @@
+pair_id,rank_comparison_available,reason,stage21_mean_sensitivity,stage24_mean_sensitivity
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,False,Stage 24 did not save rerun sensitivity artifacts.,0.24703696147999826,
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,False,Stage 24 did not save rerun sensitivity artifacts.,0.26192551677975606,
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,False,Stage 24 did not save rerun sensitivity artifacts.,0.24607497711841775,
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,False,Stage 24 did not save rerun sensitivity artifacts.,0.27066387416448445,
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,False,Stage 24 did not save rerun sensitivity artifacts.,0.2245055465961705,

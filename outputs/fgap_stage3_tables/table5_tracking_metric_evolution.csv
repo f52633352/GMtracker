@@ -1,0 +1,7 @@
+stage,strategy,sequences,frames,dMOTA,dIDF1,dSwitches,candidate_reduction,repair_rate,fallback_rate,invariant,conclusion
+Stage 2E baseline,baseline_full_gm_adapter,"MOT17-05,09",100,0,0,0,0,0,0,1,baseline
+Stage 2E FGAP fixed k=2,fgap_strict_sensitivity_topk_fixed,"MOT17-05,09",100,0.0,0.0015082956259426794,0.0,0.5157100340136054,0.0,NA,1.0,controlled internal
+Stage 2F FGAP fixed k=2 larger,fgap_strict_sensitivity_topk_fixed,"MOT17-02,05,09,10",200,-0.0052742779708706555,-0.01325006235363324,22.0,0.674991659035426,0.005,NA,1.0,controlled internal
+Stage 2F-fix adaptive-k,sensitivity_topk_adaptive_k,"MOT17-02,05,09,10",200,-0.001644090326051062,-0.002371655994414801,7.0,0.4260980794921296,0.0,0.0,1.0,controlled internal
+Stage 2G expand-on-risk,adaptive_k_expand_on_risk,"MOT17-02,05,09,10",200,-0.0018923524908971423,-0.0007818308751780245,8.0,0.3383689089953585,0.0,0.0,1.0,controlled internal
+Stage 2H adaptive_k_affinity_motion_union,adaptive_k_affinity_motion_union,"MOT17-02,05,09,10",200,0.0003420069927175806,-0.001046801728384117,-1.0,0.33008025653508455,0.0,0.0,1.0,controlled internal

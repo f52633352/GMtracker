@@ -1,0 +1,12 @@
+{
+  "tables": [
+    "table1_stage_summary.csv",
+    "table2_synthetic_results.csv",
+    "table3_pairwise_results.csv",
+    "table4_sequence_dryrun_results.csv",
+    "table5_tracking_metric_evolution.csv",
+    "table6_best_final_controlled_tracking.csv"
+  ],
+  "missing_sources": [],
+  "caveat": "controlled internal evaluation, not official MOTChallenge benchmark"
+}

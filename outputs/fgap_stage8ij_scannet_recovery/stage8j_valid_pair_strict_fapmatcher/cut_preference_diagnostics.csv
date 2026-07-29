@@ -1,0 +1,4 @@
+pair_id,method,high_sensitivity_edges_cut_rate,low_sensitivity_edges_cut_rate,low_minus_high_cut_rate,candidate_reduction
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,FAPMatcher,0.87109375,0.8830980392156862,0.012004289215686192,0.875
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,FAPMatcher,0.861328125,0.8751260080645161,0.013797883064516125,0.875
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,FAPMatcher,0.83984375,0.8497844019497562,0.00994065194975624,0.875

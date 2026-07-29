@@ -1,0 +1,9 @@
+claim,status
+MOT17 controlled core+MTML metrics,SUPPORTED_CONTROLLED
+ScanNet LoFTR external-baseline locked rerun,SUPPORTED_EXTERNAL_BASELINE
+3DMatch CPU-smoke candidate reduction,SUPPORTED_CPU_SMOKE
+official MOTChallenge,NOT_ALLOWED
+official 3DMatch,NOT_ALLOWED
+original GMatcher reproduction,NOT_ALLOWED
+SOTA,NOT_ALLOWED
+full benchmark completion,NOT_ALLOWED

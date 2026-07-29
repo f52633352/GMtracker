@@ -1,0 +1,28 @@
+task,metric,status,evidence_level,source_artifact,acceptable,reason
+MOT17,MOTA,present,controlled_subset,patched ledger,true,
+MOT17,IDF1,present,controlled_subset,patched ledger,true,
+MOT17,FP,present,controlled_subset,patched ledger,true,
+MOT17,FN,present,controlled_subset,patched ledger,true,
+MOT17,IDs,present,controlled_subset,patched ledger,true,
+MOT17,Precision,present,controlled_subset,patched ledger,true,
+MOT17,Recall,present,controlled_subset,patched ledger,true,
+MOT17,candidate_reduction,present,controlled_subset,patched ledger,true,
+ScanNet,AUC@5,present,external_baseline_metric_aligned,patched ledger,true,
+ScanNet,AUC@10,present,external_baseline_metric_aligned,patched ledger,true,
+ScanNet,AUC@20,present,external_baseline_metric_aligned,patched ledger,true,
+ScanNet,P,present,external_baseline_metric_aligned,patched ledger,true,
+ScanNet,MS,present,external_baseline_metric_aligned,patched ledger,true,
+ScanNet,candidate_reduction,present,external_baseline_metric_aligned,patched ledger,true,
+3DMatch,FMR,present,cpu_smoke,patched ledger,true,
+3DMatch,IR,present,cpu_smoke,patched ledger,true,
+3DMatch,RR,present,cpu_smoke,patched ledger,true,
+3DMatch,RRE,present,cpu_smoke,patched ledger,true,
+3DMatch,RTE,present,cpu_smoke,patched ledger,true,
+3DMatch,candidate_reduction,present,cpu_smoke,patched ledger,true,
+MOT17,HOTA,missing,controlled_subset,Stage 33A missing metrics,true,TOOL_UNAVAILABLE
+MOT17,DetA,missing,controlled_subset,Stage 33A missing metrics,true,TOOL_UNAVAILABLE
+MOT17,AssA,missing,controlled_subset,Stage 33A missing metrics,true,TOOL_UNAVAILABLE
+MOT17,LocA,missing,controlled_subset,Stage 33A missing metrics,true,TOOL_UNAVAILABLE
+MOT17,MT,missing,controlled_subset,Stage 33A missing metrics,true,NOT_EMITTED_BY_CONTROLLED_EVAL
+MOT17,ML,missing,controlled_subset,Stage 33A missing metrics,true,NOT_EMITTED_BY_CONTROLLED_EVAL
+3DMatch,PIR,missing,cpu_smoke,patched ledger,true for CPU-smoke caveat,exact PIR labels unavailable

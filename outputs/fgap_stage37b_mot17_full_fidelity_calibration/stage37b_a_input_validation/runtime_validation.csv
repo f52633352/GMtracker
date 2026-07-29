@@ -1,0 +1,6 @@
+package,available,version_or_error
+torch,True,2.12.1+cpu
+scipy,True,1.18.0
+motmetrics,True,1.4.0
+numpy,True,2.5.0
+pandas,True,3.0.3

@@ -1,0 +1,13 @@
+{
+  "source_table": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage3_tables\\table6_best_final_controlled_tracking.csv",
+  "data_fraction_requested": 0.2,
+  "deterministic_subset": true,
+  "sequences": [
+    "MOT17-02",
+    "MOT17-05",
+    "MOT17-09",
+    "MOT17-10",
+    "OVERALL"
+  ],
+  "frames": "controlled 50-frame subset where available"
+}

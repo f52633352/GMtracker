@@ -1,0 +1,3 @@
+repo,expected_checkpoint,found,download_url,estimated_size,approval_required
+LoFTR,indoor_ds.ckpt or pretrained indoor LoFTR checkpoint,False,see repository README/releases,unknown,True
+QuadTreeAttention,"LoFTR/QuadTree indoor ScanNet checkpoint, often used by FeatureMatching configs",False,see repository README/releases,unknown,True

@@ -1,0 +1,4 @@
+task,baseline,method,baseline_core,method_core,candidate_reduction,quality_delta,classification
+MOT17,baseline_full_gm_adapter,FGAP_adaptive_k_affinity_motion_union,"MOTA 0.7330010478925109, IDF1 0.7796627106328159","MOTA 0.7333430548852284, IDF1 0.7786159089044318",0.33008025653508455,MOTA +0.000342; IDF1 -0.001047; IDs -1,USABLE_WITH_CAVEATS
+ScanNet,LoFTR corrected baseline,FAPMatcher-LoFTR,"AUC20 66.65039858029819, P 61.50829576922657","AUC20 72.02774860695216, P 73.4875299265299",0.24996957783372645,AUC/P/MS improved on held-out split,STRONG_USABLE
+3DMatch,GeoTransformer CPU-smoke baseline,Locked Stage28 LLM/Student,"IR 0.01723592887066461, RR 0.125","IR 0.01798226546052337, RR 0.125",0.5999977627442525,small/mixed CPU-smoke gain; RRE/RTE mixed,MIXED_SUPPORTING_ONLY

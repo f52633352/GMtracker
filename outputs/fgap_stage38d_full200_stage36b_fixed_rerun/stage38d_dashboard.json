@@ -1,0 +1,46 @@
+{
+  "protected_source_diff": "CLEAN",
+  "split_validated": true,
+  "full200_rerun_success": true,
+  "stage38d_metrics": {
+    "method": "MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B",
+    "sequence": "OVERALL",
+    "frames": 200.0,
+    "MOTA": 0.7253153373766115,
+    "IDF1": 0.7811231172656364,
+    "FP": 0.0,
+    "FN": 707.0,
+    "IDs": 50.0,
+    "Precision": 1.0,
+    "Recall": 0.7387319108726289,
+    "candidate_reduction": 0.4979337026290337,
+    "metric_status": "fresh_recomputed_stage36b_controlled"
+  },
+  "stage33a_reference_metrics": {
+    "MOTA": 0.7333430548852284,
+    "IDF1": 0.7786159089044318,
+    "FP": 0.0,
+    "FN": 707.0,
+    "IDs": 14.0,
+    "Precision": 1.0,
+    "Recall": 0.7387319108726289,
+    "candidate_reduction": 0.33008025653508455
+  },
+  "previous_stage36b_reference_metrics": {
+    "MOTA": 0.7253153373766115,
+    "IDF1": 0.7811231172656364,
+    "FP": 0.0,
+    "FN": 707.0,
+    "IDs": 50.0,
+    "Precision": 1.0,
+    "Recall": 0.7387319108726289,
+    "candidate_reduction": 0.4979337026290337
+  },
+  "candidate_reduction": 0.4979337026290337,
+  "comparison_classification": "FULL200_REPRODUCES_STAGE36B_QUALITY_COST",
+  "migration_caused_quality_drop": false,
+  "full_fidelity_tradeoff_confirmed_on_200": true,
+  "need_stage37b_grid_rerun": false,
+  "blockers": [],
+  "recommended_next_action": "Do not rerun Stage37B grid; keep Stage33A as practical MOT row and full-fidelity as caveated method-chain evidence."
+}

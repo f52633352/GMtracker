@@ -1,0 +1,2 @@
+checkpoint_path,load_ready,num_keys,top_keys,status
+D:\coding\C\GMTracker\external\threedmatch_baselines\checkpoints\geotransformer\geotransformer-3dmatch.pth.tar,True,3,epoch;iteration;model,OK

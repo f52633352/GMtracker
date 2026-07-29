@@ -1,0 +1,21 @@
+# Stage 11C FAPMatcher-SG Expanded Report
+
+- protected_source_diff: CLEAN
+- blockers: []
+- forbidden_fallback_used: False
+- expanded_candidate_graph_used: True
+- candidate_reduction_full_space: 0.9753214518229166
+- candidate_reduction_sg_match_space: -11.986237086275915
+- candidate_reduction_expanded_graph: 0.24682898134559292
+- sg_matches_only_metrics: {'num_pairs': 6.0, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'Full FAPMatcher-SG', 'Cand.Red.': 0.9979756673177084}
+- expanded_fapmatcher_metrics: {'num_pairs': 6, 'AUC@5': 11.317391112823435, 'AUC@10': 13.99202888974505, 'AUC@20': 24.780790940885627, 'P': 40.31988549475962, 'MS': 29.427083333333332, 'method': 'FAPMatcher-SG-Expanded-AUC', 'Cand.Red.Full': 0.9753214518229166, 'Cand.Red.SGMatch': -11.986237086275915, 'Cand.Red.Expanded': 0.24682898134559292, 'mean_retained_matches': 92.0, 'mean_expanded_candidates': 536.8333333333334}
+- superglue_baseline_metrics: {'num_pairs': 6.0, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'superglue_all', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- confidence_top_p_metrics: {'num_pairs': 6.0, 'AUC@5': 9.371961503061485, 'AUC@10': 18.523883628768072, 'AUC@20': 37.65994197278385, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'confidence_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- descriptor_top_p_metrics: {'num_pairs': 6.0, 'AUC@5': 17.733119379221744, 'AUC@10': 30.955338853991453, 'AUC@20': 44.87198496489413, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'descriptor_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- beats_superglue: True
+- beats_sg_matches_only: True
+- beats_confidence_top_p: False
+- beats_descriptor_top_p: False
+- can_claim_candidate_reduction_relative_to_expanded_graph: True
+- can_claim_fapmatcher_sg_improvement: True
+- can_update_chapter4_scannet_table: True

@@ -1,0 +1,5 @@
+sequence,frames,source,same_split_verified
+MOT17-02,50,outputs/fgap_stage33a_mot17_metric_completion,True
+MOT17-05,50,outputs/fgap_stage33a_mot17_metric_completion,True
+MOT17-09,50,outputs/fgap_stage33a_mot17_metric_completion,True
+MOT17-10,50,outputs/fgap_stage33a_mot17_metric_completion,True

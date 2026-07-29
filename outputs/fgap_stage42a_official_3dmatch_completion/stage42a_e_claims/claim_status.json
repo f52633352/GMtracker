@@ -1,0 +1,22 @@
+{
+  "official_3dmatch_route_completed": false,
+  "exact_pir_recovered": false,
+  "cpu_smoke_should_move_to_supplemental": true,
+  "can_claim": [
+    "3DMatch CPU-smoke retained-ID evaluation remains supplemental.",
+    "Official route is audited with precise blockers."
+  ],
+  "cannot_claim": [
+    "official 3DMatch benchmark",
+    "official GeoTransformer reproduction",
+    "exact PIR",
+    "paper Table XII equivalence"
+  ],
+  "recommended_final_placement": "Move CPU-smoke 3DMatch to supplemental or caveated supporting evidence unless official CUDA/dataset/PIR route is completed.",
+  "blockers": [
+    "BLOCKED_MISSING_OFFICIAL_3DMATCH_DATA_LAYOUT_METADATA_OR_PTH",
+    "BLOCKED_ENVIRONMENT_TORCH_CUDA_UNAVAILABLE",
+    "BLOCKED_ENVIRONMENT_NVCC_UNAVAILABLE",
+    "BLOCKED_ENVIRONMENT_GEOTRANSFORMER_EXT_NOT_IMPORTABLE"
+  ]
+}

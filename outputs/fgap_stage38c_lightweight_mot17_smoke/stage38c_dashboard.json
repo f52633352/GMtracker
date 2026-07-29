@@ -1,0 +1,53 @@
+{
+  "protected_source_diff": "CLEAN",
+  "data_sanity_passed": true,
+  "lightweight_split_frame_count": 80,
+  "baseline_stage33a_sanity_passed": true,
+  "full_fidelity_smoke_success": true,
+  "lightweight_baseline_metrics": {
+    "method": "baseline_full_gm_adapter",
+    "frames": "80.0",
+    "MOTA": "0.8149994133875244",
+    "IDF1": "0.8737114235545023",
+    "FP": "0.0",
+    "FN": "214.0",
+    "IDs": "3.0",
+    "Precision": "1.0",
+    "Recall": "0.8191430597963641",
+    "candidate_reduction": "0.0",
+    "metric_status": "fresh_lightweight_controlled"
+  },
+  "lightweight_stage33a_metrics": {
+    "method": "FGAP_adaptive_k_affinity_motion_union",
+    "frames": "80.0",
+    "MOTA": "0.8149994133875244",
+    "IDF1": "0.8737114235545023",
+    "FP": "0.0",
+    "FN": "214.0",
+    "IDs": "3.0",
+    "Precision": "1.0",
+    "Recall": "0.8191430597963641",
+    "candidate_reduction": "0.370944497708504",
+    "metric_status": "fresh_lightweight_controlled"
+  },
+  "lightweight_full_fidelity_metrics": {
+    "method": "MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B",
+    "sequence": "OVERALL",
+    "frames": "80.0",
+    "MOTA": "0.8163806288571376",
+    "IDF1": "0.8671754758420839",
+    "FP": "0.0",
+    "FN": "214.0",
+    "IDs": "2.0",
+    "Precision": "1.0",
+    "Recall": "0.8191430597963641",
+    "candidate_reduction": "0.49891458941537536",
+    "metric_status": "fresh_recomputed_stage36b_controlled"
+  },
+  "candidate_reduction": "0.49891458941537536",
+  "migrated_data_usable": true,
+  "method_tradeoff_likely": false,
+  "need_200_frame_rerun": true,
+  "blockers": [],
+  "recommended_next_action": "Run only the 200-frame fixed Stage36B rerun before drawing conclusions; do not run the 10,368-config grid."
+}

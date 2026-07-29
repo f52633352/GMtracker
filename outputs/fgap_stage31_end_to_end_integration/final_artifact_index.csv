@@ -1,0 +1,11 @@
+artifact,path,exists,bytes
+stage30_dashboard.json,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30_dashboard.json,True,1850
+stage30_report.md,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30_report.md,True,1616
+final_experiment_ledger.csv,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30b_ledger\final_experiment_ledger.csv,True,5023
+claim_audit_matrix.csv,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30c_claim_audit\claim_audit_matrix.csv,True,1886
+table_main_evidence.md,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30d_paper_tables\table_main_evidence.md,True,670
+table_scannet.md,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30d_paper_tables\table_scannet.md,True,308
+table_3dmatch_cpu_smoke.md,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30d_paper_tables\table_3dmatch_cpu_smoke.md,True,621
+table_method_fidelity.md,D:\coding\C\GMTracker\outputs\fgap_stage30_final_experiment_ledger\stage30d_paper_tables\table_method_fidelity.md,True,566
+stage29_dashboard.json,D:\coding\C\GMTracker\outputs\fgap_stage29_all80_cpu_smoke_locked_eval\stage29_dashboard.json,True,3479
+variant_summary_metrics.csv,D:\coding\C\GMTracker\outputs\fgap_stage29_all80_cpu_smoke_locked_eval\stage29e_variant_eval\variant_summary_metrics.csv,True,1174

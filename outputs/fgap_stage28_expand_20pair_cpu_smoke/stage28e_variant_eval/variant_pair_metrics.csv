@@ -1,0 +1,201 @@
+pair_id,PIR,PIR_proxy,FMR_pair_success,IR,RR_pair_success,RRE,RTE,num_matches,num_inliers,candidate_reduction,metric_status,method,seed
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.256662265074066,0.45268544336766997,4458,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.012886404289834,0.34242816018887995,4391,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,10.647118895753344,0.4357466318589678,4749,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,20.032442730082522,0.14204764866005187,3530,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.00027800945232137893,True,13.286741079989255,0.1465289807331669,3597,1,0.0,ok,GeoTransformer CPU-smoke baseline,
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.06614128905150576,True,7.492390816815138,0.09073249984564993,3553,235,0.0,ok,GeoTransformer CPU-smoke baseline,
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,9.917478029298806,0.9664045113740087,4893,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.725450332916312,0.0850511334337738,4590,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.024963895192902825,False,12.696124356674506,0.5190473641509681,4847,121,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.11515863689776733,True,6.620860001028019,0.075803566263948,4255,490,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4464751958224543,True,5.021696956484638,0.232943478797972,6128,2736,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.00421417947446703,False,72.32535031694076,0.9297321326158544,4034,17,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.014018691588785047,False,21.52625859039643,0.5135831347023787,4280,60,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.485053150236396,0.9934095407186773,3771,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.000822143052891203,False,82.18224763082694,1.2925708987742994,3649,3,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.93775656997337,0.516865108362232,3859,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.291562055308706,0.17016060701282643,3398,0,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.026752384902530072,False,20.17133760965925,0.8613717743115643,4822,129,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.07167235494880546,True,7.787907137850069,0.0753494242407004,4981,357,0.0,ok,GeoTransformer CPU-smoke baseline,
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.0029425079221367134,True,7.208104975884092,0.11410691777541367,4418,13,0.0,ok,GeoTransformer CPU-smoke baseline,
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.715046345932517,0.4521118812746695,2229,0,0.5,ok,LOCAL_PROXY_ONLY,
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.307952668702697,0.3479797749432709,2196,0,0.4998861307219312,ok,LOCAL_PROXY_ONLY,
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,9.879052600863739,0.43457616667755994,2374,0,0.500105285323226,ok,LOCAL_PROXY_ONLY,
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,19.863325761121068,0.15221927790572196,1765,0,0.5,ok,LOCAL_PROXY_ONLY,
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0,True,12.550277443383509,0.15493166655956286,1798,0,0.5001390047261607,ok,LOCAL_PROXY_ONLY,
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.08220720720720721,True,4.756010460493896,0.10739842861701958,1776,146,0.5001407261469182,ok,LOCAL_PROXY_ONLY,
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.17167460273935,0.9740147323295275,2446,0,0.5001021867974658,ok,LOCAL_PROXY_ONLY,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.765790285750775,0.08538403362350656,2295,0,0.5,ok,LOCAL_PROXY_ONLY,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.026402640264026403,False,12.305115418,0.503517401340353,2424,64,0.49989684340829377,ok,LOCAL_PROXY_ONLY,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.10667293233082707,True,14.301437315018253,0.12481439972124986,2128,227,0.49988249118683903,ok,LOCAL_PROXY_ONLY,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.48204960835509136,True,4.987054202263258,0.23099937996715403,3064,1477,0.5,ok,LOCAL_PROXY_ONLY,
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0074367873078829945,False,70.18919922430403,0.9040287221348681,2017,15,0.5,ok,LOCAL_PROXY_ONLY,
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.014485981308411215,False,20.741816775947544,0.4918864477220499,2140,31,0.5,ok,LOCAL_PROXY_ONLY,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.39728751829893,0.9873251934369758,1886,0,0.49986740917528505,ok,LOCAL_PROXY_ONLY,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0010964912280701754,False,82.99967125614687,1.2961538986603411,1824,2,0.5001370238421485,ok,LOCAL_PROXY_ONLY,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.90163333096698,0.5089842058610309,1930,0,0.49987043275459964,ok,LOCAL_PROXY_ONLY,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.767877477503923,0.15602615541296513,1699,0,0.5,ok,LOCAL_PROXY_ONLY,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.025300705101617586,False,20.261971356726647,0.8631237648214026,2411,61,0.5,ok,LOCAL_PROXY_ONLY,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.053413654618473895,True,7.75820511925025,0.07856783509047928,2490,133,0.5001003814495082,ok,LOCAL_PROXY_ONLY,
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.005885015844273427,True,7.3886882792982895,0.11407223163311674,2209,13,0.5,ok,LOCAL_PROXY_ONLY,
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.55063256242717,0.4533184601537264,1783,0,0.6000448631673396,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.399128799726554,0.34977706572962897,1756,0,0.600091095422455,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,9.839702160875206,0.43408782466741036,1900,0,0.5999157717414192,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,19.83206684677954,0.15077246517817358,1412,0,0.6,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0,True,12.477974401929789,0.1552265020113674,1439,0,0.5999443981095357,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.08374384236453201,True,4.63294924890952,0.10549253973561848,1421,119,0.6000562904587672,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.126609923616254,0.9741604013275834,1957,0,0.6000408747189863,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.876946079892326,0.08246661867162657,1836,0,0.6,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.027333677153171736,False,12.220012938523816,0.501369368234554,1939,53,0.5999587373633175,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.10810810810810811,True,14.702092664039439,0.12387849273636509,1702,184,0.6,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.48184414524683805,True,5.021948068045103,0.23206928776488062,2451,1181,0.6000326370757181,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0055762081784386614,False,70.27212446601311,0.9049055463203126,1614,9,0.599900842835895,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.014602803738317757,False,20.65404329040269,0.4878250161532353,1712,25,0.6,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.451993544261114,0.9901419920765965,1508,0,0.600106072659772,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0013698630136986301,False,83.06752127312376,1.2944963994407241,1460,2,0.5998903809262812,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.962318431248539,0.5099728014215201,1544,0,0.5998963462036797,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.559154917100944,0.15861395574939993,1359,0,0.600058858151854,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.025401762571280455,False,20.314490986786247,0.8645009063212981,1929,49,0.5999585234342597,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.05421686746987952,True,7.749756871066038,0.07897148991001385,1992,108,0.6000803051596065,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.007357102433503113,True,7.418974518011537,0.1152982428694167,1767,13,0.6000452693526482,ok,LLM_STUDENT_FULL_STAGE27_FIXED,
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.636532074963487,0.45300504052973484,1783,0,0.6000448631673396,ok,LLM_STUDENT_FULL_GRID,
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.282968452374977,0.348605441567422,1756,0,0.600091095422455,ok,LLM_STUDENT_FULL_GRID,
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,9.883164000737706,0.4339717625799146,1900,0,0.5999157717414192,ok,LLM_STUDENT_FULL_GRID,
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,19.869199983469773,0.1512073843456826,1412,0,0.6,ok,LLM_STUDENT_FULL_GRID,
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0,True,12.494550671241393,0.15507250490101784,1439,0,0.5999443981095357,ok,LLM_STUDENT_FULL_GRID,
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.08374384236453201,True,4.580125111548071,0.10814263773731789,1421,119,0.6000562904587672,ok,LLM_STUDENT_FULL_GRID,
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.151641608272632,0.9745811313242223,1957,0,0.6000408747189863,ok,LLM_STUDENT_FULL_GRID,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.730466610155837,0.08847303340078974,1836,0,0.6,ok,LLM_STUDENT_FULL_GRID,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.026817947395564725,False,12.22965865884785,0.5024576388235275,1939,52,0.5999587373633175,ok,LLM_STUDENT_FULL_GRID,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.10928319623971798,True,14.690735216755305,0.12512992251337496,1702,186,0.6,ok,LLM_STUDENT_FULL_GRID,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4875560995512036,True,4.99293031506893,0.2312123686058829,2451,1195,0.6000326370757181,ok,LLM_STUDENT_FULL_GRID,
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.004956629491945477,False,70.23953954799822,0.9023655249691378,1614,8,0.599900842835895,ok,LLM_STUDENT_FULL_GRID,
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.015186915887850467,False,20.698389002679075,0.4902247039155119,1712,26,0.6,ok,LLM_STUDENT_FULL_GRID,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.44138035012226,0.9893319026488129,1508,0,0.600106072659772,ok,LLM_STUDENT_FULL_GRID,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0013698630136986301,False,83.10774256880158,1.295855457203615,1460,2,0.5998903809262812,ok,LLM_STUDENT_FULL_GRID,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.961172132444286,0.5104479422510829,1544,0,0.5998963462036797,ok,LLM_STUDENT_FULL_GRID,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.611653624128266,0.15869687029763815,1359,0,0.600058858151854,ok,LLM_STUDENT_FULL_GRID,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.02436495593571799,False,20.325814876184058,0.8640387734011873,1929,47,0.5999585234342597,ok,LLM_STUDENT_FULL_GRID,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.050200803212851405,True,7.735226419454694,0.0796150122564013,1992,100,0.6000803051596065,ok,LLM_STUDENT_FULL_GRID,
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.007357102433503113,True,7.412642595448576,0.1151515557091752,1767,13,0.6000452693526482,ok,LLM_STUDENT_FULL_GRID,
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.625760346104336,0.45340791416390996,1783,0,0.6000448631673396,ok,confidence_top_p,
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.298646296879433,0.3488607340312467,1756,0,0.600091095422455,ok,confidence_top_p,
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,9.866032308695209,0.43413202950788066,1900,0,0.5999157717414192,ok,confidence_top_p,
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,19.86784493873003,0.15021983344576004,1412,0,0.6,ok,confidence_top_p,
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0,True,12.508649266220464,0.15470880222507827,1439,0,0.5999443981095357,ok,confidence_top_p,
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.08374384236453201,True,4.599703582789033,0.1091401050664508,1421,119,0.6000562904587672,ok,confidence_top_p,
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.13583551528778,0.9740943301012099,1957,0,0.6000408747189863,ok,confidence_top_p,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.760956385370909,0.08634590878909652,1836,0,0.6,ok,confidence_top_p,
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.02784940691077875,False,12.239725689940213,0.5025509053116262,1939,54,0.5999587373633175,ok,confidence_top_p,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.10869565217391304,True,14.51728704959104,0.12588277412636995,1702,185,0.6,ok,confidence_top_p,
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4916360669114647,True,4.99052447015749,0.23109315256952664,2451,1205,0.6000326370757181,ok,confidence_top_p,
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0055762081784386614,False,70.225486541882,0.9023916001240274,1614,9,0.599900842835895,ok,confidence_top_p,
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.016355140186915886,False,20.72617667135224,0.4913534615882328,1712,28,0.6,ok,confidence_top_p,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.4294641786809,0.9891291809576518,1508,0,0.600106072659772,ok,confidence_top_p,
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0013698630136986301,False,83.10008842253188,1.2955315019785818,1460,2,0.5998903809262812,ok,confidence_top_p,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.961310518852645,0.5095558787403364,1544,0,0.5998963462036797,ok,confidence_top_p,
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.672121269316975,0.15765789052551346,1359,0,0.600058858151854,ok,confidence_top_p,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.02436495593571799,False,20.38408760419237,0.8664045962460749,1929,47,0.5999585234342597,ok,confidence_top_p,
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,False,0.04819277108433735,True,7.745593743655883,0.07997724210733886,1992,96,0.6000803051596065,ok,confidence_top_p,
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.007357102433503113,True,7.397383715522808,0.11508251619742987,1767,13,0.6000452693526482,ok,confidence_top_p,
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.272932432994764,0.4544273888937579,1783,0,0.6000448631673396,ok,random_pruning,11
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,24.904438307996895,0.33947681466720325,1756,0,0.600091095422455,ok,random_pruning,11
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,10.125300062324445,0.42981081842455937,1900,0,0.5999157717414192,ok,random_pruning,11
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,20.263797423448693,0.15021838795085446,1412,0,0.6,ok,random_pruning,11
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0,True,12.737607723884476,0.15450176442310928,1439,0,0.5999443981095357,ok,random_pruning,11
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.06474313863476425,True,5.168713948952923,0.09963718630005058,1421,92,0.6000562904587672,ok,random_pruning,11
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.265908792684732,0.9742911552085642,1957,0,0.6000408747189863,ok,random_pruning,11
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.525041633903388,0.09067659933516839,1836,0,0.6,ok,random_pruning,11
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.02630221763795771,False,12.363132976734606,0.5010048589625427,1939,51,0.5999587373633175,ok,random_pruning,11
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.10752056404230317,True,14.09313006863986,0.11882589098171475,1702,183,0.6,ok,random_pruning,11
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4218686250509996,True,4.957800487578924,0.2305941393419551,2451,1034,0.6000326370757181,ok,random_pruning,11
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.004337050805452293,False,69.8018923114382,0.9020573536980164,1614,7,0.599900842835895,ok,random_pruning,11
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.015186915887850467,False,20.559701577741276,0.48667175327894213,1712,26,0.6,ok,random_pruning,11
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.335035898882055,0.9894042789438806,1508,0,0.600106072659772,ok,random_pruning,11
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0013698630136986301,False,82.91582756199621,1.2859963330846245,1460,2,0.5998903809262812,ok,random_pruning,11
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.969422003123432,0.5056490343871851,1544,0,0.5998963462036797,ok,random_pruning,11
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.521001196857103,0.1581424061980804,1359,0,0.600058858151854,ok,random_pruning,11
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.029030585795749093,False,20.082973961087475,0.858148312909442,1929,56,0.5999585234342597,ok,random_pruning,11
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.07028112449799197,True,7.94808962642801,0.07976835090839322,1992,140,0.6000803051596065,ok,random_pruning,11
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.001697792869269949,True,7.144679464394742,0.11159242279414429,1767,3,0.6000452693526482,ok,random_pruning,11
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.302810209014428,0.45289524220382443,1783,0,0.6000448631673396,ok,random_pruning,17
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.00977865457659,0.34194138662950607,1756,0,0.600091095422455,ok,random_pruning,17
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,10.103634241281775,0.432258725590867,1900,0,0.5999157717414192,ok,random_pruning,17
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,20.113765333515445,0.14998825596677132,1412,0,0.6,ok,random_pruning,17
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0006949270326615705,True,13.156239667014024,0.15254052353796418,1439,1,0.5999443981095357,ok,random_pruning,17
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.0633356790992259,True,4.878864677537769,0.11070339977059394,1421,90,0.6000562904587672,ok,random_pruning,17
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.228875686291458,0.9731931888959524,1957,0,0.6000408747189863,ok,random_pruning,17
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.685245656149196,0.086646226785141,1836,0,0.6,ok,random_pruning,17
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.025786487880350695,False,12.355039573753269,0.5002778348862267,1939,50,0.5999587373633175,ok,random_pruning,17
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.11809635722679201,True,12.764927805576479,0.11380121276711419,1702,201,0.6,ok,random_pruning,17
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4500203998368013,True,4.977202855135136,0.2320953847923979,2451,1103,0.6000326370757181,ok,random_pruning,17
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0037174721189591076,False,70.49025716247995,0.9091517657619766,1614,6,0.599900842835895,ok,random_pruning,17
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.012850467289719626,False,20.370724667374994,0.48227551232367,1712,22,0.6,ok,random_pruning,17
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.27333347818181,0.9930029953807833,1508,0,0.600106072659772,ok,random_pruning,17
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0013698630136986301,False,82.70541673777927,1.2906247704690574,1460,2,0.5998903809262812,ok,random_pruning,17
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.82000736177111,0.5115810419204272,1544,0,0.5998963462036797,ok,random_pruning,17
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.811518022991887,0.1553771485828341,1359,0,0.600058858151854,ok,random_pruning,17
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.027993779160186624,False,20.180575302315106,0.8587860043413783,1929,54,0.5999585234342597,ok,random_pruning,17
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.06927710843373494,True,8.007437712167693,0.08125329012084254,1992,138,0.6000803051596065,ok,random_pruning,17
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.0005659309564233164,True,7.072448649254016,0.1121074575972133,1767,1,0.6000452693526482,ok,random_pruning,17
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.288416055629956,0.451999729020198,1783,0,0.6000448631673396,ok,random_pruning,23
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,24.984220686290595,0.3410840788597766,1756,0,0.600091095422455,ok,random_pruning,23
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,10.067051906230155,0.43180483814541964,1900,0,0.5999157717414192,ok,random_pruning,23
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,19.89678191336595,0.14578928315726228,1412,0,0.6,ok,random_pruning,23
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0006949270326615705,True,13.031267708389755,0.15237866282712995,1439,1,0.5999443981095357,ok,random_pruning,23
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.06474313863476425,True,4.651727260223875,0.10676036202085809,1421,92,0.6000562904587672,ok,random_pruning,23
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.233857236497721,0.9727014360255315,1957,0,0.6000408747189863,ok,random_pruning,23
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.580178946822178,0.08395477720729394,1836,0,0.6,ok,random_pruning,23
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.02320783909231563,False,12.341425326913296,0.5025643956286082,1939,45,0.5999587373633175,ok,random_pruning,23
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.11398354876615746,True,14.967945832369313,0.11474593946404105,1702,194,0.6,ok,random_pruning,23
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4434924520603835,True,4.909548671126369,0.22981708479847981,2451,1087,0.6000326370757181,ok,random_pruning,23
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.004337050805452293,False,70.3594330805057,0.9093630103596468,1614,7,0.599900842835895,ok,random_pruning,23
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.012266355140186916,False,20.469273897703804,0.4841919509934229,1712,21,0.6,ok,random_pruning,23
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.51676691750407,0.9923779737578928,1508,0,0.600106072659772,ok,random_pruning,23
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0006849315068493151,False,82.78549585829911,1.2896575923820146,1460,1,0.5998903809262812,ok,random_pruning,23
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.878077547566656,0.5065424231245219,1544,0,0.5998963462036797,ok,random_pruning,23
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.4560775796277,0.1638979094934988,1359,0,0.600058858151854,ok,random_pruning,23
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.02592016588906169,False,20.22171525390353,0.861491060520479,1929,50,0.5999585234342597,ok,random_pruning,23
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.08283132530120482,True,7.664061344009226,0.07416964696513167,1992,165,0.6000803051596065,ok,random_pruning,23
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.003395585738539898,True,7.098859230080531,0.11272740593053283,1767,6,0.6000452693526482,ok,random_pruning,23
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.31757556597212,0.4513285983507296,1783,0,0.6000448631673396,ok,random_pruning,29
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,24.89485625878594,0.3413650031356038,1756,0,0.600091095422455,ok,random_pruning,29
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,9.975914517723977,0.4334624669875202,1900,0,0.5999157717414192,ok,random_pruning,29
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,20.097266528635842,0.15142788911501195,1412,0,0.6,ok,random_pruning,29
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0006949270326615705,True,13.027952036849813,0.1525850831489842,1439,1,0.5999443981095357,ok,random_pruning,29
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.06896551724137931,True,4.86426621677557,0.10218558669206104,1421,98,0.6000562904587672,ok,random_pruning,29
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.16856439928309,0.9683424903676331,1957,0,0.6000408747189863,ok,random_pruning,29
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.690079458817937,0.08477620784775465,1836,0,0.6,ok,random_pruning,29
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.022692109334708613,False,12.515845588859552,0.5079444674253438,1939,44,0.5999587373633175,ok,random_pruning,29
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.10869565217391304,True,13.596572987312515,0.11101763715628028,1702,185,0.6,ok,random_pruning,29
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4532843737250102,True,4.964159734144737,0.23076319511306387,2451,1111,0.6000326370757181,ok,random_pruning,29
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0037174721189591076,False,70.48469431443606,0.9106139129903327,1614,6,0.599900842835895,ok,random_pruning,29
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.017523364485981307,False,20.394495151609334,0.4798230198951013,1712,30,0.6,ok,random_pruning,29
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.43838475448956,0.9917758561612589,1508,0,0.600106072659772,ok,random_pruning,29
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0006849315068493151,False,82.85048653070228,1.2867557179358795,1460,1,0.5998903809262812,ok,random_pruning,29
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.959185493019511,0.5082240450163162,1544,0,0.5998963462036797,ok,random_pruning,29
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.694149503590175,0.1623519221112285,1359,0,0.600058858151854,ok,random_pruning,29
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.027993779160186624,False,20.13356100013851,0.860441877788789,1929,54,0.5999585234342597,ok,random_pruning,29
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.0823293172690763,True,7.868994345236643,0.07692051068846999,1992,164,0.6000803051596065,ok,random_pruning,29
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.003395585738539898,True,7.118451807340579,0.11311275278661546,1767,6,0.6000452693526482,ok,random_pruning,29
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.280419598927562,0.4512868593715941,1783,0,0.6000448631673396,ok,random_pruning,31
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.221586806889874,0.3429344700525245,1756,0,0.600091095422455,ok,random_pruning,31
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,9.910909557898949,0.42926490688327135,1900,0,0.5999157717414192,ok,random_pruning,31
+7-scenes-redkitchen__cloud_bin_49_cloud_bin_53,NA,NA,False,0.0,False,20.043315174333024,0.15180397364189344,1412,0,0.6,ok,random_pruning,31
+7-scenes-redkitchen__cloud_bin_50_cloud_bin_53,NA,NA,False,0.0,True,12.996476634074629,0.15168016290403458,1439,0,0.5999443981095357,ok,random_pruning,31
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.07459535538353272,True,5.0507582854344335,0.10072115005986222,1421,106,0.6000562904587672,ok,random_pruning,31
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,10.31488129483451,0.9750327237953401,1957,0,0.6000408747189863,ok,random_pruning,31
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,NA,NA,False,0.0,True,13.514277259421887,0.08564525134392628,1836,0,0.6,ok,random_pruning,31
+sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_44_cloud_bin_45,NA,NA,False,0.029396596183599792,False,12.324834343153091,0.4986669227802757,1939,57,0.5999587373633175,ok,random_pruning,31
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_21_cloud_bin_22,NA,NA,True,0.12103407755581669,True,12.824857915797681,0.11921028704518033,1702,206,0.6,ok,random_pruning,31
+sun3d-home_md-home_md_scan9_2012_sep_30__cloud_bin_41_cloud_bin_47,NA,NA,True,0.4500203998368013,True,4.883760453464144,0.228649783748532,2451,1103,0.6000326370757181,ok,random_pruning,31
+sun3d-hotel_uc-scan3__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0037174721189591076,False,70.218258164644,0.9082235866640336,1614,6,0.599900842835895,ok,random_pruning,31
+sun3d-hotel_uc-scan3__cloud_bin_40_cloud_bin_41,NA,NA,False,0.011098130841121495,False,20.610944886104136,0.4866906583155719,1712,19,0.6,ok,random_pruning,31
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_18_cloud_bin_22,NA,NA,False,0.0,False,34.33174035332097,0.9905041749245453,1508,0,0.600106072659772,ok,random_pruning,31
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,NA,False,0.0,False,82.64857378731638,1.2823827674186041,1460,0,0.5998903809262812,ok,random_pruning,31
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_12_cloud_bin_13,NA,NA,False,0.0,False,15.837639658013686,0.5111812988033236,1544,0,0.5998963462036797,ok,random_pruning,31
+sun3d-hotel_umd-maryland_hotel3__cloud_bin_35_cloud_bin_36,NA,NA,False,0.0,False,19.522412771178892,0.1634203328069526,1359,0,0.600058858151854,ok,random_pruning,31
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_0_cloud_bin_1,NA,NA,False,0.02695697252462416,False,20.24128676845162,0.8631170872759557,1929,52,0.5999585234342597,ok,random_pruning,31
+sun3d-mit_76_studyroom-76-1studyroom2__cloud_bin_29_cloud_bin_31,NA,NA,True,0.07329317269076305,True,7.86738979081162,0.07973593766739252,1992,146,0.6000803051596065,ok,random_pruning,31
+sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika__cloud_bin_15_cloud_bin_16,NA,NA,False,0.003961516694963215,True,7.09888564196242,0.11258532874325716,1767,7,0.6000452693526482,ok,random_pruning,31

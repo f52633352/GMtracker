@@ -1,0 +1,1 @@
+conda run -n geotransformer_cuda38 python setup.py build develop

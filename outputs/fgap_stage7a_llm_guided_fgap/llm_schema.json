@@ -1,0 +1,74 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "risk_level",
+    "probe_nodes_src",
+    "probe_nodes_tgt",
+    "candidate_priority_edges",
+    "recommended_strategy",
+    "reason_codes",
+    "short_rationale"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "probe_nodes_src": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "probe_nodes_tgt": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "candidate_priority_edges": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "integer"
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "recommended_strategy": {
+      "type": "string",
+      "enum": [
+        "fixed_k",
+        "adaptive_k",
+        "affinity_union",
+        "motion_union",
+        "fullgm_fallback"
+      ]
+    },
+    "reason_codes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "short_rationale": {
+      "type": "string"
+    }
+  }
+}

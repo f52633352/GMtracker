@@ -1,0 +1,6 @@
+actual,fixed_k,adaptive_k,affinity_union,motion_union,fullgm_fallback
+adaptive_k,0,0,0,0,0
+affinity_union,0,0,2,4,0
+fixed_k,0,0,0,0,0
+fullgm_fallback,0,0,0,0,0
+motion_union,0,0,0,0,0

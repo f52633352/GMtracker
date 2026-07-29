@@ -1,0 +1,2 @@
+mt_ml_feasible,reason,detail
+True,COMPUTED_FROM_CONTROLLED_GT_AND_TRACK_OUTPUTS,Greedy per-frame IoU>=0.5 matching over controlled subset; GT used only for metric computation.

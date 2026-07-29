@@ -1,0 +1,20 @@
+{
+  "controlled_sequences": [
+    "MOT17-02",
+    "MOT17-05",
+    "MOT17-09",
+    "MOT17-10"
+  ],
+  "frames_per_sequence": 50,
+  "total_frames": 200,
+  "tune_split": [
+    "MOT17-02",
+    "MOT17-09"
+  ],
+  "heldout_split": [
+    "MOT17-05",
+    "MOT17-10"
+  ],
+  "selection_rule": "deterministic predefined split; not selected by performance",
+  "tuning_policy": "global config selected on tune split only; held-out and all-200 are report-only"
+}

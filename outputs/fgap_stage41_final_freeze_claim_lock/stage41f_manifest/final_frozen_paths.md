@@ -1,0 +1,7 @@
+- D:\coding\C\GMTracker\outputs\fgap_stage41_final_freeze_claim_lock\stage41c_final_tables\final_table_main_evidence.md
+- D:\coding\C\GMTracker\outputs\fgap_stage41_final_freeze_claim_lock\stage41c_final_tables\final_table_mot17_controlled.md
+- D:\coding\C\GMTracker\outputs\fgap_stage41_final_freeze_claim_lock\stage41c_final_tables\final_table_scannet_external_baseline.md
+- D:\coding\C\GMTracker\outputs\fgap_stage41_final_freeze_claim_lock\stage41c_final_tables\final_table_3dmatch_cpu_smoke.md
+- D:\coding\C\GMTracker\outputs\fgap_stage41_final_freeze_claim_lock\stage41c_final_tables\final_table_method_fidelity.md
+- D:\coding\C\GMTracker\outputs\fgap_stage41_final_freeze_claim_lock\stage41c_final_tables\final_table_claims_and_caveats.md
+- D:\coding\C\GMTracker\outputs\fgap_stage41_final_freeze_claim_lock\stage41c_final_tables\final_table_missing_metrics_and_reasons.md

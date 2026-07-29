@@ -1,0 +1,7 @@
+- Official MOTChallenge benchmark.
+- Official 3DMatch reproduction.
+- Original GMatcher reproduction.
+- Official GeoTransformer reproduction.
+- SOTA.
+- Full benchmark completion.
+- Uniform MOT17 full-fidelity tracking improvement.

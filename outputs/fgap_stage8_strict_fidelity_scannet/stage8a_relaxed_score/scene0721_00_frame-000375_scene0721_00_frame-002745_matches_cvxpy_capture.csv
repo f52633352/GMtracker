@@ -1,0 +1,2 @@
+call_id,original_gpu,actual_gpu,backend_override_used,solve_success,solve_status,solve_time_sec,exception_type,exception_message,variable_size,finite
+1,True,False,True,True,optimal,1.06062090001069,,,4096,True

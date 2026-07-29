@@ -1,0 +1,49 @@
+case_id,method,evaluation_mode,k,check_name,passed,observed_value,expected_bound,message
+seed0_easy_n4_rerank0,full_gm,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_easy_n4_rerank0,full_gm,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,True,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,full_gm,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_easy_n4_rerank0,full_gm,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,1.0,1.0,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_easy_n4_rerank0,full_gm,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,full_gm,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_easy_n4_rerank0,random_topk,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_easy_n4_rerank0,random_topk,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,False,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,random_topk,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_easy_n4_rerank0,random_topk,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,0.25,0.25,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_easy_n4_rerank0,random_topk,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,random_topk,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_easy_n4_rerank0,affinity_topk,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_easy_n4_rerank0,affinity_topk,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,True,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,affinity_topk,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_easy_n4_rerank0,affinity_topk,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,1.0,1.0,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_easy_n4_rerank0,affinity_topk,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,affinity_topk,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_easy_n4_rerank0,sensitivity_topk,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_easy_n4_rerank0,sensitivity_topk,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,True,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,sensitivity_topk,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_easy_n4_rerank0,sensitivity_topk,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,1.0,1.0,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_easy_n4_rerank0,sensitivity_topk,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_easy_n4_rerank0,sensitivity_topk,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,full_gm,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_ambiguous_n4_rerank0,full_gm,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,True,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,full_gm,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,full_gm,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,1.0,1.0,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_ambiguous_n4_rerank0,full_gm,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,full_gm,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,random_topk,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_ambiguous_n4_rerank0,random_topk,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,False,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,random_topk,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,random_topk,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,0.25,0.5,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_ambiguous_n4_rerank0,random_topk,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,random_topk,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,affinity_topk,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_ambiguous_n4_rerank0,affinity_topk,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,True,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,affinity_topk,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,affinity_topk,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,1.0,1.0,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_ambiguous_n4_rerank0,affinity_topk,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,affinity_topk,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,sensitivity_topk,partition_only,2,accuracy_le_gt_same_component_retention,True,1.0,1.0,partition-only accuracy cannot exceed GT same-component retention
+seed0_ambiguous_n4_rerank0,sensitivity_topk,partition_only,2,assignment_subset_of_candidates_for_strict_mode,True,True,not_required,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,sensitivity_topk,partition_only,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf
+seed0_ambiguous_n4_rerank0,sensitivity_topk,strict_masked_pruning,2,accuracy_le_candidate_gt_pair_retention,True,1.0,1.0,strict masked pruning accuracy cannot exceed retained GT candidate-pair fraction
+seed0_ambiguous_n4_rerank0,sensitivity_topk,strict_masked_pruning,2,assignment_subset_of_candidates_for_strict_mode,True,True,True,strict masked pruning assignments must all be retained candidate edges
+seed0_ambiguous_n4_rerank0,sensitivity_topk,strict_masked_pruning,2,no_nan_no_inf,True,nan=False;inf=False,nan=False;inf=False,numerical outputs should not contain NaN or Inf

@@ -1,0 +1,4 @@
+pair_id,method,num_matches,num_inliers,precision,matching_score,pose_error_R,pose_error_t,pose_error_max,candidate_reduction,local_graphnet_success,aggregation_success,conflict_count,metric_status,metric_notes
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,FAPMatcher,64,4,0.0625,0.0625,166.64085050223204,80.0102189875986,166.64085050223204,0.875,True,True,0,ok,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,FAPMatcher,64,0,0.0,0.0,101.94360154479743,86.70841323471562,101.94360154479743,0.875,True,True,0,ok,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,FAPMatcher,64,0,0.0,0.0,101.97307721759536,50.664138492446455,101.97307721759536,0.875,True,True,0,ok,

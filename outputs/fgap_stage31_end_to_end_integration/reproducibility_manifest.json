@@ -1,0 +1,83 @@
+{
+  "repo_root": "D:\\coding\\C\\GMTracker",
+  "created_by_stage": "Stage 31",
+  "no_new_metrics_generated": true,
+  "no_llm_api_called": true,
+  "protected_files": [
+    "GMMOT/gmatching.py",
+    "GMMOT/assignment.py",
+    "utils/tracker.py",
+    "gmtracker_app.py"
+  ],
+  "primary_inputs": {
+    "stage30": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger",
+    "stage29": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage29_all80_cpu_smoke_locked_eval"
+  },
+  "artifacts": [
+    {
+      "artifact": "stage30_dashboard.json",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30_dashboard.json",
+      "exists": true,
+      "bytes": 1850
+    },
+    {
+      "artifact": "stage30_report.md",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30_report.md",
+      "exists": true,
+      "bytes": 1616
+    },
+    {
+      "artifact": "final_experiment_ledger.csv",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30b_ledger\\final_experiment_ledger.csv",
+      "exists": true,
+      "bytes": 5023
+    },
+    {
+      "artifact": "claim_audit_matrix.csv",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30c_claim_audit\\claim_audit_matrix.csv",
+      "exists": true,
+      "bytes": 1886
+    },
+    {
+      "artifact": "table_main_evidence.md",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30d_paper_tables\\table_main_evidence.md",
+      "exists": true,
+      "bytes": 670
+    },
+    {
+      "artifact": "table_scannet.md",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30d_paper_tables\\table_scannet.md",
+      "exists": true,
+      "bytes": 308
+    },
+    {
+      "artifact": "table_3dmatch_cpu_smoke.md",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30d_paper_tables\\table_3dmatch_cpu_smoke.md",
+      "exists": true,
+      "bytes": 621
+    },
+    {
+      "artifact": "table_method_fidelity.md",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30d_paper_tables\\table_method_fidelity.md",
+      "exists": true,
+      "bytes": 566
+    },
+    {
+      "artifact": "stage29_dashboard.json",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage29_all80_cpu_smoke_locked_eval\\stage29_dashboard.json",
+      "exists": true,
+      "bytes": 3479
+    },
+    {
+      "artifact": "variant_summary_metrics.csv",
+      "path": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage29_all80_cpu_smoke_locked_eval\\stage29e_variant_eval\\variant_summary_metrics.csv",
+      "exists": true,
+      "bytes": 1174
+    }
+  ],
+  "final_labels": {
+    "MOT17": "controlled_subset",
+    "ScanNet": "LoFTR-backed metric-aligned external baseline",
+    "3DMatch": "MIXED_CPU_SMOKE"
+  }
+}

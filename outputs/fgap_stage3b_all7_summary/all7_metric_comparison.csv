@@ -1,0 +1,9 @@
+sequence,dMOTA,dIDF1,dSwitches,dMisses,dFP,interpretation
+MOT17-02,-0.0026041667,-0.0010075567,3.0,0.0,0.0,switches_increased
+MOT17-04,NA,NA,NA,NA,NA,runtime_blocked_no_metrics
+MOT17-05,0.0000000000,0.0000000000,0.0,0.0,0.0,approximately_tied
+MOT17-09,0.0000000000,0.0000000000,0.0,0.0,0.0,approximately_tied
+MOT17-10,0.0039721946,-0.0031796502,-4.0,0.0,0.0,mixed
+MOT17-11,-0.0052287582,0.0535211268,4.0,0.0,0.0,switches_increased
+MOT17-13,-0.0099277978,-0.0357142857,11.0,0.0,0.0,regressed_IDF1
+OVERALL,-0.0022980880,0.0022699390,14.0,0.0,0.0,completed_six_aggregate;MOT17-04_runtime_blocked

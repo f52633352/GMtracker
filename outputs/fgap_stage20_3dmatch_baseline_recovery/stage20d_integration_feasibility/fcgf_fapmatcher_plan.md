@@ -1,0 +1,1 @@
+Use FCGF descriptors and candidate correspondences, construct local geometric graph over points, apply descriptor diffusion forgetting and edge masking, measure sensitivity from correspondence score shifts, then partition and aggregate local registration results.

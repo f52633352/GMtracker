@@ -1,0 +1,119 @@
+{
+  "protected_source_diff_status": "GIT_UNAVAILABLE_DIFF_NOT_COMPUTED",
+  "git_available": false,
+  "venv_created": true,
+  "dependencies_installed": true,
+  "torch_available": true,
+  "scipy_available": true,
+  "motmetrics_available": true,
+  "mot17_data_found": true,
+  "npytrain_gt_found": true,
+  "llm_teacher_reused": true,
+  "student_reused": true,
+  "diffusion_forgetting_used": true,
+  "edge_forgetting_used": true,
+  "measured_sensitivity_used": true,
+  "sensitivity_partition_used": true,
+  "retained_association_outputs_generated": true,
+  "full_fidelity_tracking_metrics_recomputed": true,
+  "baseline_metrics": {
+    "method": "baseline_full_gm_adapter",
+    "sequence": "OVERALL",
+    "frames": "200.0",
+    "MOTA": "0.7330010478925109",
+    "IDF1": "0.7796627106328159",
+    "FP": "0.0",
+    "FN": "707.0",
+    "IDs": "15.0",
+    "Precision": "1.0",
+    "Recall": "0.7387319108726289",
+    "candidate_reduction": "0.0",
+    "metric_status": "authoritative_stage33a_controlled_metric"
+  },
+  "stage33a_metrics": {
+    "method": "FGAP_adaptive_k_affinity_motion_union",
+    "sequence": "OVERALL",
+    "frames": "200.0",
+    "MOTA": "0.7333430548852284",
+    "IDF1": "0.7786159089044318",
+    "FP": "0.0",
+    "FN": "707.0",
+    "IDs": "14.0",
+    "Precision": "1.0",
+    "Recall": "0.7387319108726289",
+    "candidate_reduction": "0.33008025653508455",
+    "metric_status": "authoritative_stage33a_controlled_metric"
+  },
+  "full_fidelity_mot17_metrics": {
+    "method": "MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B",
+    "sequence": "OVERALL",
+    "frames": 200.0,
+    "MOTA": 0.7253153373766115,
+    "IDF1": 0.7811231172656364,
+    "FP": 0.0,
+    "FN": 707.0,
+    "IDs": 50.0,
+    "Precision": 1.0,
+    "Recall": 0.7387319108726289,
+    "candidate_reduction": 0.4979337026290337,
+    "metric_status": "fresh_recomputed_stage36b_controlled"
+  },
+  "confidence_top_p_metrics": {
+    "method": "confidence_top_p_same_retained",
+    "sequence": "OVERALL",
+    "frames": 200.0,
+    "MOTA": 0.7340803228049535,
+    "IDF1": 0.7911716273141465,
+    "FP": 0.0,
+    "FN": 707.0,
+    "IDs": 12.0,
+    "Precision": 1.0,
+    "Recall": 0.7387319108726289,
+    "candidate_reduction": "same_retained",
+    "metric_status": "fresh_recomputed_stage36b_controlled"
+  },
+  "random_metrics": {
+    "method": "random_same_retained",
+    "sequence": "OVERALL",
+    "frames": 200.0,
+    "MOTA": 0.08526162096482356,
+    "IDF1": 0.13550712644448115,
+    "FP": 0.0,
+    "FN": 707.0,
+    "IDs": 2021.0,
+    "Precision": 1.0,
+    "Recall": 0.7387319108726289,
+    "candidate_reduction": "same_retained",
+    "metric_status": "fresh_recomputed_stage36b_controlled"
+  },
+  "candidate_reduction": 0.4979337026290337,
+  "missing_mot_metrics": [
+    {
+      "metric": "HOTA",
+      "reason": "TOOL_UNAVAILABLE"
+    },
+    {
+      "metric": "DetA",
+      "reason": "TOOL_UNAVAILABLE"
+    },
+    {
+      "metric": "AssA",
+      "reason": "TOOL_UNAVAILABLE"
+    },
+    {
+      "metric": "LocA",
+      "reason": "TOOL_UNAVAILABLE"
+    },
+    {
+      "metric": "MT",
+      "reason": "NOT_EMITTED_BY_CONTROLLED_EVAL"
+    },
+    {
+      "metric": "ML",
+      "reason": "NOT_EMITTED_BY_CONTROLLED_EVAL"
+    }
+  ],
+  "method_fidelity_status": "FULL_FIDELITY_MOT17_CONTROLLED",
+  "blockers": [],
+  "recommended_next_action": "Apply Stage 36B MOT full-fidelity patch to final ledger and rerun consistency locks."
+}

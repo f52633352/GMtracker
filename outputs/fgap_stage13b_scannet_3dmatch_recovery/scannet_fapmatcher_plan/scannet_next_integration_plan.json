@@ -1,0 +1,9 @@
+{
+  "route": "AVAILABLE_EXTERNAL_BASELINE_INTEGRATION",
+  "baseline": "SuperGlue-Sanity-RecoveredConvention",
+  "fapmatcher": "baseline + full FAPMatcher chain",
+  "current_best_local_method": "FAPMatcher-SG Anchor-Preserving",
+  "can_claim_original_reproduction": false,
+  "next_action": "Keep FAPMatcher-SG Anchor-Preserving as the strongest local ScanNet path; acquire original GMatcher/QuadTree code and checkpoint before original-reproduction claims.",
+  "user_approval_needed": "approval required to clone/download original ScanNet baseline assets or checkpoints"
+}

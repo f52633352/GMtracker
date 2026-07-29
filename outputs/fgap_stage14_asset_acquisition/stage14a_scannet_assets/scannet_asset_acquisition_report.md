@@ -1,0 +1,9 @@
+- status: ORIGINAL_SCANNET_CODE_FOUND_NO_CHECKPOINT
+- local_hit_count: 608
+- original_hits_count: 5
+- checkpoint_found: False
+- external_ready: True
+- minimal_smoke_ready: True
+- checkpoint_needed: True
+- checkpoint_approval_needed: True
+- dataset_approval_needed: False

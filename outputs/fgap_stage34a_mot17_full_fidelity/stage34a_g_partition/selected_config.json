@@ -1,0 +1,9 @@
+{
+  "target": 0.5,
+  "anchor": "top75",
+  "sensitivity_keep_weight": 2.0,
+  "llm_prior_weight": 1.0,
+  "motion_protect": true,
+  "candidate_reduction": 0.5,
+  "objective_proxy": 1.303002127510727
+}

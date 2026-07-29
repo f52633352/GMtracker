@@ -1,0 +1,6 @@
+candidate_correspondence_importance,edge_region_importance,forgetting_probe_priority,pair_id,sample_index,source_node_importance,target_node_importance
+"""HIGH""","""HIGH""","""MEDIUM""",7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,0,"""MEDIUM""","""MEDIUM"""
+"""HIGH""","""HIGH""","""MEDIUM""",7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,1,"""MEDIUM""","""MEDIUM"""
+"""HIGH""","""HIGH""","""MEDIUM""",7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,2,"""MEDIUM""","""MEDIUM"""
+"""HIGH""","""HIGH""","""MEDIUM""",7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,3,"""MEDIUM""","""MEDIUM"""
+"""MEDIUM""","""HIGH""","""MEDIUM""",7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,4,"""HIGH""","""HIGH"""

@@ -1,0 +1,13 @@
+{
+  "mot_metric_alignment_status": "MOT_CONTROLLED_METRIC_ALIGNED_CORE_PLUS_MTML",
+  "missing_metric_reasons": {
+    "HOTA": "TOOL_UNAVAILABLE",
+    "DetA": "TOOL_UNAVAILABLE",
+    "AssA": "TOOL_UNAVAILABLE",
+    "LocA": "TOOL_UNAVAILABLE",
+    "MT": "COMPUTED",
+    "ML": "COMPUTED"
+  },
+  "controlled_subset_only": true,
+  "official_motchallenge_claim": false
+}

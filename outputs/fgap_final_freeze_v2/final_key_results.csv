@@ -1,0 +1,37 @@
+stage,method,metric,value,note
+7A dry,fgap_no_llm,graph_summaries,30,dry prompt package generated
+7A dry,fgap_no_llm,prompts,30,dry prompt package generated
+7A smoke,llm_teacher,parsed_predictions,3,3-case API smoke
+7A budget,llm_teacher,parsed_predictions,20,20-case teacher labels
+7B,fgap_no_llm,candidate_reduction,0.453125,LLM teacher distillation downstream comparison
+7B,fgap_no_llm,agreement_with_no_llm,1.0,assignment agreement
+7B,llm_hybrid,candidate_reduction,0.5807291666666666,LLM teacher distillation downstream comparison
+7B,llm_hybrid,agreement_with_no_llm,1.0,assignment agreement
+7B,student_probe_selection,candidate_reduction,0.6588541666666666,LLM teacher distillation downstream comparison
+7B,student_probe_selection,agreement_with_no_llm,1.0,assignment agreement
+7B,student_candidate_prior,candidate_reduction,0.6640625,LLM teacher distillation downstream comparison
+7B,student_candidate_prior,agreement_with_no_llm,1.0,assignment agreement
+7B,student_strategy_gate,candidate_reduction,0.5364583333333334,LLM teacher distillation downstream comparison
+7B,student_strategy_gate,agreement_with_no_llm,1.0,assignment agreement
+7B,student_hybrid,candidate_reduction,0.5286458333333334,LLM teacher distillation downstream comparison
+7B,student_hybrid,agreement_with_no_llm,1.0,assignment agreement
+7C/D,frozen_fgap_no_llm,candidate_reduction,0.37959566326530614,edge forgetting / patch correction comparison
+7C/D,frozen_fgap_no_llm,agreement_with_frozen_fgap,1.0,assignment agreement
+7C/D,edge_only_sensitivity,candidate_reduction,0.4370218962585034,edge forgetting / patch correction comparison
+7C/D,edge_only_sensitivity,agreement_with_frozen_fgap,1.0,assignment agreement
+7C/D,node_edge_sensitivity,candidate_reduction,0.37125885770975053,edge forgetting / patch correction comparison
+7C/D,node_edge_sensitivity,agreement_with_frozen_fgap,1.0,assignment agreement
+7C/D,student_candidate_prior_patch,candidate_reduction,0.3795301162131519,edge forgetting / patch correction comparison
+7C/D,student_candidate_prior_patch,agreement_with_frozen_fgap,1.0,assignment agreement
+7C/D,node_edge_sensitivity_patch,candidate_reduction,0.37238732993197277,edge forgetting / patch correction comparison
+7C/D,node_edge_sensitivity_patch,agreement_with_frozen_fgap,1.0,assignment agreement
+7E,frozen_fgap_no_llm,candidate_reduction,0.37959566326530614,calibrated edge/patch comparison
+7E,frozen_fgap_no_llm,assignment_agreement_with_frozen,1.0,assignment agreement
+7E,best_edge_fusion,candidate_reduction,0.4237584325396826,calibrated edge/patch comparison
+7E,best_edge_fusion,assignment_agreement_with_frozen,1.0,assignment agreement
+7E,best_edge_patch_combined,candidate_reduction,0.41259956065759634,calibrated edge/patch comparison
+7E,best_edge_patch_combined,assignment_agreement_with_frozen,1.0,assignment agreement
+7E,final_fapmatcher_calibrated,candidate_reduction,0.41259956065759634,calibrated edge/patch comparison
+7E,final_fapmatcher_calibrated,assignment_agreement_with_frozen,1.0,assignment agreement
+7E,student_candidate_prior,candidate_reduction,0.592921697845805,calibrated edge/patch comparison
+7E,student_candidate_prior,assignment_agreement_with_frozen,1.0,assignment agreement

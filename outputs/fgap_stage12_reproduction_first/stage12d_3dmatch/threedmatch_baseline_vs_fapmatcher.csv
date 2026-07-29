@@ -1,0 +1,2 @@
+task,baseline_method,fapmatcher_method,baseline_RR,fapmatcher_RR,baseline_IR,fapmatcher_IR,baseline_candidate_reduction,fapmatcher_candidate_reduction,official_reproduction,classification
+3DMatch,Full Matching mini baseline,FAPMatcher 3DMatch-mini proxy,0.2,0.4,0.012109375,0.013066576660041972,0.0,0.9861953735351563,False,MINI_PROXY_ONLY

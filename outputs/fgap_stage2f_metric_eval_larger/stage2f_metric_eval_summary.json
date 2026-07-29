@@ -1,0 +1,962 @@
+{
+  "command": "python experiments\\fgap_stage2\\run_stage2e_metric_eval.py --mot_root D:\\coding\\C\\MOT17\\train --npy_root npytrain_gt --sequences MOT17-02 MOT17-05 MOT17-09 MOT17-10 --max_frames 50 --max_age 100 --n_init 1 --fgap_k 2 --operator mean_mask --geometry_mode ones --reid_thr -1.1 --checkpoint_policy sequence_aware --strategy sensitivity_topk_fixed --methods baseline_full_gm_adapter fgap_strict_sensitivity_topk_fixed --output_dir outputs\\fgap_stage2f_metric_eval_larger",
+  "gt_infos": {
+    "MOT17-02": {
+      "source_gt": "D:\\coding\\C\\MOT17\\train\\MOT17-02-DPM\\gt\\gt.txt",
+      "output_gt": "outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-02\\gt\\gt.txt",
+      "frames": 50,
+      "total_rows_in_evaluated_frames": 2063,
+      "kept_rows": 1152,
+      "filter": "frames in evaluated set; mark==1; class in [1]"
+    },
+    "MOT17-05": {
+      "source_gt": "D:\\coding\\C\\MOT17\\train\\MOT17-05-DPM\\gt\\gt.txt",
+      "output_gt": "outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-05\\gt\\gt.txt",
+      "frames": 50,
+      "total_rows_in_evaluated_frames": 677,
+      "kept_rows": 429,
+      "filter": "frames in evaluated set; mark==1; class in [1]"
+    },
+    "MOT17-09": {
+      "source_gt": "D:\\coding\\C\\MOT17\\train\\MOT17-09-DPM\\gt\\gt.txt",
+      "output_gt": "outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-09\\gt\\gt.txt",
+      "frames": 50,
+      "total_rows_in_evaluated_frames": 730,
+      "kept_rows": 352,
+      "filter": "frames in evaluated set; mark==1; class in [1]"
+    },
+    "MOT17-10": {
+      "source_gt": "D:\\coding\\C\\MOT17\\train\\MOT17-10-DPM\\gt\\gt.txt",
+      "output_gt": "outputs\\fgap_stage2f_metric_eval_larger\\gt\\MOT17-10\\gt\\gt.txt",
+      "frames": 50,
+      "total_rows_in_evaluated_frames": 1272,
+      "kept_rows": 1007,
+      "filter": "frames in evaluated set; mark==1; class in [1]"
+    }
+  },
+  "checkpoint_dirs": {
+    "MOT17-02": "experiments\\static\\params\\0001\\fold2",
+    "MOT17-05": "experiments\\moving\\params\\0001\\fold2",
+    "MOT17-09": "experiments\\static\\params\\0001\\fold2",
+    "MOT17-10": "experiments\\moving\\params\\0001\\fold2"
+  },
+  "metric_results": [
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-02",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.7230902777777778,
+      "MOTP": 0.0,
+      "IDF1": 0.8130982367758186,
+      "IDP": 0.9687875150060024,
+      "IDR": 0.7005208333333334,
+      "mostly_tracked": 15.0,
+      "mostly_lost": 5.0,
+      "false_positives": 0.0,
+      "misses": 319.0,
+      "id_switches": 0.0,
+      "fragmentations": 0.0,
+      "precision": 1.0,
+      "recall": 0.7230902777777778
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-02",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.7178819444444444,
+      "MOTP": 0.0,
+      "IDF1": 0.8100755667506297,
+      "IDP": 0.9651860744297719,
+      "IDR": 0.6979166666666666,
+      "mostly_tracked": 15.0,
+      "mostly_lost": 5.0,
+      "false_positives": 0.0,
+      "misses": 319.0,
+      "id_switches": 6.0,
+      "fragmentations": 0.0,
+      "precision": 1.0,
+      "recall": 0.7230902777777778
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-05",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.5314685314685315,
+      "MOTP": 0.0019500841991548314,
+      "IDF1": 0.5429864253393665,
+      "IDP": 0.7692307692307693,
+      "IDR": 0.4195804195804196,
+      "mostly_tracked": 4.0,
+      "mostly_lost": 1.0,
+      "false_positives": 0.0,
+      "misses": 195.0,
+      "id_switches": 6.0,
+      "fragmentations": 10.0,
+      "precision": 1.0,
+      "recall": 0.5454545454545454
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-05",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.5314685314685315,
+      "MOTP": 0.0,
+      "IDF1": 0.5460030165912518,
+      "IDP": 0.7735042735042735,
+      "IDR": 0.4219114219114219,
+      "mostly_tracked": 4.0,
+      "mostly_lost": 2.0,
+      "false_positives": 0.0,
+      "misses": 195.0,
+      "id_switches": 6.0,
+      "fragmentations": 9.0,
+      "precision": 1.0,
+      "recall": 0.5454545454545454
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-09",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.8125,
+      "MOTP": 0.0,
+      "IDF1": 0.890282131661442,
+      "IDP": 0.993006993006993,
+      "IDR": 0.8068181818181818,
+      "mostly_tracked": 5.0,
+      "mostly_lost": 1.0,
+      "false_positives": 0.0,
+      "misses": 66.0,
+      "id_switches": 0.0,
+      "fragmentations": 2.0,
+      "precision": 1.0,
+      "recall": 0.8125
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-09",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.8125,
+      "MOTP": 0.0,
+      "IDF1": 0.890282131661442,
+      "IDP": 0.993006993006993,
+      "IDR": 0.8068181818181818,
+      "mostly_tracked": 5.0,
+      "mostly_lost": 1.0,
+      "false_positives": 0.0,
+      "misses": 66.0,
+      "id_switches": 0.0,
+      "fragmentations": 2.0,
+      "precision": 1.0,
+      "recall": 0.8125
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-10",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.8649453823237339,
+      "MOTP": 0.005243683786964795,
+      "IDF1": 0.8722840487546369,
+      "IDP": 0.9352272727272727,
+      "IDR": 0.817279046673287,
+      "mostly_tracked": 19.0,
+      "mostly_lost": 0.0,
+      "false_positives": 0.0,
+      "misses": 127.0,
+      "id_switches": 9.0,
+      "fragmentations": 7.0,
+      "precision": 1.0,
+      "recall": 0.8738828202581926
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-10",
+      "frames_evaluated": 50.0,
+      "MOTA": 0.8490566037735849,
+      "MOTP": 0.011051186157274445,
+      "IDF1": 0.8192898781134075,
+      "IDP": 0.8784090909090909,
+      "IDR": 0.7676266137040715,
+      "mostly_tracked": 18.0,
+      "mostly_lost": 0.0,
+      "false_positives": 0.0,
+      "misses": 127.0,
+      "id_switches": 25.0,
+      "fragmentations": 10.0,
+      "precision": 1.0,
+      "recall": 0.8738828202581926
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "OVERALL",
+      "frames_evaluated": 200.0,
+      "MOTA": 0.7330010478925109,
+      "MOTP": 0.0017984419965299068,
+      "IDF1": 0.7796627106328159,
+      "IDP": 0.9165631374927593,
+      "IDR": 0.6860496203513055,
+      "mostly_tracked": 43.0,
+      "mostly_lost": 7.0,
+      "false_positives": 0.0,
+      "misses": 707.0,
+      "id_switches": 15.0,
+      "fragmentations": 19.0,
+      "precision": 1.0,
+      "recall": 0.7387319108726289
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "OVERALL",
+      "frames_evaluated": 200.0,
+      "MOTA": 0.7277267699216402,
+      "MOTP": 0.002762796539318611,
+      "IDF1": 0.7664126482791827,
+      "IDP": 0.9025266079625324,
+      "IDR": 0.6735682210250854,
+      "mostly_tracked": 42.0,
+      "mostly_lost": 8.0,
+      "false_positives": 0.0,
+      "misses": 707.0,
+      "id_switches": 37.0,
+      "fragmentations": 21.0,
+      "precision": 1.0,
+      "recall": 0.7387319108726289
+    }
+  ],
+  "metric_comparison": [
+    {
+      "sequence": "MOT17-02",
+      "metric": "frames_evaluated",
+      "baseline_value": 50.0,
+      "fgap_value": 50.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "MOTA",
+      "baseline_value": 0.7230902777777778,
+      "fgap_value": 0.7178819444444444,
+      "delta_fgap_minus_baseline": -0.00520833333333337,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "MOTP",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "IDF1",
+      "baseline_value": 0.8130982367758186,
+      "fgap_value": 0.8100755667506297,
+      "delta_fgap_minus_baseline": -0.003022670025188856,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "IDP",
+      "baseline_value": 0.9687875150060024,
+      "fgap_value": 0.9651860744297719,
+      "delta_fgap_minus_baseline": -0.0036014405762304635,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "IDR",
+      "baseline_value": 0.7005208333333334,
+      "fgap_value": 0.6979166666666666,
+      "delta_fgap_minus_baseline": -0.0026041666666667407,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "mostly_tracked",
+      "baseline_value": 15.0,
+      "fgap_value": 15.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "mostly_lost",
+      "baseline_value": 5.0,
+      "fgap_value": 5.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "false_positives",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "misses",
+      "baseline_value": 319.0,
+      "fgap_value": 319.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "id_switches",
+      "baseline_value": 0.0,
+      "fgap_value": 6.0,
+      "delta_fgap_minus_baseline": 6.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "fragmentations",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "precision",
+      "baseline_value": 1.0,
+      "fgap_value": 1.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-02",
+      "metric": "recall",
+      "baseline_value": 0.7230902777777778,
+      "fgap_value": 0.7230902777777778,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "frames_evaluated",
+      "baseline_value": 50.0,
+      "fgap_value": 50.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "MOTA",
+      "baseline_value": 0.5314685314685315,
+      "fgap_value": 0.5314685314685315,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "MOTP",
+      "baseline_value": 0.0019500841991548314,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": -0.0019500841991548314,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "IDF1",
+      "baseline_value": 0.5429864253393665,
+      "fgap_value": 0.5460030165912518,
+      "delta_fgap_minus_baseline": 0.003016591251885359,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "IDP",
+      "baseline_value": 0.7692307692307693,
+      "fgap_value": 0.7735042735042735,
+      "delta_fgap_minus_baseline": 0.004273504273504258,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "IDR",
+      "baseline_value": 0.4195804195804196,
+      "fgap_value": 0.4219114219114219,
+      "delta_fgap_minus_baseline": 0.0023310023310023076,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "mostly_tracked",
+      "baseline_value": 4.0,
+      "fgap_value": 4.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "mostly_lost",
+      "baseline_value": 1.0,
+      "fgap_value": 2.0,
+      "delta_fgap_minus_baseline": 1.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "false_positives",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "misses",
+      "baseline_value": 195.0,
+      "fgap_value": 195.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "id_switches",
+      "baseline_value": 6.0,
+      "fgap_value": 6.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "fragmentations",
+      "baseline_value": 10.0,
+      "fgap_value": 9.0,
+      "delta_fgap_minus_baseline": -1.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "precision",
+      "baseline_value": 1.0,
+      "fgap_value": 1.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-05",
+      "metric": "recall",
+      "baseline_value": 0.5454545454545454,
+      "fgap_value": 0.5454545454545454,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "frames_evaluated",
+      "baseline_value": 50.0,
+      "fgap_value": 50.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "MOTA",
+      "baseline_value": 0.8125,
+      "fgap_value": 0.8125,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "MOTP",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "IDF1",
+      "baseline_value": 0.890282131661442,
+      "fgap_value": 0.890282131661442,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "IDP",
+      "baseline_value": 0.993006993006993,
+      "fgap_value": 0.993006993006993,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "IDR",
+      "baseline_value": 0.8068181818181818,
+      "fgap_value": 0.8068181818181818,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "mostly_tracked",
+      "baseline_value": 5.0,
+      "fgap_value": 5.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "mostly_lost",
+      "baseline_value": 1.0,
+      "fgap_value": 1.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "false_positives",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "misses",
+      "baseline_value": 66.0,
+      "fgap_value": 66.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "id_switches",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "fragmentations",
+      "baseline_value": 2.0,
+      "fgap_value": 2.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "precision",
+      "baseline_value": 1.0,
+      "fgap_value": 1.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-09",
+      "metric": "recall",
+      "baseline_value": 0.8125,
+      "fgap_value": 0.8125,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "frames_evaluated",
+      "baseline_value": 50.0,
+      "fgap_value": 50.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "MOTA",
+      "baseline_value": 0.8649453823237339,
+      "fgap_value": 0.8490566037735849,
+      "delta_fgap_minus_baseline": -0.01588877855014892,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "MOTP",
+      "baseline_value": 0.005243683786964795,
+      "fgap_value": 0.011051186157274445,
+      "delta_fgap_minus_baseline": 0.005807502370309649,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "IDF1",
+      "baseline_value": 0.8722840487546369,
+      "fgap_value": 0.8192898781134075,
+      "delta_fgap_minus_baseline": -0.052994170641229466,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "IDP",
+      "baseline_value": 0.9352272727272727,
+      "fgap_value": 0.8784090909090909,
+      "delta_fgap_minus_baseline": -0.05681818181818177,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "IDR",
+      "baseline_value": 0.817279046673287,
+      "fgap_value": 0.7676266137040715,
+      "delta_fgap_minus_baseline": -0.04965243296921551,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "mostly_tracked",
+      "baseline_value": 19.0,
+      "fgap_value": 18.0,
+      "delta_fgap_minus_baseline": -1.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "mostly_lost",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "false_positives",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "misses",
+      "baseline_value": 127.0,
+      "fgap_value": 127.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "id_switches",
+      "baseline_value": 9.0,
+      "fgap_value": 25.0,
+      "delta_fgap_minus_baseline": 16.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "fragmentations",
+      "baseline_value": 7.0,
+      "fgap_value": 10.0,
+      "delta_fgap_minus_baseline": 3.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "precision",
+      "baseline_value": 1.0,
+      "fgap_value": 1.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "MOT17-10",
+      "metric": "recall",
+      "baseline_value": 0.8738828202581926,
+      "fgap_value": 0.8738828202581926,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "frames_evaluated",
+      "baseline_value": 200.0,
+      "fgap_value": 200.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "MOTA",
+      "baseline_value": 0.7330010478925109,
+      "fgap_value": 0.7277267699216402,
+      "delta_fgap_minus_baseline": -0.0052742779708706555,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "MOTP",
+      "baseline_value": 0.0017984419965299068,
+      "fgap_value": 0.002762796539318611,
+      "delta_fgap_minus_baseline": 0.0009643545427887043,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "IDF1",
+      "baseline_value": 0.7796627106328159,
+      "fgap_value": 0.7664126482791827,
+      "delta_fgap_minus_baseline": -0.01325006235363324,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "IDP",
+      "baseline_value": 0.9165631374927593,
+      "fgap_value": 0.9025266079625324,
+      "delta_fgap_minus_baseline": -0.014036529530226938,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "IDR",
+      "baseline_value": 0.6860496203513055,
+      "fgap_value": 0.6735682210250854,
+      "delta_fgap_minus_baseline": -0.012481399326220055,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "mostly_tracked",
+      "baseline_value": 43.0,
+      "fgap_value": 42.0,
+      "delta_fgap_minus_baseline": -1.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "mostly_lost",
+      "baseline_value": 7.0,
+      "fgap_value": 8.0,
+      "delta_fgap_minus_baseline": 1.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "false_positives",
+      "baseline_value": 0.0,
+      "fgap_value": 0.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "misses",
+      "baseline_value": 707.0,
+      "fgap_value": 707.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "id_switches",
+      "baseline_value": 15.0,
+      "fgap_value": 37.0,
+      "delta_fgap_minus_baseline": 22.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "fragmentations",
+      "baseline_value": 19.0,
+      "fgap_value": 21.0,
+      "delta_fgap_minus_baseline": 2.0,
+      "interpretation": "lower_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "precision",
+      "baseline_value": 1.0,
+      "fgap_value": 1.0,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    },
+    {
+      "sequence": "OVERALL",
+      "metric": "recall",
+      "baseline_value": 0.7387319108726289,
+      "fgap_value": 0.7387319108726289,
+      "delta_fgap_minus_baseline": 0.0,
+      "interpretation": "higher_is_better"
+    }
+  ],
+  "pruning_tracking_summary": [
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-02",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.0,
+      "mean_component_cost_reduction_ratio": 0.0,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 1.0,
+      "total_tracks_created": 18,
+      "total_output_rows": 833,
+      "mean_track_identity_purity": 0.9664675874082368,
+      "approximate_id_switch_count": 2
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-02",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.829914881829638,
+      "mean_component_cost_reduction_ratio": 0.23234513885714825,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 0.9917894736842107,
+      "total_tracks_created": 18,
+      "total_output_rows": 833,
+      "mean_track_identity_purity": 0.9628824535361163,
+      "approximate_id_switch_count": 8
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-05",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.0,
+      "mean_component_cost_reduction_ratio": 0.0,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 1.0,
+      "total_tracks_created": 8,
+      "total_output_rows": 234,
+      "mean_track_identity_purity": 0.8151076933099378,
+      "approximate_id_switch_count": 10
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-05",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.44422732426303846,
+      "mean_component_cost_reduction_ratio": 0.28837070745112636,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 0.99,
+      "total_tracks_created": 8,
+      "total_output_rows": 234,
+      "mean_track_identity_purity": 0.8210103096265566,
+      "approximate_id_switch_count": 10
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-09",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.0,
+      "mean_component_cost_reduction_ratio": 0.0,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 1.0,
+      "total_tracks_created": 7,
+      "total_output_rows": 286,
+      "mean_track_identity_purity": 0.9591836734693878,
+      "approximate_id_switch_count": 1
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-09",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.5871927437641723,
+      "mean_component_cost_reduction_ratio": 0.304483532095966,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 1.0,
+      "total_tracks_created": 7,
+      "total_output_rows": 286,
+      "mean_track_identity_purity": 0.9591836734693878,
+      "approximate_id_switch_count": 1
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "MOT17-10",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.0,
+      "mean_component_cost_reduction_ratio": 0.0,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 1.0,
+      "total_tracks_created": 19,
+      "total_output_rows": 880,
+      "mean_track_identity_purity": 0.9111544095217012,
+      "approximate_id_switch_count": 14
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "MOT17-10",
+      "frames_processed": 50,
+      "mean_candidate_reduction_ratio": 0.8386316862848555,
+      "mean_component_cost_reduction_ratio": 0.18139819221746997,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.02,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 0.9129421161599653,
+      "total_tracks_created": 20,
+      "total_output_rows": 880,
+      "mean_track_identity_purity": 0.8709902492076862,
+      "approximate_id_switch_count": 29
+    },
+    {
+      "method": "baseline_full_gm_adapter",
+      "sequence": "OVERALL",
+      "frames_processed": 200,
+      "mean_candidate_reduction_ratio": 0.0,
+      "mean_component_cost_reduction_ratio": 0.0,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 1.0,
+      "total_tracks_created": 52,
+      "total_output_rows": 2233,
+      "mean_track_identity_purity": 0.9129783409273159,
+      "approximate_id_switch_count": 27
+    },
+    {
+      "method": "fgap_strict_sensitivity_topk_fixed",
+      "sequence": "OVERALL",
+      "frames_processed": 200,
+      "mean_candidate_reduction_ratio": 0.674991659035426,
+      "mean_component_cost_reduction_ratio": 0.25164939265542763,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.005,
+      "nan_count": 0,
+      "inf_count": 0,
+      "baseline_agreement": 0.973682897461044,
+      "total_tracks_created": 53,
+      "total_output_rows": 2233,
+      "mean_track_identity_purity": 0.9035166714599367,
+      "approximate_id_switch_count": 48
+    }
+  ],
+  "original_gmtracker_source_modified": false,
+  "caveat": "controlled internal MOT-style evaluation, not official MOTChallenge benchmark",
+  "runtime_reduction_note": "full 7-sequence run exceeded the 15-minute command limit; reduced to MOT17-02 MOT17-05 MOT17-09 MOT17-10 at 50 frames"
+}

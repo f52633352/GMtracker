@@ -1,0 +1,3 @@
+component,ready,details
+official_extension_baseline,False,Official CUDA extension baseline did not run.
+fapmatcher_official_integration,False,Proceed to Stage 24 only after official extension baseline succeeds.

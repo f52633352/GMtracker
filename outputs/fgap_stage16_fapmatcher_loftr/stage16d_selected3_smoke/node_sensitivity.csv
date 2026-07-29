@@ -1,0 +1,13 @@
+pair_id,node_id,graph_side,importance_prior,node_sensitivity,forgetting_mode,diffusion_forgetting_used,valid_sensitivity
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,1401,target,1.0,3.696688246972878e-09,tiny_descriptor_ddpm,True,True
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,53,target,0.9976823925971985,1.9046031999538267e-06,tiny_descriptor_ddpm,True,True
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,1415,target,0.9554370045661926,1.694472567038207e-06,tiny_descriptor_ddpm,True,True
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,1333,target,0.9517738223075867,2.543708701482126e-09,tiny_descriptor_ddpm,True,True
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,84,target,1.0,1.3183980520051706e-06,tiny_descriptor_ddpm,True,True
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,818,target,0.977394700050354,5.77335148360487e-07,tiny_descriptor_ddpm,True,True
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,41,source,0.9538175463676453,6.11247684255111e-07,tiny_descriptor_ddpm,True,True
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,19,source,0.953732430934906,5.685338377371031e-08,tiny_descriptor_ddpm,True,True
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,245,target,1.0,5.954468496343883e-08,tiny_descriptor_ddpm,True,True
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,0,target,0.9876499176025391,5.867790663462884e-07,tiny_descriptor_ddpm,True,False
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,176,target,0.9537355899810791,2.4754594073152905e-07,tiny_descriptor_ddpm,True,True
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,220,target,0.951346218585968,2.0843909611547815e-07,tiny_descriptor_ddpm,True,True

@@ -1,0 +1,4 @@
+pair_id,method,num_matches,num_inliers,precision,matching_score,pose_error_R,pose_error_t,pose_error_max,metric_status,metric_notes,runtime_sec,device,mean_confidence
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,LoFTR indoor baseline,0,0,0.0,0.0,inf,inf,inf,no_matches,No matches.,4.5044262409210205,cpu,0.0
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,LoFTR indoor baseline,1,1,100.0,100.0,inf,inf,inf,pose_failed,Essential matrix pose estimation failed.,3.968790292739868,cpu,0.2167738676071167
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,LoFTR indoor baseline,0,0,0.0,0.0,inf,inf,inf,no_matches,No matches.,3.758035898208618,cpu,0.0

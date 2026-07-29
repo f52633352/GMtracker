@@ -1,0 +1,2 @@
+method,status,AUC@5,AUC@10,AUC@20,P,MS,num_pairs
+LoFTR baseline,BLOCKED_MISSING_CHECKPOINT,NA,NA,NA,NA,NA,0

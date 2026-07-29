@@ -1,0 +1,8 @@
+{
+  "original_gmatcher_assets_available": false,
+  "original_checkpoint_available": false,
+  "original_eval_available": true,
+  "original_baseline_reproduced": false,
+  "strongest_available_baseline": "SuperGlue-Sanity-RecoveredConvention",
+  "classification": "AVAILABLE_EXTERNAL_BASELINE"
+}

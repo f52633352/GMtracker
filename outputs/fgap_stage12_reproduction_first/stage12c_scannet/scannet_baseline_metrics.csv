@@ -1,0 +1,2 @@
+method,result_type,AUC@5,AUC@10,AUC@20,P,MS,CandidateReductionFull,CandidateReductionExpanded
+SuperGlue-Sanity-RecoveredConvention,external_baseline_sanity,11.66140174635457,22.520842399521353,27.927087866427343,68.72021809766294,18.055555555555554,0.0,--

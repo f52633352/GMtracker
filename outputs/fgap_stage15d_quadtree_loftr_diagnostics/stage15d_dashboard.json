@@ -1,0 +1,63 @@
+{
+  "protected_source_diff": "CLEAN",
+  "timm_installed": true,
+  "install_result": {
+    "install_attempted": false,
+    "install_success": true,
+    "command": ""
+  },
+  "import_check_pass": true,
+  "loftr_checkpoint_load_status": "PASS",
+  "loftr_reason_for_few_matches": "corrected_setting_found",
+  "loftr_corrected_smoke_run": true,
+  "loftr_corrected_metrics": {
+    "num_pairs": 3,
+    "AUC@5": 47.09118156902038,
+    "AUC@10": 76.29768932564573,
+    "AUC@20": 88.14884466282287,
+    "P": 83.77275875197152,
+    "MS": 83.77275875197152,
+    "method": "LoFTR corrected"
+  },
+  "quadtree_smoke_run": false,
+  "quadtree_metrics": {
+    "method": "QuadTree/LoFTR indoor baseline",
+    "status": "BLOCKED_RUNTIME:ModuleNotFoundError:No module named 'score_computation_cuda'",
+    "num_pairs": 0,
+    "AUC@5": "NA",
+    "AUC@10": "NA",
+    "AUC@20": "NA",
+    "P": "NA",
+    "MS": "NA"
+  },
+  "superglue_metrics": {
+    "num_pairs": 3,
+    "AUC@5": 17.483098637825282,
+    "AUC@10": 25.408215985579307,
+    "AUC@20": 29.370774659456316,
+    "P": 48.074231177094376,
+    "MS": 12.760416666666666,
+    "method": "SuperGlue baseline"
+  },
+  "fapmatcher_sg_same3_metrics": {
+    "num_pairs": "3",
+    "AUC@5": "0.0",
+    "AUC@10": "34.963686133999985",
+    "AUC@20": "50.815176400333314",
+    "P": "71.47826086956522",
+    "MS": "19.791666666666664",
+    "method": "FAPMatcher-SG Anchor-Preserving same3",
+    "status": "",
+    "Cand.Red.Full": "0.9920857747395834",
+    "Cand.Red.SGMatch": "-2.7921809826793917",
+    "Cand.Red.Expanded": "0.5438252776002797",
+    "mean_anchors": "0.0",
+    "mean_retained_candidates": "129.66666666666666"
+  },
+  "same_pair_comparison_available": true,
+  "strongest_available_scannet_baseline": "LoFTR corrected",
+  "next_recommended_action": "Plan FAPMatcher integration into the strongest runnable LoFTR/QuadTree candidate graph.",
+  "blockers": [
+    "BLOCKED_RUNTIME:ModuleNotFoundError:No module named 'score_computation_cuda'"
+  ]
+}

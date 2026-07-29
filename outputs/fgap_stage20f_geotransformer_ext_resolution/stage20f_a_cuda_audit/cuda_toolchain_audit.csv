@@ -1,0 +1,2 @@
+python_version,platform,torch_version,torch_cuda_available,torch_version_cuda,cuda_home,cuda_home_set,nvcc_path,nvcc_available,cl_path,cl_available,gcc_path,gcc_available,current_torch_cpu_only,nvcc_version
+3.8.20,Windows-10-10.0.26200-SP0,2.4.1+cpu,False,None,,False,,False,,False,,False,True,

@@ -1,0 +1,2 @@
+candidate_reduction_stage21,candidate_reduction_stage24,final_ranking_identical_by_summary,stage21_method,stage24_method
+0.5000468657979082,0.5000468657979082,True,FAPMatcher-GeoTransformer CPU-smoke,FAPMatcher-GeoTransformer LLM/Student CPU-smoke

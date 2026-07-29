@@ -1,0 +1,256 @@
+{
+  "mot_roots": [
+    {
+      "path": "D:\\coding\\C\\MOT17\\train",
+      "exists": true,
+      "is_dir": true
+    }
+  ],
+  "npy_roots": [
+    {
+      "path": "npytrain_gt",
+      "exists": true,
+      "is_dir": true
+    }
+  ],
+  "checkpoint_roots": [
+    {
+      "path": "experiments/moving/params",
+      "exists": true,
+      "is_dir": true
+    },
+    {
+      "path": "experiments/static/params",
+      "exists": true,
+      "is_dir": true
+    }
+  ],
+  "npy_file_count": 7,
+  "checkpoint_file_count": 8,
+  "npy_files": [
+    {
+      "path": "npytrain_gt\\MOT17-02-gt.npy",
+      "loadable": true,
+      "shape": [
+        9881,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 54
+    },
+    {
+      "path": "npytrain_gt\\MOT17-04-gt.npy",
+      "loadable": true,
+      "shape": [
+        42168,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 80
+    },
+    {
+      "path": "npytrain_gt\\MOT17-05-gt.npy",
+      "loadable": true,
+      "shape": [
+        4941,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 120
+    },
+    {
+      "path": "npytrain_gt\\MOT17-09-gt.npy",
+      "loadable": true,
+      "shape": [
+        3866,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 26
+    },
+    {
+      "path": "npytrain_gt\\MOT17-10-gt.npy",
+      "loadable": true,
+      "shape": [
+        10741,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 57
+    },
+    {
+      "path": "npytrain_gt\\MOT17-11-gt.npy",
+      "loadable": true,
+      "shape": [
+        7726,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 72
+    },
+    {
+      "path": "npytrain_gt\\MOT17-13-gt.npy",
+      "loadable": true,
+      "shape": [
+        10381,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 107
+    }
+  ],
+  "usable_labeled_files": [
+    {
+      "path": "npytrain_gt\\MOT17-02-gt.npy",
+      "loadable": true,
+      "shape": [
+        9881,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 54
+    },
+    {
+      "path": "npytrain_gt\\MOT17-04-gt.npy",
+      "loadable": true,
+      "shape": [
+        42168,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 80
+    },
+    {
+      "path": "npytrain_gt\\MOT17-05-gt.npy",
+      "loadable": true,
+      "shape": [
+        4941,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 120
+    },
+    {
+      "path": "npytrain_gt\\MOT17-09-gt.npy",
+      "loadable": true,
+      "shape": [
+        3866,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 26
+    },
+    {
+      "path": "npytrain_gt\\MOT17-10-gt.npy",
+      "loadable": true,
+      "shape": [
+        10741,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 57
+    },
+    {
+      "path": "npytrain_gt\\MOT17-11-gt.npy",
+      "loadable": true,
+      "shape": [
+        7726,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 72
+    },
+    {
+      "path": "npytrain_gt\\MOT17-13-gt.npy",
+      "loadable": true,
+      "shape": [
+        10381,
+        521
+      ],
+      "feature_start": 9,
+      "feature_dim": 512,
+      "identity_column": 1,
+      "labeled_candidate": true,
+      "suitable_for_labeled_pairwise": true,
+      "reason": "usable labeled MOT-like feature file",
+      "repeated_identity_count": 107
+    }
+  ],
+  "detection_or_unsupported_files": [],
+  "checkpoint_files": [
+    "experiments/moving/params\\0001\\fold0\\params.pt",
+    "experiments/moving/params\\0001\\fold1\\params.pt",
+    "experiments/moving/params\\0001\\fold2\\params.pt",
+    "experiments/moving/params\\0001\\params.pt",
+    "experiments/static/params\\0001\\fold0\\params.pt",
+    "experiments/static/params\\0001\\fold1\\params.pt",
+    "experiments/static/params\\0001\\fold2\\params.pt",
+    "experiments/static/params\\0001\\params.pt"
+  ],
+  "has_usable_labeled_pairwise_data": true
+}

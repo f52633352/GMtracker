@@ -1,0 +1,27 @@
+{
+  "protected_source_diff": "CLEAN",
+  "cuda_capability_status": "CUDA_HARDWARE_VISIBLE_TOOLCHAIN_INCOMPLETE",
+  "cuda_env_created": false,
+  "cuda_env_name": "geotransformer_cuda38",
+  "torch_cuda_available": false,
+  "nvcc_available": false,
+  "cuda_home_status": "unset",
+  "official_ext_build_attempted": false,
+  "official_ext_build_success": false,
+  "geotransformer_ext_import_ready": false,
+  "forward_smoke_run": false,
+  "forward_success_count": 0,
+  "geotransformer_cuda_metrics": {},
+  "exact_pir_available": false,
+  "pir_proxy_used": false,
+  "cpu_vs_cuda_comparison_available": false,
+  "fapmatcher_official_integration_ready": false,
+  "blockers": [
+    "BLOCKED_SYSTEM_COMPILER",
+    "CUDA_ENV_NOT_READY",
+    "FORWARD_OUTPUTS_UNAVAILABLE",
+    "OFFICIAL_EXT_NOT_READY",
+    "OFFICIAL_GEOTRANSFORMER_BASELINE_NOT_READY"
+  ],
+  "recommended_next_action": "Official CUDA extension is blocked by missing Windows system compiler/MSVC build tools. Ask for approval to install/configure Visual Studio Build Tools and CUDA/NVCC, or continue with CPU-smoke fidelity upgrades."
+}

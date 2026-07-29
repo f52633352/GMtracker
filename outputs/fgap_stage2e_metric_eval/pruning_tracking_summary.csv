@@ -1,0 +1,5 @@
+method,sequence,frames_processed,mean_candidate_reduction_ratio,mean_component_cost_reduction_ratio,invariant_pass_rate,strict_assignment_subset_rate,repair_frame_rate,nan_count,inf_count,baseline_agreement,total_tracks_created,total_output_rows,mean_track_identity_purity,approximate_id_switch_count
+baseline_full_gm_adapter,MOT17-05,50,0.0,0.0,1.0,1.0,0.0,0,0,1.0,8,234,0.8151076933099378,10
+fgap_strict_sensitivity_topk_fixed,MOT17-05,50,0.44422732426303846,0.28837070745112636,1.0,1.0,0.0,0,0,0.99,8,234,0.8210103096265566,10
+baseline_full_gm_adapter,MOT17-09,50,0.0,0.0,1.0,1.0,0.0,0,0,1.0,7,286,0.9591836734693878,1
+fgap_strict_sensitivity_topk_fixed,MOT17-09,50,0.5871927437641723,0.304483532095966,1.0,1.0,0.0,0,0,1.0,7,286,0.9591836734693878,1

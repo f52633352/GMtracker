@@ -1,0 +1,4 @@
+method,num_pairs,AUC@5,AUC@10,AUC@20,P,MS,Cand.Red.
+SuperGlueMetricSanity,3,0.0,0.0,0.0,0.0,0.0,0.0
+UnpartitionedGraphNet,3,0.0,0.0,0.0,0.015625,0.015625,0.0
+Stage8StrictFAPMatcher,3,0.0,0.0,0.0,0.020833333333333332,0.020833333333333332,0.875

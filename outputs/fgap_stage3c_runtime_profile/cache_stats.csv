@@ -1,0 +1,2 @@
+cache_name,enabled,hits,misses,model_load_count,checkpoint_load_count
+graphnet_model_checkpoint,False,0,317,317,317

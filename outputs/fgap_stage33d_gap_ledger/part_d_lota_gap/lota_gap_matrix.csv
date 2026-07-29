@@ -1,0 +1,5 @@
+dataset,current_lota,target_lota_if_official_completed,gap_to_target,acceptable_for_current_paper,blocking_freeze
+MOT17,LoTA-B-,LoTA-A/B,official MOTChallenge/HOTA missing,True,False
+ScanNet,LoTA-B,LoTA-A,original GMatcher track missing,True,False
+3DMatch,LoTA-C,LoTA-A/B,official CUDA/PIR missing,True,False
+Overall,LoTA-B/C,LoTA-A,no official full benchmark/original reproduction,True,False

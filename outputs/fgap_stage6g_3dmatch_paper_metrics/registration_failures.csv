@@ -1,0 +1,2 @@
+pair_id,scene,method,k,max_points,probe_budget_nodes,failure_type,failure_notes
+sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,load_case,NA,256,8,load_failed,ValueError('non-finite point or descriptor values')

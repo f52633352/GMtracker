@@ -1,0 +1,7 @@
+{
+  "mot_metric_alignment_status": "MOT_CONTROLLED_METRIC_ALIGNED_CORE",
+  "core_metrics_available": true,
+  "HOTA_available": false,
+  "MT_ML_available": false,
+  "label": "MOT17 controlled subset"
+}

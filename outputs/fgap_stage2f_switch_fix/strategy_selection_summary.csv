@@ -1,0 +1,6 @@
+strategy,fixes_MOT17_10_switch_regression,delta_IDF1_on_MOT17_10,delta_MOTA_on_MOT17_10,delta_switches_on_MOT17_10,candidate_reduction_ratio,fallback_frame_rate,recommended_for_validation,reason
+affinity_topk_fixed_k2,False,-0.0487546369899311,-0.01588877855014892,16.0,0.8414566679857539,0.0,False,switch_delta_not_better_than_fixed;IDF1_drop_too_large
+sensitivity_affinity_union_k2,False,-0.039215686274509776,-0.00893743793445878,9.0,0.8092866163085733,0.0,False,IDF1_drop_too_large
+sensitivity_safe_fullgm_fallback,True,0.0,0.0,0.0,0.0,0.98,False,candidate_reduction_too_low;fallback_rate_too_high
+sensitivity_topk_adaptive_k,True,-0.008479067302596621,-0.003972194637537285,4.0,0.7014393420341358,0.0,True,passes_MOT17_10_screen
+sensitivity_topk_fixed_k2,False,-0.052994170641229466,-0.01588877855014892,16.0,0.8386316862848555,0.0,False,switch_delta_not_better_than_fixed;IDF1_drop_too_large

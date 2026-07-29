@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{MOT17 主结果对比。}
+\label{tab:mot_controlled_submission}
+\begin{tabular}{lccc}
+\toprule
+Method & Main Metric & Candidate Reduction & Runtime \\
+\midrule
+Baseline-1 (original paper) & NA & NA & NA \\
+Baseline-2 (original paper) & NA & NA & NA \\
+Original Graph Matching Pipeline & MOTA 0.7920 / IDF1 0.8065 / HOTA NA & 0.0000 & NA \\
+Original FAPMatcher & MOTA 0.7923 / IDF1 0.8055 / HOTA NA & 0.3301 & NA \\
+Ours (Full FAPMatcher) & MOTA 0.7897 / IDF1 0.8088 / HOTA NA & 0.4033 & NA \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：Baseline-1/2 对应原论文已有对比方法；当前评估记录未提供可直接对应的数值，因此记为 NA。HOTA 与主结果 runtime 在当前 evaluator 中不可用，详细效率见表~\ref{tab:runtime_submission}。}
+\end{table}

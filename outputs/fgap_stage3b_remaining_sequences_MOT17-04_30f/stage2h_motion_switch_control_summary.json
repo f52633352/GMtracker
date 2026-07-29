@@ -1,0 +1,102 @@
+{
+  "command": "python experiments\\fgap_stage2\\run_stage2h_motion_switch_control.py --mot_root D:\\coding\\C\\MOT17\\train --npy_root npytrain_gt --sequences MOT17-04 --max_frames 30 --max_age 100 --n_init 1 --operator mean_mask --reid_thr -1.1 --checkpoint_policy sequence_aware --strategies adaptive_k_affinity_motion_union --base_k 2 --max_k 4 --gamma_iou 0.25 --low_iou_threshold 0.01 --low_raw_cosine_threshold 0.30 --low_affinity_margin 0.03 --low_score_margin 0.03 --output_dir outputs\\fgap_stage3b_remaining_sequences_MOT17-04_30f",
+  "checkpoint_dirs": {
+    "MOT17-04": "experiments\\static\\params\\0001\\fold2"
+  },
+  "metric_rows": [
+    {
+      "strategy": "baseline_full_gm_adapter",
+      "sequence": "MOT17-04",
+      "MOTA": 0.875,
+      "IDF1": 0.922883487007544,
+      "IDP": 0.9883303411131059,
+      "IDR": 0.8655660377358491,
+      "precision": 1.0,
+      "recall": 0.8757861635220126,
+      "FP": 0.0,
+      "misses": 158.0,
+      "switches": 1.0,
+      "fragmentations": 3.0,
+      "frames_evaluated": 30.0
+    },
+    {
+      "strategy": "adaptive_k_affinity_motion_union",
+      "sequence": "MOT17-04",
+      "MOTA": 0.8734276729559749,
+      "IDF1": 0.9220452640402347,
+      "IDP": 0.9874326750448833,
+      "IDR": 0.8647798742138365,
+      "precision": 1.0,
+      "recall": 0.8757861635220126,
+      "FP": 0.0,
+      "misses": 158.0,
+      "switches": 3.0,
+      "fragmentations": 3.0,
+      "frames_evaluated": 30.0
+    }
+  ],
+  "comparison_rows": [
+    {
+      "sequence": "MOT17-04",
+      "strategy": "adaptive_k_affinity_motion_union",
+      "baseline_MOTA": 0.875,
+      "strategy_MOTA": 0.8734276729559749,
+      "delta_MOTA": -0.0015723270440251014,
+      "baseline_IDF1": 0.922883487007544,
+      "strategy_IDF1": 0.9220452640402347,
+      "delta_IDF1": -0.0008382229673092878,
+      "baseline_switches": 1.0,
+      "strategy_switches": 3.0,
+      "delta_switches": 2.0,
+      "baseline_misses": 158.0,
+      "strategy_misses": 158.0,
+      "delta_misses": 0.0
+    }
+  ],
+  "safety_rows": [
+    {
+      "strategy": "baseline_full_gm_adapter",
+      "sequence": "MOT17-04",
+      "candidate_reduction_ratio": 0.0,
+      "component_cost_reduction_ratio": 0.0,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "fallback_frame_rate": 0.0,
+      "mean_final_k": 2.0,
+      "mean_risk_score": 0.0,
+      "high_risk_frame_rate": 0.0,
+      "mean_selected_iou": 0.0,
+      "min_selected_iou": 0.0,
+      "low_iou_selected_pair_count": 0,
+      "mean_raw_cosine": 0.0,
+      "min_raw_cosine": 0.0,
+      "NaN_count": 0,
+      "Inf_count": 0,
+      "baseline_agreement": 1.0
+    },
+    {
+      "strategy": "adaptive_k_affinity_motion_union",
+      "sequence": "MOT17-04",
+      "candidate_reduction_ratio": 0.7696267662866856,
+      "component_cost_reduction_ratio": 0.0,
+      "invariant_pass_rate": 1.0,
+      "strict_assignment_subset_rate": 1.0,
+      "repair_frame_rate": 0.0,
+      "fallback_frame_rate": 0.0,
+      "mean_final_k": 4.9,
+      "mean_risk_score": 4.133333333333334,
+      "high_risk_frame_rate": 0.9666666666666667,
+      "mean_selected_iou": 0.936349411475172,
+      "min_selected_iou": 0.0,
+      "low_iou_selected_pair_count": 4,
+      "mean_raw_cosine": 0.9240290644671882,
+      "min_raw_cosine": 0.0,
+      "NaN_count": 0,
+      "Inf_count": 0,
+      "baseline_agreement": 0.9965811965811966
+    }
+  ],
+  "original_gmtracker_source_modified": false,
+  "caveat": "controlled internal evaluation, not official MOTChallenge benchmark"
+}

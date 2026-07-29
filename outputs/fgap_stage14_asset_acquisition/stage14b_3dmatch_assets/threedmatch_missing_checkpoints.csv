@@ -1,0 +1,4 @@
+asset,needed,approval_required
+GeoTransformer pretrained checkpoint,yes,yes for checkpoint download
+official 3DMatch eval scripts,yes,possibly
+overlap labels for exact PIR,yes for exact PIR,yes if download needed

@@ -1,0 +1,12 @@
+task,method,metric,ledger_value,source_artifact,source_value,status
+3DMatch,Locked Stage28 LLM/Student,IR,0.01798226546052337,outputs/fgap_stage29_all80_cpu_smoke_locked_eval/stage29_dashboard.json,0.01798226546052337,PASS
+3DMatch,Locked Stage28 LLM/Student,FMR,0.0875,outputs/fgap_stage29_all80_cpu_smoke_locked_eval/stage29_dashboard.json,0.0875,PASS
+3DMatch,Locked Stage28 LLM/Student,RR,0.125,outputs/fgap_stage29_all80_cpu_smoke_locked_eval/stage29_dashboard.json,0.125,PASS
+3DMatch,Locked Stage28 LLM/Student,RRE,40.176295778496694,outputs/fgap_stage29_all80_cpu_smoke_locked_eval/stage29_dashboard.json,40.176295778496694,PASS
+3DMatch,Locked Stage28 LLM/Student,RTE,0.787467209166634,outputs/fgap_stage29_all80_cpu_smoke_locked_eval/stage29_dashboard.json,0.787467209166634,PASS
+3DMatch,Locked Stage28 LLM/Student,candidate_reduction,0.5999977627442525,outputs/fgap_stage29_all80_cpu_smoke_locked_eval/stage29_dashboard.json,0.5999977627442525,PASS
+3DMatch,Locked Stage28 LLM/Student,metric_source,fresh_from_actual_retained_raw_correspondence_ids,hard_label_lock,fresh_from_actual_retained_raw_correspondence_ids,PASS
+3DMatch,Locked Stage28 LLM/Student,official_or_controlled_or_cpu_smoke,cpu_smoke,hard_label_lock,cpu_smoke,PASS
+3DMatch,Locked Stage28 LLM/Student,claim_strength,MIXED_CPU_SMOKE,hard_label_lock,MIXED_CPU_SMOKE,PASS
+ScanNet,FAPMatcher-LoFTR,official_or_controlled_or_cpu_smoke,external_baseline_metric_aligned,hard_label_lock,external_baseline_metric_aligned,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,official_or_controlled_or_cpu_smoke,controlled_subset,hard_label_lock,controlled_subset,PASS

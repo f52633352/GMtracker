@@ -1,0 +1,6 @@
+candidate_correspondence_importance,edge_region_importance,forgetting_probe_priority,mean_label_score,pair_id,source_node_importance,target_node_importance
+0.85,0.85,0.5,0.64,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,0.5,0.5
+0.85,0.85,0.5,0.64,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,0.5,0.5
+0.85,0.85,0.5,0.64,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,0.5,0.5
+0.85,0.85,0.5,0.64,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,0.5,0.5
+0.5,0.85,0.5,0.7100000000000001,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,0.85,0.85

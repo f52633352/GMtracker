@@ -1,0 +1,5 @@
+num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.,local_graphnet_success_rate,aggregation_success_rate,low_minus_high_cut_rate
+6,12.708609983642944,25.03971428036939,29.186523806851362,79.04321155794722,20.703125,SuperGlue-Sanity,,,,
+6,0.0,0.0,0.0,18.75,18.75,Stage8K-AUC-Priority,,,,
+6,0.0,0.0,0.0,21.614583333333336,21.614583333333336,Stage8L-AUC-Priority,0.5,1.0,1.0,0.0
+6,0.0,0.0,0.0,21.875,21.875,Stage8L-Balanced,0.5,1.0,1.0,0.0

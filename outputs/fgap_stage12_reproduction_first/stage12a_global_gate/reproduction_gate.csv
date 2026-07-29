@@ -1,0 +1,4 @@
+task,status,baseline_method,local_code_available,local_checkpoint_available,local_data_available,local_eval_available,previous_result_category,fapmatcher_attachable_to_same_baseline,notes
+MOT17,CONTROLLED_SUBSET_REPRODUCED,GMTracker / full graph matching controlled adapter,True,True,True,True,controlled subset reproduction,True,Controlled subset metrics exist; not an official public MOTChallenge reproduction.
+ScanNet,AVAILABLE_EXTERNAL_BASELINE,SuperGlue-Sanity-RecoveredConvention,True,False,True,True,SuperGlue-backed local valid-pair baseline; original GMatcher not reproduced,True,Original ScanNet GMatcher/QuadTree assets are absent; only SuperGlue-backed integration can be reported.
+3DMatch,MINI_PROXY_ONLY,3DMatch-mini descriptor / GeoTransformer reference table,True,False,False,True,mini proxy / PIR_proxy result,False,Exact PIR/full benchmark unavailable locally; only PIR_proxy mini results are present.

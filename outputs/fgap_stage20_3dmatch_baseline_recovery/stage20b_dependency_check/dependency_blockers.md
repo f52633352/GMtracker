@@ -1,0 +1,2 @@
+- GeoTransformer `open3d`: BLOCKED_HEAVY_DEPENDENCY (ModuleNotFoundError: No module named 'open3d')
+- FCGF `MinkowskiEngine`: BLOCKED_HEAVY_DEPENDENCY (ModuleNotFoundError: No module named 'MinkowskiEngine')

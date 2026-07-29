@@ -1,0 +1,11 @@
+artifact,path,exists
+Stage40A dashboard,D:\coding\C\GMTracker\outputs\fgap_stage40a_post_completion_consistency\stage40a_dashboard.json,True
+Stage40A report,D:\coding\C\GMTracker\outputs\fgap_stage40a_post_completion_consistency\stage40a_report.md,True
+Final post-completion ledger,D:\coding\C\GMTracker\outputs\fgap_stage40a_post_completion_consistency\final_post_completion_ledger.csv,True
+Final MOT table,D:\coding\C\GMTracker\outputs\fgap_stage40a_post_completion_consistency\final_mot_table.md,True
+Final ScanNet table,D:\coding\C\GMTracker\outputs\fgap_stage40a_post_completion_consistency\final_scannet_table.md,True
+Final 3DMatch table,D:\coding\C\GMTracker\outputs\fgap_stage40a_post_completion_consistency\final_3dmatch_table.md,True
+Stage29 dashboard,D:\coding\C\GMTracker\outputs\fgap_stage29_all80_cpu_smoke_locked_eval\stage29_dashboard.json,True
+Stage37F HOTA metrics,D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\stage37f_c_hota\hota_metrics.csv,True
+Stage39A PIR proxy summary,D:\coding\C\GMTracker\outputs\fgap_stage39a_3dmatch_pir_completion\pir_proxy_summary.csv,True
+API key leakage scan,final stage text artifacts,True

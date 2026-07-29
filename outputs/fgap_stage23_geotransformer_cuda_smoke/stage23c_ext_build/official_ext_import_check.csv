@@ -1,0 +1,2 @@
+module,status,details
+geotransformer.ext,FAIL_OR_SKIPPED,CUDA_ENV_NOT_READY

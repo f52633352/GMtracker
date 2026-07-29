@@ -1,0 +1,71 @@
+{
+  "command": "python experiments\\fgap_stage4\\run_stage4b_superglue_mini.py --superglue_root external\\SuperGluePretrainedNetwork --search_roots D:\\coding\\C\\MOT17\\train . data datasets --max_pairs 20 --max_keypoints 128 --methods full_matching random_topk affinity_topk sensitivity_topk --k_values 2 --probe_budget_nodes 8 --output_dir outputs\\fgap_stage4b_mini",
+  "image_source": "local_or_MOT_images_non_ScanNet",
+  "image_root": "D:\\coding\\C\\MOT17\\train",
+  "pairs_generated": 20,
+  "npz_files_generated": 20,
+  "pairs_evaluated": 20,
+  "gt_or_superglue_matches_available": true,
+  "feature_modes": [
+    "coordinate_feature_fallback"
+  ],
+  "summary_rows": [
+    {
+      "method": "affinity_topk",
+      "k": 2,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "affinity_topk",
+      "pairs": 20,
+      "mean_candidate_reduction": 0.9771697998046875,
+      "mean_gt_retention": 0.9985294117647058,
+      "mean_match_accuracy": 0.5949636103543463,
+      "mean_precision_at_matched": 0.22937851226310374,
+      "mean_assignment_agreement_with_full": 0.08518691841388361,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "method": "full_matching",
+      "k": 0,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "exact_full",
+      "pairs": 20,
+      "mean_candidate_reduction": 0.0,
+      "mean_gt_retention": 1.0,
+      "mean_match_accuracy": 0.13647875907941784,
+      "mean_precision_at_matched": 0.0390625,
+      "mean_assignment_agreement_with_full": 1.0,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "method": "random_topk",
+      "k": 2,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "random_topk",
+      "pairs": 20,
+      "mean_candidate_reduction": 0.978485107421875,
+      "mean_gt_retention": 0.018432378397123923,
+      "mean_match_accuracy": 0.013248993104624383,
+      "mean_precision_at_matched": 0.003927976971628546,
+      "mean_assignment_agreement_with_full": 0.004347246373310576,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "method": "sensitivity_topk",
+      "k": 2,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "approx_budgeted_sensitivity",
+      "pairs": 20,
+      "mean_candidate_reduction": 0.97274169921875,
+      "mean_gt_retention": 0.8172441117019187,
+      "mean_match_accuracy": 0.48415794494302034,
+      "mean_precision_at_matched": 0.19644526183720948,
+      "mean_assignment_agreement_with_full": 0.07421652821370003,
+      "nan_count": 0,
+      "inf_count": 0
+    }
+  ],
+  "caveat": "small controlled image-pair experiment; not ScanNet benchmark"
+}

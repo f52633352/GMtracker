@@ -1,0 +1,20 @@
+{
+  "protected_source_diff": "CLEAN",
+  "scannet_official_track_found": false,
+  "scannet_official_repo_url": "",
+  "scannet_checkpoint_link_found": false,
+  "scannet_eval_script_found": false,
+  "scannet_minimal_smoke_possible": false,
+  "threedmatch_official_track_found": false,
+  "threedmatch_official_repo_url": "",
+  "threedmatch_checkpoint_link_found": false,
+  "threedmatch_eval_script_found": false,
+  "threedmatch_exact_pir_possible": false,
+  "threedmatch_minimal_smoke_possible": false,
+  "supporting_baselines_only": true,
+  "downloads_requiring_approval": [
+    "No official target-track checkpoint URL was confirmed.",
+    "Any future ScanNet/3DMatch dataset or checkpoint download requires explicit approval."
+  ],
+  "recommended_next_action": "Contact/locate author-provided ScanNet and 3DMatch experiment artifacts for GMTracker/GMatcher; do not treat LoFTR/SuperGlue/GeoTransformer as original-track reproduction."
+}

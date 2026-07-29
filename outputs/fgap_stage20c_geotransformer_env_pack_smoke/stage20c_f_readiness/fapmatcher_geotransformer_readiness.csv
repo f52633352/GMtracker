@@ -1,0 +1,7 @@
+component,ready,notes
+node_descriptors_embeddings,False,Requires successful GeoTransformer pack/inference to expose features.
+local_geometric_graph,True,Physical PLY files are available; graph derivation awaits open3d/data adapter.
+candidate_correspondences,False,Requires GeoTransformer forward output.
+clean_geotransformer_scores,False,Requires model forward.
+transform_estimation,False,Requires baseline smoke.
+metric_computation,False,Requires baseline smoke outputs; PIR exact unavailable.

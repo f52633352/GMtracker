@@ -1,0 +1,1 @@
+Use GeoTransformer superpoints/descriptors as nodes, mutual correspondences as candidate edges, local geometric neighborhoods as graph edges, DDPM descriptor forgetting for node probes, edge mask/drop for structural probes, measured clean-vs-forgotten correspondence distribution sensitivity, then sensitivity-weighted local registration partitions.

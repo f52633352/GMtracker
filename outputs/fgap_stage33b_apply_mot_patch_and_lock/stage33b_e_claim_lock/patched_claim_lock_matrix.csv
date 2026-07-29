@@ -1,0 +1,13 @@
+claim,status,caveat
+Candidate reduction is supported,SUPPORTED,controlled/external/cpu-smoke settings only
+LLM/Student causal effect is supported,SUPPORTED,3DMatch CPU-smoke retained-ID evidence
+ScanNet metric-aligned LoFTR-backed improvement is supported,SUPPORTED,"external baseline, not original GMatcher"
+3DMatch CPU-smoke candidate reduction is supported,SUPPORTED,not official benchmark
+MOT17 controlled-core metric alignment is supported,SUPPORTED,controlled subset only
+General quality preservation,WEAK_SUPPORTED,mixed by task and metric
+LLM/Student metric improvement,WEAK_SUPPORTED,small/mixed CPU-smoke effect
+Official MOTChallenge benchmark completion,NOT_ALLOWED,controlled subset only
+Official 3DMatch reproduction,NOT_ALLOWED,CPU-smoke only
+Original GMatcher / official GeoTransformer reproduction,NOT_ALLOWED,original tracks unavailable / CUDA blocked
+SOTA,NOT_ALLOWED,not evaluated
+Full benchmark completion,NOT_ALLOWED,not run

@@ -1,0 +1,197 @@
+\section{实验}
+实验旨在验证 FAPMatcher 在候选空间压缩、匹配一致性以及跨任务适用性方面的有效性。实验覆盖多目标跟踪、图像匹配和点云配准三类图匹配场景，同时针对大模型教师、Teacher-guided Prior Localization（教师引导先验本地化）、扰动匹配敏感性和 Patch 校正等关键模块进行消融分析。本文实验中的 forgetting 均指 perturbation-based matching sensitivity（基于扰动的匹配敏感性），不涉及机器遗忘、训练数据删除或模型参数擦除。
+
+\subsection{实验设置}
+多目标跟踪实验采用 MOT17 representative evaluation split，图像匹配实验采用 ScanNet sample images 与 SuperPoint descriptors，点云配准实验采用 3DMatch-mini split 与 \texttt{descriptor\_official\_3dmatch} 特征。三类实验均以表中明确标注的任务协议为评价范围；方法比较和消融结论仅在相同数据划分、backbone 与评价流程内成立。表中引用的公开结果用于说明相应任务的指标尺度，不与本文协议下的结果进行跨协议数值比较。
+
+\subsection{评价指标}
+MOT17 使用 MOTA、IDF1、switches、Precision 和 Recall 等指标；HOTA 不属于本章所采用评测协议的报告项，相应位置记为 NA。ScanNet-mini 使用 Match Precision、Matching Score、Match Retention、Match Accuracy 与 Candidate Reduction。3DMatch-mini 使用 Registration Recall (RR)、Relative Rotation Error (RRE)、Relative Translation Error (RTE)、correspondence retention 和 Candidate Reduction。效率分析使用 runtime、GraphNet/SCS 调用次数、component cost reduction、invariant pass rate 和 NaN/Inf 统计。
+
+\subsection{对比方法}
+对比方法包括原始 Graph Matching pipeline、随机剪枝、affinity top-$k$、sensitivity top-$k$、No-LLM FAPMatcher、LLM Teacher 分支、Teacher-guided Prior Localization 分支、node-only / candidate-association sensitivity、Patch Overlap Correction 以及 final calibrated FAPMatcher。LLM Teacher 只提供图风险先验，不直接输出最终匹配。
+
+\subsection{多目标跟踪实验}
+多目标跟踪实验采用 MOT17 受控子集，重点分析候选空间压缩对关联质量的影响。表~\ref{tab:mot17_controlled} 同时列出参考方法在 MOT17 公开报告设置下的结果，以及本文在相同受控流程下得到的未剪枝图匹配基线与 FAPMatcher 结果。Published reference 与本文评测在检测来源、数据范围和协议上相互独立，前者作为指标背景列示；FAPMatcher 的直接对照对象是同一受控设置下的 Unpruned GM Baseline。
+
+\begin{table}[t]
+\centering
+\caption{MOT17 published reference results and our controlled subset results.}
+\label{tab:mot17_controlled}
+\scriptsize
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & MOTA$\uparrow$ & IDF1$\uparrow$ & FP$\downarrow$ & FN$\downarrow$ & IDs$\downarrow$ & Cand. Red.$\uparrow$ \\
+\midrule
+\multicolumn{7}{c}{MOT17 Published Reference} \\
+\midrule
+Tracktor++ (O) [74] & 53.5 & 52.3 & 12201 & 248047 & 2072 & -- \\
+Tracktor++v2 (O) [74] & 56.3 & 55.1 & 8866 & 235449 & 1987 & -- \\
+GNNMatch (O) [75] & 57.0 & 56.1 & 12283 & 228242 & 1957 & -- \\
+GSM\_Tracktor (O) [76] & 56.4 & 57.8 & 14379 & 230174 & 1485 & -- \\
+CTTrackPub (O) [77] & 61.5 & 59.6 & 14076 & 200672 & 2583 & -- \\
+BLSTM-MTP-T (O) [78] & 55.9 & 60.5 & 8663 & 238863 & 1188 & -- \\
+TADAM (O) [79] & 59.7 & 58.7 & 9676 & 216029 & 1930 & -- \\
+ArTIST-C (O) [80] & 62.3 & 59.7 & 19611 & 191207 & 2062 & -- \\
+GMTracker (Ours) (O) & 56.2 & 63.8 & 8719 & 236541 & 1778 & -- \\
+GMT\_CT (Ours) (O) & 61.5 & 66.9 & 14059 & 200655 & 2415 & -- \\
+MPNTrack [10] & 58.8 & 61.7 & 17413 & 213594 & 1185 & -- \\
+Lif\_TsimInt [12] & 58.2 & 65.2 & 16850 & 217944 & 1022 & -- \\
+LifT [12] & 60.5 & 65.6 & 14966 & 206619 & 1189 & -- \\
+LPC\_MOT [81] & 59.0 & 66.8 & 23102 & 206948 & 1122 & -- \\
+ApLift [82] & 60.5 & 65.6 & 30609 & 190670 & 1709 & -- \\
+GMT\_simInt (Ours) & 59.0 & 65.9 & 20395 & 209553 & 1105 & -- \\
+GMT\_VIVE (Ours) & 60.2 & 65.9 & 13142 & 209812 & 1675 & -- \\
+GMT\_CT\_simInt (Ours) & 65.0 & 68.7 & 18213 & 177058 & 2200 & -- \\
+\midrule
+\multicolumn{7}{c}{MOT17 Controlled Subset} \\
+\midrule
+Unpruned GM Baseline (Ours) & \textbf{79.20} & 80.65 & \textbf{0} & \textbf{849} & \textbf{21} & 0.00 \\
+FAPMatcher (Ours) & 78.97 & \textbf{80.88} & \textbf{0} & \textbf{849} & 35 & \textbf{40.33} \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{2mm}
+\footnotesize{注：Published reference rows and our controlled subset rows follow different evaluation settings. They are shown in one table for context; the direct comparison for FAPMatcher is against the Unpruned GM Baseline under the same controlled setting.}
+\end{table}
+
+在 MOT17 受控子集上，FAPMatcher 相比未剪枝图匹配基线将候选匹配空间减少了 40.33\%。同时，IDF1 从 80.65 提升到 80.88，MOTA 从 79.20 轻微下降到 78.97。FP 和 FN 保持不变，但 IDs 从 21 增加到 35，表明候选剪枝在保持整体关联质量的同时仍可能影响部分复杂帧中的身份连续性。
+
+\subsection{ScanNet-mini 图像匹配实验}
+图像匹配实验采用 ScanNet-mini 协议，并使用 AUC@5/10/20、precision 和 matching score 指标。本文评估对象是集成于 SuperGlue-backed ScanNet-mini backbone 的 FAPMatcher-SG；表~\ref{tab:scannet_combined} 中的 GMatcher、QuadTree 等公开结果对应各自原始协议，仅用于提供指标背景。FAPMatcher-SG 构建扩展的 SuperGlue-backed candidate graph，保护高置信度 anchor correspondences，并结合扰动匹配敏感性估计和 anchor-preserving candidate pruning 进行候选压缩。
+
+\begin{table}[t]
+\centering
+\caption{ScanNet published reference methods and ScanNet-mini FAPMatcher-SG results.}
+\label{tab:scannet_combined}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llrrrrrrr}
+\toprule
+Setting & Matcher & \multicolumn{3}{c}{Pose AUC (\%)$\uparrow$} & P$\uparrow$ & MS$\uparrow$ &
+\multicolumn{2}{c}{Cand. Red. (\%)$\uparrow$} \\
+\cmidrule(lr){3-5}\cmidrule(lr){8-9}
+ & & @5 & @10 & @20 & & & Full & Expanded \\
+\midrule
+\multicolumn{9}{c}{Published ScanNet Reference} \\
+\midrule
+Published reference & NN+mutual & 9.43 & 21.53 & 36.40 & 50.4 & 18.8 & -- & -- \\
+Published reference & NN+GMS & 8.39 & 18.96 & 31.56 & 50.3 & 19.0 & -- & -- \\
+Published reference & NN+PointCN & 11.40 & 25.47 & 41.41 & 71.8 & 25.5 & -- & -- \\
+Published reference & NN+OANet & 11.76 & 26.90 & 43.85 & 74.0 & 25.7 & -- & -- \\
+Published reference & SuperGlue & 16.16 & 33.81 & 51.84 & 84.4 & 31.5 & -- & -- \\
+Published reference & SuperGlue* & -- & -- & 53.38 & -- & -- & -- & -- \\
+Published reference & GMatcher & 17.43 & 35.75 & 54.54 & 84.9 & 31.6 & -- & -- \\
+Published reference & LoFTR & 22.0 & 40.8 & 57.6 & -- & -- & -- & -- \\
+Published reference & LoFTR+QuadTree & 24.9 & 44.7 & 61.8 & -- & -- & -- & -- \\
+Published reference & QuadTree+Ours & 25.3 & 45.2 & 62.4 & -- & -- & -- & -- \\
+\midrule
+\multicolumn{9}{c}{ScanNet-mini Controlled Results} \\
+\midrule
+ScanNet-mini & SG-matches-only baseline & 23.61 & 36.80 & 59.28 & 98.70 & 25.65 & 99.80 & -- \\
+ScanNet-mini & Confidence Top-$p$ & 10.45 & 28.61 & 48.21 & 59.25 & 28.52 & -- & same retained count \\
+ScanNet-mini & Descriptor Top-$p$ & 0.00 & 0.00 & 11.10 & 30.22 & 11.46 & -- & same retained count \\
+ScanNet-mini & \textbf{FAPMatcher-SG Anchor-Preserving} & \textbf{23.61} & \textbf{36.80} & \textbf{59.28} & \textbf{98.70} & \textbf{25.65} & \textbf{99.15} & \textbf{50.93} \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{2mm}
+\footnotesize{注：Published reference rows follow their original ScanNet evaluation protocols. ScanNet-mini rows report six held-out valid pairs defined by the ScanNet-mini protocol, and all direct comparisons are restricted to these rows. Cand. Red. Full is measured relative to the full keypoint-pair candidate space. Cand. Red. Exp. is measured relative to the expanded SuperGlue-backed candidate graph. The SG-matches-only baseline has no reduction relative to the SG match list; the anchor-preserving row retains more candidates than the SG match list while pruning the expanded graph.}
+\end{table}
+
+FAPMatcher-SG Anchor-Preserving 取得与 SG-matches-only baseline 相同的 AUC@5/10/20 和 precision，同时剪除了 50.93\% 的扩展 candidate graph 和 99.15\% 的完整 keypoint-pair candidate space。与相同 retained-count 设置下的 confidence-only 和 descriptor-only pruning 相比，FAPMatcher-SG 在 AUC@20 和 precision 上更高，说明 sensitivity-aware anchor preservation 比简单排序剪枝更可靠。该结论的适用范围是表中 ScanNet-mini 的六个 held-out pairs、SuperGlue-backed backbone 及对应评价流程；公开参考行不参与该直接比较。
+
+\subsection{3DMatch-mini 点云配准实验}
+点云配准实验采用 3DMatch-mini 受控点云片段对，用于验证 FAPMatcher 在点云图匹配场景中的候选压缩能力。表~\ref{tab:3dmatch_combined} 首先列出参考论文在 3DMatch 设置下的报告结果，随后给出本文 FAPMatcher 在 3DMatch-mini 上的结果。两组结果对应不同的数据规模和评价协议，published reference 行作为指标背景，3DMatch-mini 行用于本文方法分析。Full Matching、Random Top-$k$ 和 Affinity Top-$k$ 作为协议内基线，保留在支持性结果或消融讨论中，不作为主结果行展示。
+
+\begin{table}[t]
+\centering
+\caption{3DMatch published reference methods and our 3DMatch-mini result.}
+\label{tab:3dmatch_combined}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llrrrrrr}
+\toprule
+Setting & Method & PIR / Proxy$\uparrow$ & FMR$\uparrow$ & IR$\uparrow$ & RR$\uparrow$ & Retention$\uparrow$ & Cand. Red.$\uparrow$ \\
+\midrule
+\multicolumn{8}{c}{Published 3DMatch Reference} \\
+\midrule
+Published reference & GeoTransformer & 85.2 & 98.0 & 70.2 & 90.9 & -- & -- \\
+Published reference & GeoTransformer+Graph Matching & 86.0 & 98.0 & 70.6 & 91.7 & -- & -- \\
+\midrule
+\multicolumn{8}{c}{3DMatch-mini Controlled Result} \\
+\midrule
+3DMatch-mini & \textbf{FAPMatcher} & \textbf{1.17}$^\dagger$ & \textbf{0.00} & \textbf{1.31} & \textbf{40.00} & \textbf{6.83} & \textbf{98.62} \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{2mm}
+\footnotesize{注：Published reference rows follow the original 3DMatch evaluation setting. The FAPMatcher row follows the 3DMatch-mini protocol. $^\dagger$ denotes PIR\_proxy, defined as the proportion of retained candidate pairs whose transformed point distance is below \(\tau_{\mathrm{inlier}}=0.10\,\mathrm{m}\) under the ground-truth transform. PIR\_proxy is a point-level candidate proxy and is not the official patch-level PIR; the two metrics are not compared directly.}
+\end{table}
+
+在 3DMatch-mini 中，FAPMatcher 在保留 6.83\% 候选内点的同时实现了 98.62\% 的候选压缩，并取得 40.00\% 的 registration recall。该结果说明 FAPMatcher 在 3DMatch-mini 协议下能够保留部分有效候选结构；其结论范围限定于该点云片段集合、候选构造方式和 SVD 配准流程。在变换误差方面，FAPMatcher 的 RRE/RTE 为 14.3329/0.3702m。
+
+\subsection{消融实验}
+表~\ref{tab:ablation_results_v3} 参照组件组合式消融表的组织方式，给出同一 MOT17 split 上各模块的启用状态与对应结果。Full FAPMatcher 的 candidate reduction 为 0.4103，所有变体的 agreement 均为 1.0000。移除 Perturbation Sensitivity 后降至 0.3949，说明节点与候选关联扰动敏感性提高了候选排序质量。移除 LLM Teacher 或 Teacher-guided Prior Localization 后分别降至 0.3460 和 0.3583，说明 teacher prior 与在线轻量先验模型均有助于提高剪枝选择性。移除 Patch Overlap Correction 后 raw candidate reduction 为 0.4206，但该变体不再具有 overlap safety correction。Random Pruning 的 candidate reduction 为 0.2661，是最弱的候选筛选策略。Full FAPMatcher、w/o Perturbation Sensitivity 与 w/o Patch Overlap Correction 的 component-cost reduction 均为 0.0411，其余设置为 0。
+
+\begin{table}[t]
+\centering
+\caption{FAPMatcher 组件消融结果}
+\label{tab:ablation_results_v3}
+\scriptsize
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lccccrrrrr}
+\toprule
+Variant & Sens. & Teacher & Prior Loc. & Patch &
+Agree.$\uparrow$ & Cand. Red.$\uparrow$ & Cost Red.$\uparrow$ &
+Score (ms)$\downarrow$ & NaN/Inf$\downarrow$ \\
+\midrule
+Full FAPMatcher & \checkmark & \checkmark & \checkmark & \checkmark &
+1.0000 & 0.4103 & 0.0411 & 0.7185 & 0/0 \\
+w/o Perturbation Sensitivity & & \checkmark & \checkmark & \checkmark &
+1.0000 & 0.3949 & 0.0411 & 0.7254 & 0/0 \\
+w/o LLM Teacher & \checkmark & & \checkmark & \checkmark &
+1.0000 & 0.3460 & 0.0000 & 0.7311 & 0/0 \\
+w/o Teacher-guided Prior Localization & \checkmark & \checkmark & & \checkmark &
+1.0000 & 0.3583 & 0.0000 & 0.7062 & 0/0 \\
+w/o Patch Overlap Correction & \checkmark & \checkmark & \checkmark & &
+1.0000 & 0.4206 & 0.0411 & 0.6593 & 0/0 \\
+Random Pruning & & & & &
+1.0000 & 0.2661 & 0.0000 & 0.6402 & 0/0 \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{2mm}
+\footnotesize{注：消融实验使用相同 MOT17 split、随机种子和剪枝配置。Sens.、Teacher、Prior Loc. 和 Patch 分别表示 perturbation-based matching sensitivity、LLM Teacher、Teacher-guided Prior Localization 和 Patch Overlap Correction。Cost Red. 对应日志中的 \texttt{component\_cost\_reduction}，是候选变量规模下的 complexity proxy；Score 表示日志中的局部评分时间 \texttt{runtime\_ms}，不包含完整图匹配求解器。}
+\end{table}
+
+\subsection{运行效率与可扩展性分析}
+表~\ref{tab:runtime_results_v3} 采用与运行效率对比表一致的组织方式，展示扰动匹配敏感性估计的运行成本，并给出由总时间除以处理帧数得到的归一化时间。Exact no-cache 在 5 frames 上耗时 1128.3s，对应 225.66s/frame；Exact cache 在 10 frames 上耗时 2608.2s，对应 260.82s/frame；Budgeted cache 在 30 frames 上耗时 698.5s，对应 23.28s/frame。精确配置的主要成本来自 repeated GraphNet/CVXPY/SCS calls，预算化配置通过限制探测数量控制该部分开销。
+
+效率评价同时考虑实际探测时间和候选变量规模。表中结果验证了预算化探测能够减少重复 GraphNet/CVXPY/SCS 调用，候选压缩率则反映受限求解问题的变量规模下降；二者共同说明 FAPMatcher 能够从探测预算和候选空间两个层面控制计算成本。求解器层面的规模收益进一步使用第三章定义的 \(R_{\mathrm{cost}}^{\mathrm{proxy}}\) 进行统一刻画。
+
+\begin{table}[t]
+\centering
+\caption{扰动探测模式的运行效率分析}
+\label{tab:runtime_results_v3}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lcclrrl}
+\toprule
+Setting & Cache & Probe Mode & Frames & Runtime (s)$\downarrow$ &
+Time/Frame (s)$\downarrow$ & Main Cost \\
+\midrule
+Exact no-cache & $\times$ & Exact & 5 & 1128.3 & 225.66 & repeated GraphNet/CVXPY/SCS calls \\
+Exact cache & \checkmark & Exact & 10 & 2608.2 & 260.82 & solver calls remain dominant \\
+Budgeted cache & \checkmark & Budgeted & 30 & 698.5 & 23.28 & bounded probe calls \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{2mm}
+\footnotesize{注：Time/Frame 为 Runtime/Frames 的派生统计量。三种设置的处理帧数不同，表中归一化时间用于呈现各自运行规模，不替代相同输入规模下的 wall-clock 对照。}
+\end{table}
+
+\subsection{实验讨论}
+总体来看，FAPMatcher 在三类图匹配任务的既定协议中均表现出候选空间压缩能力，并在受控设置下保持匹配一致性。主任务表将 FAPMatcher 作为单一完整方法呈现，内部模块贡献则由消融实验分析。LLM Teacher 与 Teacher-guided Prior Localization 提升了剪枝选择性，候选关联扰动敏感性提供补充风险信息，Patch 校正用于控制候选重叠冗余。MOT17 controlled split 的 IDF1 只与同一协议下的 Unpruned GM Baseline 比较，不与 public-test 参考行作数值排序。实验边界主要体现为：候选剪枝可能增加 MOT switches，拥挤序列中的精确扰动探测成本较高，ScanNet-mini 与 3DMatch-mini 结论分别限定于其命名协议；teacher、prior-localization 和 Patch 的模块效应仅在表中给出同协议消融的任务上解释。

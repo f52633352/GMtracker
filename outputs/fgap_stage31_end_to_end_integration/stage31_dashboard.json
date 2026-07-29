@@ -1,0 +1,44 @@
+{
+  "protected_source_diff": "CLEAN",
+  "metric_consistency_passed": true,
+  "claim_consistency_passed": true,
+  "dependency_graph_created": true,
+  "artifact_index_created": true,
+  "reproducibility_manifest_created": true,
+  "paper_evidence_bundle_created": true,
+  "overall_pipeline_status_created": true,
+  "final_3dmatch_metric_source": "fresh_from_actual_retained_raw_correspondence_ids",
+  "final_3dmatch_classification": "MIXED_CPU_SMOKE",
+  "official_benchmark_claims_supported": false,
+  "supported_claims": [
+    "FAPMatcher reduces candidate space",
+    "LLM/Student has causal effect",
+    "ScanNet metric-aligned improvement is supported",
+    "3DMatch CPU-smoke candidate reduction is supported"
+  ],
+  "mixed_or_weak_claims": [
+    "FAPMatcher preserves matching/tracking quality",
+    "FAPMatcher improves matching quality",
+    "LLM/Student improves metrics",
+    "Forgetting sensitivity is useful"
+  ],
+  "blocked_claims": [],
+  "not_allowed_claims": [
+    "3DMatch official benchmark is reproduced",
+    "Original GMatcher / GeoTransformer official reproduction is achieved",
+    "SOTA is achieved",
+    "Full benchmark evaluation is complete"
+  ],
+  "remaining_blockers": [
+    "official 3DMatch GeoTransformer CUDA extension",
+    "exact PIR labels unavailable",
+    "original ScanNet/GMatcher assets unavailable",
+    "MOT official benchmark not run",
+    "3DMatch remains CPU-smoke"
+  ],
+  "recommended_next_action": [
+    "Use the Stage 31 paper-ready tables for conservative paper/table revision.",
+    "Freeze current evidence if external-baseline and CPU-smoke claims are sufficient.",
+    "Resolve official CUDA/PIR/original-track blockers only if stronger official benchmark claims are required."
+  ]
+}

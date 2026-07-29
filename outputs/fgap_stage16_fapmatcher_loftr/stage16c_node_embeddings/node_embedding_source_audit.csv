@@ -1,0 +1,2 @@
+node_embedding_source,valid_for_full_method,notes
+SUPERPOINT_SURROGATE_FOR_LOFTR_GRAPH,True,LoFTR internal descriptors are not exposed by the smoke path; nearest SuperPoint descriptors are used as continuous node embeddings.

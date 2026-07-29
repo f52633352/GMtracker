@@ -1,0 +1,4 @@
+average_sensitivity_score_llm_selected,average_sensitivity_score_proxy_selected,case_id,frame,llm_prediction_available,llm_selects_higher_risk_than_proxy,ranking_source,sequence,teacher_status,topk_overlap
+1.0234620875114,0.6795388771938147,MOT17-05_frame2_n4_case0,2,True,True,proxy_no_gt,MOT17-05,ok,0.625
+0.8212066008332602,0.8191180898938375,MOT17-09_frame2_n6_case0,2,True,True,proxy_no_gt,MOT17-09,ok,0.5
+0.9380287475781997,0.9772553376261062,MOT17-10_frame2_n8_case0,2,True,False,proxy_no_gt,MOT17-10,ok,0.875

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{MOT controlled evaluation results. Results are from frozen internal outputs and are not official benchmark submissions.}
+\label{tab:mot_controlled}
+\begin{tabular}{lrrrrrr}
+\toprule
+Setting & Method & MOTA & IDF1 & IDs & Cand. Red. & Invariant \\
+\midrule
+Paper-aligned controlled & Baseline full GM & 0.7330 & 0.7797 & 15 & 0.0000 & NA \\
+Paper-aligned controlled & FGAP adaptive union & 0.7333 & 0.7786 & 14 & NA & NA \\
+Stage 2H controlled subset & Baseline & 0.7920 & 0.8065 & 21 & 0.0000 & 1.0000 \\
+Stage 2H controlled subset & adaptive\_k\_affinity\_motion\_union & 0.7923 & 0.8055 & 20 & 0.3301 & 1.0000 \\
+Completed-six controlled summary & FGAP & 0.7897 & 0.8088 & 35 & 0.4033 & 1.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

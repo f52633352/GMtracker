@@ -1,0 +1,5 @@
+tool,available,detail
+TrackEval import,False,import trackeval
+TrackEval repo/directory,False,
+local HOTA/TrackEval files,True,experiments\fgap_stage37d\mot_hota_metric_runner.py | experiments\fgap_stage37d\run_stage37d_mot_trackeval_feasibility.py | experiments\fgap_stage37d\trackeval_feasibility_audit.py | experiments\fgap_stage33a\mot17_trackeval_adapter.py
+motmetrics,True,MOTA/IDF1 available; HOTA not provided by standard motmetrics

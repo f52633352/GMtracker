@@ -1,0 +1,16 @@
+{
+  "run_name": "MOT17-04 exact 5f no-cache",
+  "frames": 5,
+  "total_runtime_sec": 1128.324121200014,
+  "avg_frame_ms": 225664.79470001068,
+  "avg_graphnet_calls_per_frame": 63.4,
+  "avg_scs_calls_per_frame": 63.4,
+  "avg_probe_runs_per_frame": 61.8,
+  "model_load_count": 317,
+  "checkpoint_load_count": 317,
+  "candidate_reduction": 0.6401986227897158,
+  "invariant_pass_rate": 1.0,
+  "NaN_count": 0,
+  "Inf_count": 0,
+  "notes": "exact_sensitivity"
+}

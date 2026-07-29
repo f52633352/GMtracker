@@ -1,0 +1,3 @@
+dataset,original_code_found,original_checkpoint_found,original_eval_script_found,original_data_available,current_mini_data_usable,minimal_smoke_possible,blockers,next_action,official_eval_found,exact_pir_labels_found,local_data_usable
+ScanNet,no,no,no,partial,yes,no,original GMatcher/ScanNet code-checkpoint-eval bundle not found locally,obtain original ScanNet GMatcher/QuadTree experiment repo/checkpoint or paper artifact link,,,
+3DMatch,yes,no,,,,no,original 3DMatch code/checkpoint/eval/labels not complete locally,"obtain original GeoTransformer/3DMatch checkpoint, official eval, and exact PIR label assets",partial,no,partial

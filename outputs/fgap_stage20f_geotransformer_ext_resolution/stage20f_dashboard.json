@@ -1,0 +1,39 @@
+{
+  "protected_source_diff": "CLEAN",
+  "env_name": "geotransformer_py38",
+  "python_version": "3.8.20",
+  "torch_version": "2.4.1+cpu",
+  "torch_cuda_available": false,
+  "cuda_home_set": false,
+  "nvcc_available": false,
+  "official_cuda_build_attempted": false,
+  "official_cuda_build_success": false,
+  "cpu_extension_attempted": false,
+  "cpu_extension_success": false,
+  "cpu_smoke_adapter_used": true,
+  "geotransformer_ext_import_ready": true,
+  "forward_smoke_run": true,
+  "forward_success_count": 5,
+  "extension_mode": "CPU_SMOKE_ADAPTER",
+  "geotransformer_metrics": {
+    "num_pairs": 5,
+    "PIR": "NA",
+    "PIR_proxy": "NA",
+    "FMR": 0.2,
+    "IR": 0.013228257810301153,
+    "RR": 0.2,
+    "RRE": 15.465307282246238,
+    "RTE": 0.4575994493270352,
+    "num_matches": 4408.8,
+    "num_inliers": 47.0
+  },
+  "exact_pir_available": false,
+  "pir_proxy_used": false,
+  "metric_adapter_ready": true,
+  "fapmatcher_integration_feasible": true,
+  "blockers": [
+    "CUDA_UNAVAILABLE",
+    "CUDA_NOT_AVAILABLE_FOR_OFFICIAL_BUILD"
+  ],
+  "recommended_next_action": "Use CPU smoke results only as non-official evidence; for metric-aligned GeoTransformer baseline, prefer a CUDA-capable environment."
+}

@@ -1,0 +1,5 @@
+strategy,repair_reduction_vs_fixed,candidate_reduction_loss_vs_fixed,cost_reduction_loss_vs_fixed,agreement_gain_vs_fixed,id_switch_delta_vs_fixed,purity_delta_vs_fixed,recommended_for_stage2E,recommendation_reason
+affinity_topk_fixed,0.0,-0.0022594246031746312,0.14677117509114648,0.0050000000000000044,0.0,-0.0029513081583093514,True,passes_stage2e_smoke_thresholds
+sensitivity_topk_adaptive_k,0.0,0.0,0.0,0.0,0.0,0.0,True,passes_stage2e_smoke_thresholds
+sensitivity_topk_adaptive_min_degree,0.0,0.0,0.0,0.0,0.0,0.0,True,passes_stage2e_smoke_thresholds
+sensitivity_topk_fixed,0.0,0.0,0.0,0.0,0.0,0.0,True,passes_stage2e_smoke_thresholds

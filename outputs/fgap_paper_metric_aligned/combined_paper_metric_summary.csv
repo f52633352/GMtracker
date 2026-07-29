@@ -1,0 +1,11 @@
+task,method,primary_metric_1,primary_metric_1_value,primary_metric_2,primary_metric_2_value,candidate_reduction,status,caveat
+MOT,MOT baseline,MOTA,0.7330010478925109,IDF1,0.7796627106328159,0.0,partial_paper_aligned,"controlled internal subset, not official benchmark"
+MOT,MOT FGAP,MOTA,0.7333430548852284,IDF1,0.7786159089044318,0.33008025653508455,partial_paper_aligned,"controlled internal subset, not official benchmark"
+ScanNet,ScanNet full,AUC@20,0.0,MatchPrecision,0.021923967236467234,0.0,partial_paper_aligned,"controlled internal subset, not official benchmark"
+ScanNet,ScanNet random,AUC@20,0.0,MatchPrecision,0.0036581364829396325,0.9783497703661349,partial_paper_aligned,"controlled internal subset, not official benchmark"
+ScanNet,ScanNet affinity,AUC@20,0.0,MatchPrecision,0.021780086116474365,0.975420663960395,partial_paper_aligned,"controlled internal subset, not official benchmark"
+ScanNet,ScanNet sensitivity,AUC@20,0.0,MatchPrecision,0.023761974149471083,0.9743408817646529,partial_paper_aligned,"controlled internal subset, not official benchmark"
+3DMatch,3DMatch full,RR,0.2,RRE,30.587347999145173,0.0,partial_paper_aligned,"controlled internal subset, not official benchmark"
+3DMatch,3DMatch random,RR,NA,RRE,NA,0.9892471313476563,partial_paper_aligned,"controlled internal subset, not official benchmark"
+3DMatch,3DMatch affinity,RR,0.4,RRE,16.025451395437116,0.987945556640625,partial_paper_aligned,"controlled internal subset, not official benchmark"
+3DMatch,3DMatch sensitivity,RR,0.4,RRE,14.332890220966883,0.9861953735351563,partial_paper_aligned,"controlled internal subset, not official benchmark"

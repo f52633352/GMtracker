@@ -4,3 +4,21 @@
 [submodule "scs-python"]
 	path = scs-python
 	url = https://github.com/bodono/scs-python
+[submodule "external/scannet_baselines/LoFTR"]
+	path = external/scannet_baselines/LoFTR
+	url = https://github.com/zju3dv/LoFTR.git
+[submodule "external/scannet_baselines/QuadTreeAttention"]
+	path = external/scannet_baselines/QuadTreeAttention
+	url = https://github.com/Tangshitao/QuadtreeAttention.git
+[submodule "external/scannet_baselines/SuperGluePretrainedNetwork"]
+	path = external/scannet_baselines/SuperGluePretrainedNetwork
+	url = https://github.com/magicleap/SuperGluePretrainedNetwork.git
+[submodule "external/SuperGluePretrainedNetwork"]
+	path = external/SuperGluePretrainedNetwork
+	url = https://github.com/magicleap/SuperGluePretrainedNetwork
+[submodule "external/threedmatch_baselines/FCGF"]
+	path = external/threedmatch_baselines/FCGF
+	url = https://github.com/chrischoy/FCGF.git
+[submodule "external/threedmatch_baselines/GeoTransformer"]
+	path = external/threedmatch_baselines/GeoTransformer
+	url = https://github.com/qinzheng93/GeoTransformer.git

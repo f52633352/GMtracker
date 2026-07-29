@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{ScanNet-mini 描述子图像匹配结果}
+\label{tab:scannet_mini_submission}
+\begin{tabular}{lccc}
+\toprule
+Method & Main Metric & Candidate Reduction & Runtime \\
+\midrule
+Full Matching & MP 0.0219 / MS 0.0219 & 0.0000 & NA \\
+Random Top-$k$ & MP 0.0037 & NA & NA \\
+Affinity Top-$k$ & MP 0.0218 / MS 0.0198 & 0.9754 & NA \\
+Sensitivity Top-$k$ & Ret. 0.2472 / Acc. 0.1092 & 0.9743 & NA \\
+Best Sensitivity Ablation & Ret. 0.4473 / Acc. 0.2224 & 0.9278--0.9882 & NA \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：受控子集实验；非全量 ScanNet 评测。MP 表示 Match Precision，MS 表示 Matching Score。}
+\end{table}

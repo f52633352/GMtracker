@@ -1,0 +1,31 @@
+{
+  "protected_source_diff": "CLEAN",
+  "env_name": "geotransformer_py38",
+  "python_version": "3.8.20",
+  "ext_inspected": true,
+  "ext_build_attempted": true,
+  "ext_build_success": false,
+  "geotransformer_ext_import_ready": false,
+  "forward_smoke_run": false,
+  "forward_success_count": 0,
+  "geotransformer_metrics": {
+    "num_pairs": 0,
+    "PIR": "NA",
+    "PIR_proxy": "NA",
+    "FMR": "NA",
+    "IR": "NA",
+    "RR": "NA",
+    "RRE": "NA",
+    "RTE": "NA"
+  },
+  "exact_pir_available": false,
+  "pir_proxy_used": false,
+  "metric_adapter_ready": false,
+  "fapmatcher_integration_feasible": false,
+  "blockers": [
+    "BLOCKED_CUDA_EXTENSION_REQUIRED",
+    "BLOCKED_GEOTRANSFORMER_EXT_IMPORT",
+    "BLOCKED_METRIC_ADAPTER_NO_FORWARD_OUTPUTS"
+  ],
+  "recommended_next_action": "Use a CUDA-capable GeoTransformer environment/toolchain or create an explicitly approved CPU-only extension build patch; then rerun Stage 20E."
+}

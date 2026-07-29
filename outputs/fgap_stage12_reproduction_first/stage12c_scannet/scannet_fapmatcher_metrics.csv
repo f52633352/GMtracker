@@ -1,0 +1,2 @@
+method,result_type,AUC@5,AUC@10,AUC@20,P,MS,CandidateReductionFull,CandidateReductionExpanded,CandidateReductionSGMatch
+FAPMatcher-SG Anchor-Preserving,available_external_baseline_plus_full_fidelity_fapmatcher_sg,23.606352857116484,36.803176428558245,59.28133286394532,98.70064967516242,25.651041666666668,0.991485595703125,0.5093157457765671,-3.5056119000949724

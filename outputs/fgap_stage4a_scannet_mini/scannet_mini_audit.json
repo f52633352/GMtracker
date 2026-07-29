@@ -1,0 +1,20 @@
+{
+  "search_roots": [
+    "D:\\coding\\C\\GMTracker",
+    "D:\\coding\\C\\GMTracker\\data",
+    "D:\\coding\\C"
+  ],
+  "detected_data_roots": [],
+  "scenes": 0,
+  "rgb_images": 29796,
+  "depth_maps": 0,
+  "pose_files": 0,
+  "intrinsics_files": 0,
+  "pair_list_files": 0,
+  "npz_files": 0,
+  "npz_keypoint_files": 0,
+  "direct_mini_experiment_can_run": false,
+  "missing_requirements": [
+    "SuperPoint/SuperGlue-style .npz files with keypoints0/keypoints1 and descriptors0/descriptors1"
+  ]
+}

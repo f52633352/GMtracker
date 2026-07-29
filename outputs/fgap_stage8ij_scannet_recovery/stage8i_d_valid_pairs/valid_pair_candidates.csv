@@ -1,0 +1,16 @@
+pair_id,num_matches,num_inliers,pose_estimation_succeeds,valid_pair,invalid_reason
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,41,41,True,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,46,14,True,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,1,1,False,False,INSUFFICIENT_MATCHES_INLIERS_OR_POSE_FAILURE
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,25,21,True,True,
+scene0726_00_frame-000135_scene0726_00_frame-000210_matches,49,49,True,True,
+scene0737_00_frame-000930_scene0737_00_frame-001095_matches,3,1,False,False,INSUFFICIENT_MATCHES_INLIERS_OR_POSE_FAILURE
+scene0738_00_frame-000885_scene0738_00_frame-001065_matches,30,30,True,True,
+scene0743_00_frame-000000_scene0743_00_frame-001275_matches,29,28,True,True,
+scene0744_00_frame-000585_scene0744_00_frame-002310_matches,12,12,True,False,INSUFFICIENT_MATCHES_INLIERS_OR_POSE_FAILURE
+scene0747_00_frame-000000_scene0747_00_frame-001530_matches,5,5,True,False,INSUFFICIENT_MATCHES_INLIERS_OR_POSE_FAILURE
+scene0752_00_frame-000075_scene0752_00_frame-001440_matches,27,27,True,True,
+scene0755_00_frame-000120_scene0755_00_frame-002055_matches,23,22,True,True,
+scene0758_00_frame-000165_scene0758_00_frame-000510_matches,41,41,True,True,
+scene0768_00_frame-001095_scene0768_00_frame-003435_matches,0,0,False,False,INSUFFICIENT_MATCHES_INLIERS_OR_POSE_FAILURE
+scene0806_00_frame-000225_scene0806_00_frame-001095_matches,14,3,True,False,INSUFFICIENT_MATCHES_INLIERS_OR_POSE_FAILURE

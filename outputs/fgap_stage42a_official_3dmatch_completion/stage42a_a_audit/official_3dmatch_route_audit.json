@@ -1,0 +1,143 @@
+{
+  "official_route_status": "BLOCKED_MISSING_DATA",
+  "paths": {
+    "geotransformer_root": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer",
+    "official_experiment_dir": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\experiments\\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn",
+    "config": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\experiments\\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn\\config.py",
+    "test_py": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\experiments\\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn\\test.py",
+    "eval_py": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\experiments\\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn\\eval.py",
+    "eval_sh": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\experiments\\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn\\eval.sh",
+    "checkpoint": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\checkpoints\\geotransformer\\geotransformer-3dmatch.pth.tar",
+    "local_data_root": "D:\\coding\\C\\3DMatch",
+    "manifest": "D:\\coding\\C\\3dmatch_registration\\pairs.jsonl",
+    "official_data_root": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\data\\3DMatch",
+    "official_metadata": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\data\\3DMatch\\metadata"
+  },
+  "exists": {
+    "geotransformer_root": true,
+    "config": true,
+    "test_py": true,
+    "eval_py": true,
+    "checkpoint": true,
+    "local_data_root": true,
+    "manifest": true,
+    "official_metadata": true,
+    "official_test_pth_count": 0
+  },
+  "environment": {
+    "current_python": {
+      "python": "3.13.5",
+      "torch": "2.11.0+cpu",
+      "torch_cuda_available": false,
+      "torch_version_cuda": null,
+      "cuda_home": null
+    },
+    "current_geotransformer_ext": {
+      "import_ready": false,
+      "module": null,
+      "error": "ModuleNotFound"
+    },
+    "geotransformer_py38": {
+      "conda_available": true,
+      "env_name": "geotransformer_py38",
+      "torch": {
+        "python": "3.8.20",
+        "torch": "2.4.1+cpu",
+        "torch_cuda_available": false,
+        "torch_version_cuda": null,
+        "cuda_home": null
+      },
+      "ext": {
+        "import_ready": false,
+        "module": null,
+        "error": "ModuleNotFound"
+      }
+    },
+    "geotransformer_cuda38": {
+      "conda_available": true,
+      "env_name": "geotransformer_cuda38",
+      "torch": {},
+      "ext": {
+        "import_ready": false,
+        "error": "EnvironmentLocationNotFound: Not a conda environment: C:\\Users\\fx\\.conda\\envs\\geotransformer_cuda38"
+      }
+    },
+    "nvcc": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "\u4fe1\u606f: \u7528\u63d0\u4f9b\u7684\u6a21\u5f0f\u65e0\u6cd5\u627e\u5230\u6587\u4ef6\u3002",
+      "ok": false
+    },
+    "nvidia_smi": {
+      "returncode": 0,
+      "stdout": "C:\\Windows\\System32\\nvidia-smi.exe",
+      "stderr": "",
+      "ok": true
+    }
+  },
+  "exact_pir_status": "UNAVAILABLE",
+  "exact_pir_note": "No verified official PIR/overlap label source was recovered. Candidate filenames are listed only for audit context and are not treated as exact PIR labels.",
+  "label_candidate_hits": [
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage8l_scannet_adapter_recovery\\stage8l_a_graphnet_vs_superglue\\match_overlap_with_superglue.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty\\patch_overlap_details.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\trackeval\\baselines\\non_overlap.py",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\trackeval\\baselines\\__pycache__\\non_overlap.cpython-313.pyc",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\_core\\tests\\test_mem_overlap.py",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\_core\\tests\\__pycache__\\test_mem_overlap.cpython-313.pyc",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\fontTools\\ttLib\\removeOverlaps.py",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\fontTools\\ttLib\\__pycache__\\removeOverlaps.cpython-313.pyc",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage25_llm_student_influence_audit\\stage25b_importance_comparison\\importance_topk_overlap.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_label_search.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_proxy_definition.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_proxy_pair_metrics.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_proxy_summary.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\_expired_attrs_2_0.py",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\_expired_attrs_2_0.pyi",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\__pycache__\\_expired_attrs_2_0.cpython-313.pyc",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels\\pir_label_search.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels\\pir_label_status.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels\\pir_proxy_definition.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage20_3dmatch_baseline_recovery\\stage20a_asset_resolution\\exact_pir_label_status.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_label_search.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_proxy_definition.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_proxy_pair_metrics.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\pir_proxy_summary.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\_expired_attrs_2_0.py",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\_expired_attrs_2_0.pyi",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37f_hota_attempt\\vendor\\trackeval_pip\\numpy\\__pycache__\\_expired_attrs_2_0.cpython-313.pyc",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels\\pir_label_search.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels\\pir_label_status.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage22_3dmatch_next_gate\\stage22b_pir_labels\\pir_proxy_definition.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage20_3dmatch_baseline_recovery\\stage20a_asset_resolution\\exact_pir_label_status.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage33b_apply_mot_patch_and_lock",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37e_apply_mot_mtml_patch",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage41a_metric_coverage_patch",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7e_edge_patch_calibration",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage33a_mot17_metric_completion\\stage33a_e_ledger_patch",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage33b_apply_mot_patch_and_lock\\stage33b_b_patched_ledger",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage33b_apply_mot_patch_and_lock\\stage33b_c_patched_tables",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage37e_apply_mot_mtml_patch\\patched_mot_tables",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage39a_3dmatch_pir_completion\\patched_3dmatch_table.md",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7e_edge_patch_calibration\\patch_parameter_ablation.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty\\patch_overlap_details.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty\\patch_penalty_results.csv",
+    "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage7cd_edge_patch\\stage7d_patch_penalty\\stage7d_patch_penalty_report.md"
+  ],
+  "commands_if_ready": [
+    "cd external/threedmatch_baselines/GeoTransformer/experiments/geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn",
+    "CUDA_VISIBLE_DEVICES=0 python test.py --snapshot=../../weights/geotransformer-3dmatch.pth.tar --benchmark=3DMatch",
+    "CUDA_VISIBLE_DEVICES=0 python eval.py --benchmark=3DMatch --method=lgr"
+  ],
+  "blockers": [
+    "BLOCKED_MISSING_OFFICIAL_3DMATCH_DATA_LAYOUT_METADATA_OR_PTH",
+    "BLOCKED_ENVIRONMENT_TORCH_CUDA_UNAVAILABLE",
+    "BLOCKED_ENVIRONMENT_NVCC_UNAVAILABLE",
+    "BLOCKED_ENVIRONMENT_GEOTRANSFORMER_EXT_NOT_IMPORTABLE"
+  ]
+}

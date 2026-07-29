@@ -1,0 +1,12 @@
+{
+  "cases": 20,
+  "missing": [
+    "ScanNet full-module ablation with LLM/student/patch switches",
+    "3DMatch full-module ablation with LLM/student/patch switches"
+  ],
+  "original_gmtracker_sources_modified": false,
+  "output_csv": "outputs\\fgap_stage7f_ablation_study\\stage7f_ablation_results.csv",
+  "overleaf_table": "overleaf_fapmatcher_submission_draft\\tables\\table_ablation.tex",
+  "runtime_ms": 6866.8622999684885,
+  "status": "completed_with_missing_cross_task_ablations"
+}

@@ -1,0 +1,2941 @@
+{
+  "asset_hit_count": 5000,
+  "asset_hits_sample": [
+    {
+      "path": "D:\\coding\\C\\GMTracker\\.gitignore",
+      "name": ".gitignore",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 1978
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\.gitmodules",
+      "name": ".gitmodules",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 205
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\cross_validation.py",
+      "name": "cross_validation.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3324
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\gmtracker_app.py",
+      "name": "gmtracker_app.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 10973
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\LICENSE",
+      "name": "LICENSE",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 35815
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\linear_interpolation.py",
+      "name": "linear_interpolation.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5354
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\motchallenge_tracking.py",
+      "name": "motchallenge_tracking.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1094
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 5136
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\requirements.txt",
+      "name": "requirements.txt",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".txt",
+      "size_bytes": 118
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\show_results.py",
+      "name": "show_results.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4245
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\trainGMMOT.py",
+      "name": "trainGMMOT.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5971
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\.flake8",
+      "name": ".flake8",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 513
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\.git",
+      "name": ".git",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 41
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\.gitignore",
+      "name": ".gitignore",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 1968
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\.isort.cfg",
+      "name": ".isort.cfg",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".cfg",
+      "size_bytes": 316
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\.style.yapf",
+      "name": ".style.yapf",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".yapf",
+      "size_bytes": 228
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\LICENSE",
+      "name": "LICENSE",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 1090
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\linter.sh",
+      "name": "linter.sh",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".sh",
+      "size_bytes": 160
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\README.rst",
+      "name": "README.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 11963
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\requirements.txt",
+      "name": "requirements.txt",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".txt",
+      "size_bytes": 129
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\setup.py",
+      "name": "setup.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1561
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_osnet_ain_x1_0_softmax_256x128_amsgrad_cosine.yaml",
+      "name": "im_osnet_ain_x1_0_softmax_256x128_amsgrad_cosine.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 663
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_osnet_ibn_x1_0_softmax_256x128_amsgrad.yaml",
+      "name": "im_osnet_ibn_x1_0_softmax_256x128_amsgrad.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 667
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_osnet_x0_25_softmax_256x128_amsgrad.yaml",
+      "name": "im_osnet_x0_25_softmax_256x128_amsgrad.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 642
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_osnet_x0_5_softmax_256x128_amsgrad.yaml",
+      "name": "im_osnet_x0_5_softmax_256x128_amsgrad.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 640
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_osnet_x0_75_softmax_256x128_amsgrad.yaml",
+      "name": "im_osnet_x0_75_softmax_256x128_amsgrad.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 642
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_osnet_x1_0_softmax_256x128_amsgrad.yaml",
+      "name": "im_osnet_x1_0_softmax_256x128_amsgrad.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 640
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_osnet_x1_0_softmax_256x128_amsgrad_cosine.yaml",
+      "name": "im_osnet_x1_0_softmax_256x128_amsgrad_cosine.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 626
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_r50fc512_softmax_256x128_amsgrad.yaml",
+      "name": "im_r50fc512_softmax_256x128_amsgrad.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 652
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\configs\\im_r50_softmax_256x128_amsgrad.yaml",
+      "name": "im_r50_softmax_256x128_amsgrad.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "config",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 640
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\AWESOME_REID.md",
+      "name": "AWESOME_REID.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 7531
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\conf.py",
+      "name": "conf.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5827
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\datasets.rst",
+      "name": "datasets.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 9714
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\evaluation.rst",
+      "name": "evaluation.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 1780
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\index.rst",
+      "name": "index.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 460
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\Makefile",
+      "name": "Makefile",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": "",
+      "size_bytes": 598
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\MODEL_ZOO.md",
+      "name": "MODEL_ZOO.md",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".md",
+      "size_bytes": 8364
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\requirements.txt",
+      "name": "requirements.txt",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".txt",
+      "size_bytes": 112
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\user_guide.rst",
+      "name": "user_guide.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 14128
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\figures\\actmap.jpg",
+      "name": "actmap.jpg",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".jpg",
+      "size_bytes": 29887
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\figures\\ranking_results.jpg",
+      "name": "ranking_results.jpg",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".jpg",
+      "size_bytes": 190844
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\pkg\\data.rst",
+      "name": "data.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 1654
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\pkg\\engine.rst",
+      "name": "engine.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 530
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\pkg\\losses.rst",
+      "name": "losses.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 249
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\pkg\\metrics.rst",
+      "name": "metrics.rst",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 321
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\pkg\\models.rst",
+      "name": "models.rst",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 1234
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\pkg\\optim.rst",
+      "name": "optim.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 276
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\docs\\pkg\\utils.rst",
+      "name": "utils.rst",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".rst",
+      "size_bytes": 571
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 428
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\default_parser.py",
+      "name": "default_parser.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7272
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\main.py",
+      "name": "main.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12829
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 823
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\train.sh",
+      "name": "train.sh",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".sh",
+      "size_bytes": 294
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\datasets\\dataset.py",
+      "name": "dataset.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2650
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\datasets\\pa100k.py",
+      "name": "pa100k.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2099
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\datasets\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 452
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\models\\osnet.py",
+      "name": "osnet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 11898
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\attribute_recognition\\models\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 455
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\DML\\default_config.py",
+      "name": "default_config.py",
+      "matched_keywords": [
+        "GMTracker",
+        "config"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8097
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\DML\\dml.py",
+      "name": "dml.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4579
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\DML\\im_osnet_x1_0_dml_256x128_amsgrad_cosine.yaml",
+      "name": "im_osnet_x1_0_dml_256x128_amsgrad_cosine.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 748
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\DML\\main.py",
+      "name": "main.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4955
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\DML\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 680
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\OSNet_AIN\\default_config.py",
+      "name": "default_config.py",
+      "matched_keywords": [
+        "GMTracker",
+        "config"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8133
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\OSNet_AIN\\main.py",
+      "name": "main.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4338
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\OSNet_AIN\\nas.yaml",
+      "name": "nas.yaml",
+      "matched_keywords": [
+        "GMTracker",
+        "yaml"
+      ],
+      "suffix": ".yaml",
+      "size_bytes": 742
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\OSNet_AIN\\osnet_child.py",
+      "name": "osnet_child.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 16980
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\OSNet_AIN\\osnet_search.py",
+      "name": "osnet_search.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 19179
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\OSNet_AIN\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 2566
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\projects\\OSNet_AIN\\softmax_nas.py",
+      "name": "softmax_nas.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2181
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\scripts\\default_config.py",
+      "name": "default_config.py",
+      "matched_keywords": [
+        "GMTracker",
+        "config"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7990
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\scripts\\main.py",
+      "name": "main.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5815
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\tools\\compute_mean_std.py",
+      "name": "compute_mean_std.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1564
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\tools\\visualize_actmap.py",
+      "name": "visualize_actmap.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6121
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 368
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datamanager.py",
+      "name": "datamanager.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 19485
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\sampler.py",
+      "name": "sampler.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3825
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\transforms.py",
+      "name": "transforms.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 10931
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 241
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\dataset.py",
+      "name": "dataset.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 14175
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3561
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\cuhk01.py",
+      "name": "cuhk01.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5048
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\cuhk02.py",
+      "name": "cuhk02.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3310
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\cuhk03.py",
+      "name": "cuhk03.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12484
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\dukemtmcreid.py",
+      "name": "dukemtmcreid.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2573
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\grid.py",
+      "name": "grid.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4784
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\ilids.py",
+      "name": "ilids.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5126
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\market1501.py",
+      "name": "market1501.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3381
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\msmt17.py",
+      "name": "msmt17.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3401
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\prid.py",
+      "name": "prid.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3993
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\sensereid.py",
+      "name": "sensereid.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2289
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\viper.py",
+      "name": "viper.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5149
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\image\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 380
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\video\\dukemtmcvidreid.py",
+      "name": "dukemtmcvidreid.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4853
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\video\\ilidsvid.py",
+      "name": "ilidsvid.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5511
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\video\\mars.py",
+      "name": "mars.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5020
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\video\\prid2011.py",
+      "name": "prid2011.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2904
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\data\\datasets\\video\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 192
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\engine.py",
+      "name": "engine.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 18040
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 204
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\image\\softmax.py",
+      "name": "softmax.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2957
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\image\\triplet.py",
+      "name": "triplet.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3731
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\image\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 124
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\video\\softmax.py",
+      "name": "softmax.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3580
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\video\\triplet.py",
+      "name": "triplet.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3224
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\engine\\video\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 124
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\losses\\cross_entropy_loss.py",
+      "name": "cross_entropy_loss.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1973
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\losses\\hard_mine_triplet_loss.py",
+      "name": "hard_mine_triplet_loss.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1807
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\losses\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 501
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\accuracy.py",
+      "name": "accuracy.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1171
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\distance.py",
+      "name": "distance.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2515
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\rank.py",
+      "name": "rank.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7162
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 154
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\rank_cylib\\Makefile",
+      "name": "Makefile",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": "",
+      "size_bytes": 106
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\rank_cylib\\rank_cy.pyx",
+      "name": "rank_cy.pyx",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".pyx",
+      "size_bytes": 9382
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\rank_cylib\\setup.py",
+      "name": "setup.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 547
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\rank_cylib\\test_cython.py",
+      "name": "test_cython.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2829
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\metrics\\rank_cylib\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 0
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\densenet.py",
+      "name": "densenet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12007
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\hacnn.py",
+      "name": "hacnn.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 14175
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\inceptionresnetv2.py",
+      "name": "inceptionresnetv2.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 11555
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\inceptionv4.py",
+      "name": "inceptionv4.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 11652
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\mlfn.py",
+      "name": "mlfn.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8689
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\mobilenetv2.py",
+      "name": "mobilenetv2.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8661
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\mudeep.py",
+      "name": "mudeep.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6448
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\nasnet.py",
+      "name": "nasnet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 37317
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\osnet.py",
+      "name": "osnet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 17599
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\osnet_ain.py",
+      "name": "osnet_ain.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 16487
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\pcb.py",
+      "name": "pcb.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9439
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\resnet.py",
+      "name": "resnet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 15684
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\resnetmid.py",
+      "name": "resnetmid.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9472
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\resnet_ibn_a.py",
+      "name": "resnet_ibn_a.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8887
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\resnet_ibn_b.py",
+      "name": "resnet_ibn_b.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8535
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\senet.py",
+      "name": "senet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 21372
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\shufflenet.py",
+      "name": "shufflenet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6462
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\shufflenetv2.py",
+      "name": "shufflenetv2.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8273
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\squeezenet.py",
+      "name": "squeezenet.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7853
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\xception.py",
+      "name": "xception.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 10031
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\models\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3643
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\optim\\lr_scheduler.py",
+      "name": "lr_scheduler.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2529
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\optim\\optimizer.py",
+      "name": "optimizer.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5464
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\optim\\radam.py",
+      "name": "radam.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 11956
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\optim\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 128
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\avgmeter.py",
+      "name": "avgmeter.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2056
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\feature_extractor.py",
+      "name": "feature_extractor.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4706
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\loggers.py",
+      "name": "loggers.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4519
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\model_complexity.py",
+      "name": "model_complexity.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9833
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\reidtools.py",
+      "name": "reidtools.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5566
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\rerank.py",
+      "name": "rerank.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4791
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\tools.py",
+      "name": "tools.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3338
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\torchtools.py",
+      "name": "torchtools.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9936
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\deep-person-reid\\torchreid\\utils\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 303
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\downloads\\gmtracker_gt_npy.zip",
+      "name": "gmtracker_gt_npy.zip",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".zip",
+      "size_bytes": 140191394
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_final_check\\final_sanity_check.py",
+      "name": "final_sanity_check.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 40388
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_final_check\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 436
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_final_check\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 62
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\cvxpy_scs_backend_shim.py",
+      "name": "cvxpy_scs_backend_shim.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4371
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\diffusion_node_forgetting.py",
+      "name": "diffusion_node_forgetting.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4475
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\edge_forgetting.py",
+      "name": "edge_forgetting.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3811
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\forgetting_probe_selector.py",
+      "name": "forgetting_probe_selector.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3499
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\gmatcher_adapter_contract.py",
+      "name": "gmatcher_adapter_contract.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3597
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\gmatcher_fapmatcher_adapter.py",
+      "name": "gmatcher_fapmatcher_adapter.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 18684
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\local_subgraph_matching.py",
+      "name": "local_subgraph_matching.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4028
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\match_aggregation.py",
+      "name": "match_aggregation.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3328
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\proxy_metric_analysis.py",
+      "name": "proxy_metric_analysis.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9879
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 4961
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_clean_vs_forgotten_sensitivity.py",
+      "name": "run_clean_vs_forgotten_sensitivity.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 25704
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_gmatcher_adapter_backend_unblock.py",
+      "name": "run_gmatcher_adapter_backend_unblock.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 21120
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_gmatcher_adapter_verification.py",
+      "name": "run_gmatcher_adapter_verification.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 16849
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_gmatcher_fapmatcher_scannet_mini.py",
+      "name": "run_gmatcher_fapmatcher_scannet_mini.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 10944
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_method_fidelity_audit.py",
+      "name": "run_method_fidelity_audit.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 15865
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_proxy_partition_metric_check.py",
+      "name": "run_proxy_partition_metric_check.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 22602
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_sensitivity_partition_verification.py",
+      "name": "run_sensitivity_partition_verification.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 23306
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\run_solver_backend_audit.py",
+      "name": "run_solver_backend_audit.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4276
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\scannet_pose_metrics.py",
+      "name": "scannet_pose_metrics.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMatcher",
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 79
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\sensitivity_estimator.py",
+      "name": "sensitivity_estimator.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4596
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\sensitivity_partition.py",
+      "name": "sensitivity_partition.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12147
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\teacher_student_importance.py",
+      "name": "teacher_student_importance.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8749
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_gmatcher_mini\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMatcher",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 58
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_paper_metrics\\collect_paper_metric_tables.py",
+      "name": "collect_paper_metric_tables.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 13760
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_paper_metrics\\compute_3dmatch_paper_metrics.py",
+      "name": "compute_3dmatch_paper_metrics.py",
+      "matched_keywords": [
+        "3dmatch",
+        "3DMatch",
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7097
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_paper_metrics\\compute_mot_paper_metrics.py",
+      "name": "compute_mot_paper_metrics.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7934
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_paper_metrics\\compute_scannet_paper_metrics.py",
+      "name": "compute_scannet_paper_metrics.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 14252
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_paper_metrics\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".md",
+      "size_bytes": 592
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_paper_metrics\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 67
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\candidate_pruning.py",
+      "name": "candidate_pruning.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 20192
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\forgetting_probe.py",
+      "name": "forgetting_probe.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5993
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\gmtracker_debug_adapter.py",
+      "name": "gmtracker_debug_adapter.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 15171
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\graphpack.py",
+      "name": "graphpack.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1741
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 4130
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\run_stage1a_debug.py",
+      "name": "run_stage1a_debug.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 10288
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\run_stage1b_forgetting.py",
+      "name": "run_stage1b_forgetting.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 17915
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\run_stage1c_pruning.py",
+      "name": "run_stage1c_pruning.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 44616
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\sensitivity_metrics.py",
+      "name": "sensitivity_metrics.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8578
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\synthetic_smoke.py",
+      "name": "synthetic_smoke.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1932
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage1\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 81
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\fgap_tracking_adapter.py",
+      "name": "fgap_tracking_adapter.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12179
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\motion_risk.py",
+      "name": "motion_risk.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4091
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\mot_data_audit.py",
+      "name": "mot_data_audit.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6984
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\mot_pairwise_dataset.py",
+      "name": "mot_pairwise_dataset.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7768
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\mot_style_metrics.py",
+      "name": "mot_style_metrics.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5556
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 6790
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\repair_diagnostics.py",
+      "name": "repair_diagnostics.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 17763
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2a_pairwise.py",
+      "name": "run_stage2a_pairwise.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 41390
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2c_dryrun.py",
+      "name": "run_stage2c_dryrun.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 29163
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2d_repair_fix.py",
+      "name": "run_stage2d_repair_fix.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 23945
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2d_tracking_smoke.py",
+      "name": "run_stage2d_tracking_smoke.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 21058
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2e_metric_eval.py",
+      "name": "run_stage2e_metric_eval.py",
+      "matched_keywords": [
+        "eval.py",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 26035
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2f_switch_fix.py",
+      "name": "run_stage2f_switch_fix.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 31678
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2g_selective_fallback.py",
+      "name": "run_stage2g_selective_fallback.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 36001
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\run_stage2h_motion_switch_control.py",
+      "name": "run_stage2h_motion_switch_control.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 25307
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\selective_fallback_risk.py",
+      "name": "selective_fallback_risk.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8192
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\sequence_dryrun_dataset.py",
+      "name": "sequence_dryrun_dataset.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5093
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\switch_regression_diagnostics.py",
+      "name": "switch_regression_diagnostics.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 10518
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\tracking_smoke_dataset.py",
+      "name": "tracking_smoke_dataset.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1661
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage2\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 76
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\aggregate_stage3b.py",
+      "name": "aggregate_stage3b.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 22503
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\budgeted_sensitivity_validation.py",
+      "name": "budgeted_sensitivity_validation.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 16846
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\collect_results.py",
+      "name": "collect_results.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2699
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\make_tables.py",
+      "name": "make_tables.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 28606
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 2404
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\runtime_profiler.py",
+      "name": "runtime_profiler.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 25613
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\run_stage3c_runtime_profile.py",
+      "name": "run_stage3c_runtime_profile.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 15968
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\run_stage3d_budgeted_validation.py",
+      "name": "run_stage3d_budgeted_validation.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 14431
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage3\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 60
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 2402
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\run_scannet_metric_improve.py",
+      "name": "run_scannet_metric_improve.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 17493
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\run_stage4a_scannet_mini.py",
+      "name": "run_stage4a_scannet_mini.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 11502
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\run_stage4b_superglue_mini.py",
+      "name": "run_stage4b_superglue_mini.py",
+      "matched_keywords": [
+        "SuperGlue",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 17449
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\run_stage4c_scannet_mini.py",
+      "name": "run_stage4c_scannet_mini.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 23164
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\run_stage4d_scannet_descriptor_mini.py",
+      "name": "run_stage4d_scannet_descriptor_mini.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 17027
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\run_stage4e_scannet_descriptor_ablation.py",
+      "name": "run_stage4e_scannet_descriptor_ablation.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 20422
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\scannet_fapmatcher_metric_adapter.py",
+      "name": "scannet_fapmatcher_metric_adapter.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12421
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\scannet_mini_adapter.py",
+      "name": "scannet_mini_adapter.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12982
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\scannet_mini_audit.py",
+      "name": "scannet_mini_audit.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7501
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\scannet_pose_metrics.py",
+      "name": "scannet_pose_metrics.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6912
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\superglue_npz_adapter.py",
+      "name": "superglue_npz_adapter.py",
+      "matched_keywords": [
+        "SuperGlue",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8148
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\superpoint_descriptor_extractor.py",
+      "name": "superpoint_descriptor_extractor.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8007
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage4\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 66
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 1835
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\run_stage6g_3dmatch_paper_metrics.py",
+      "name": "run_stage6g_3dmatch_paper_metrics.py",
+      "matched_keywords": [
+        "3dmatch",
+        "3DMatch",
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1677
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\run_stage6_3dmatch_all.py",
+      "name": "run_stage6_3dmatch_all.py",
+      "matched_keywords": [
+        "3dmatch",
+        "3DMatch",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 28425
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\threedmatch_data_audit.py",
+      "name": "threedmatch_data_audit.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9119
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\threedmatch_feature_loader.py",
+      "name": "threedmatch_feature_loader.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8420
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\threedmatch_mini_adapter.py",
+      "name": "threedmatch_mini_adapter.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 20893
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\threedmatch_paper_metrics.py",
+      "name": "threedmatch_paper_metrics.py",
+      "matched_keywords": [
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 22013
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage6\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 48
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\edge_forgetting.py",
+      "name": "edge_forgetting.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9908
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\edge_patch_calibration.py",
+      "name": "edge_patch_calibration.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12782
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\llm_distillation_dataset.py",
+      "name": "llm_distillation_dataset.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 12499
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\llm_graph_summary.py",
+      "name": "llm_graph_summary.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6925
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\llm_guided_fgap.py",
+      "name": "llm_guided_fgap.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 16870
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\llm_teacher.py",
+      "name": "llm_teacher.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 15308
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\patch_overlap_penalty.py",
+      "name": "patch_overlap_penalty.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2840
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 6213
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\run_stage7a_llm_guided_fgap.py",
+      "name": "run_stage7a_llm_guided_fgap.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 35391
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\run_stage7b_llm_distillation.py",
+      "name": "run_stage7b_llm_distillation.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 18566
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\run_stage7cd_edge_patch.py",
+      "name": "run_stage7cd_edge_patch.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 28883
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\run_stage7e_edge_patch_calibration.py",
+      "name": "run_stage7e_edge_patch_calibration.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 27637
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\run_stage7f_ablation_study.py",
+      "name": "run_stage7f_ablation_study.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 16803
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\student_guided_fgap.py",
+      "name": "student_guided_fgap.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7052
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\student_models.py",
+      "name": "student_models.py",
+      "matched_keywords": [
+        "GMTracker",
+        "model"
+      ],
+      "suffix": ".py",
+      "size_bytes": 9678
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage7\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 50
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\fapmatcher_match_direction_audit.py",
+      "name": "fapmatcher_match_direction_audit.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4738
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\partition_calibration.py",
+      "name": "partition_calibration.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4389
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\pose_aware_partition.py",
+      "name": "pose_aware_partition.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1053
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 1348
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\run_stage8h_strict_metric_improvement.py",
+      "name": "run_stage8h_strict_metric_improvement.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 24246
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\run_stage8ij_scannet_recovery.py",
+      "name": "run_stage8ij_scannet_recovery.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 29734
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\run_stage8k_scannet_performance_optimization.py",
+      "name": "run_stage8k_scannet_performance_optimization.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 20707
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\run_stage8l_scannet_adapter_recovery.py",
+      "name": "run_stage8l_scannet_adapter_recovery.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 27681
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\run_stage8_strict_fidelity_scannet.py",
+      "name": "run_stage8_strict_fidelity_scannet.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 41040
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_affinity_recalibration.py",
+      "name": "scannet_affinity_recalibration.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5292
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_edge_feature_rebuild.py",
+      "name": "scannet_edge_feature_rebuild.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6187
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_graphnet_adapter_audit.py",
+      "name": "scannet_graphnet_adapter_audit.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4089
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_llm_teacher.py",
+      "name": "scannet_llm_teacher.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 10282
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_match_quality_recovery.py",
+      "name": "scannet_match_quality_recovery.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2278
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_metric_sanity_recovery.py",
+      "name": "scannet_metric_sanity_recovery.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 146
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_pair_alignment_audit.py",
+      "name": "scannet_pair_alignment_audit.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5047
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_paper_metrics_strict.py",
+      "name": "scannet_paper_metrics_strict.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker",
+        "metrics"
+      ],
+      "suffix": ".py",
+      "size_bytes": 191
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_performance_optimization.py",
+      "name": "scannet_performance_optimization.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 3429
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_pose_convention_search.py",
+      "name": "scannet_pose_convention_search.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4088
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_student_importance.py",
+      "name": "scannet_student_importance.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5651
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_superglue_eval_adapter.py",
+      "name": "scannet_superglue_eval_adapter.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "SuperGlue",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7631
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\scannet_valid_pair_selector.py",
+      "name": "scannet_valid_pair_selector.py",
+      "matched_keywords": [
+        "scannet",
+        "ScanNet",
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 947
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\sensitivity_bridge_partition.py",
+      "name": "sensitivity_bridge_partition.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 346
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\strict_diffusion_forgetting.py",
+      "name": "strict_diffusion_forgetting.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7781
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\strict_metric_diagnostics.py",
+      "name": "strict_metric_diagnostics.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2862
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\strict_metric_improvement.py",
+      "name": "strict_metric_improvement.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 4412
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\strict_relaxed_score_capture.py",
+      "name": "strict_relaxed_score_capture.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 8834
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\strict_sensitivity_partition.py",
+      "name": "strict_sensitivity_partition.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 715
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage8\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\baseline_reproduction_check.py",
+      "name": "baseline_reproduction_check.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 2327
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\current_result_classifier.py",
+      "name": "current_result_classifier.py",
+      "matched_keywords": [
+        "GMTracker",
+        "RR"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7031
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\original_experiment_inventory.py",
+      "name": "original_experiment_inventory.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 7302
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\README.md",
+      "name": "README.md",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".md",
+      "size_bytes": 559
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\reproduction_gap_analysis.py",
+      "name": "reproduction_gap_analysis.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 5077
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\run_stage9_reproduction_anchor_audit.py",
+      "name": "run_stage9_reproduction_anchor_audit.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 6126
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\fgap_stage9\\__init__.py",
+      "name": "__init__.py",
+      "matched_keywords": [
+        "GMTracker"
+      ],
+      "suffix": ".py",
+      "size_bytes": 1
+    },
+    {
+      "path": "D:\\coding\\C\\GMTracker\\experiments\\moving\\params\\0001\\params.pt",
+      "name": "params.pt",
+      "matched_keywords": [
+        "GMTracker",
+        "params"
+      ],
+      "suffix": ".pt",
+      "size_bytes": 3152949
+    }
+  ],
+  "MOT17": {
+    "original_paper_baseline_methods": [
+      "GMTracker",
+      "GMT_CT",
+      "published MOT17 Table I methods"
+    ],
+    "original_code_exists_locally": true,
+    "original_checkpoint_exists_locally": true,
+    "checkpoint_paths": [
+      "D:/coding/C/GMTracker/experiments/moving/params/0001/params.pt",
+      "D:/coding/C/GMTracker/experiments/moving/params/0001/fold0/params.pt",
+      "D:/coding/C/GMTracker/experiments/moving/params/0001/fold1/params.pt",
+      "D:/coding/C/GMTracker/experiments/moving/params/0001/fold2/params.pt",
+      "D:/coding/C/GMTracker/experiments/static/params/0001/params.pt",
+      "D:/coding/C/GMTracker/experiments/static/params/0001/fold0/params.pt",
+      "D:/coding/C/GMTracker/experiments/static/params/0001/fold1/params.pt",
+      "D:/coding/C/GMTracker/experiments/static/params/0001/fold2/params.pt"
+    ],
+    "original_training_script_exists_locally": true,
+    "original_evaluation_script_exists_locally": true,
+    "required_dataset_exists_locally": true,
+    "dataset_root": "D:\\coding\\C\\MOT17\\train",
+    "official_metric_code_exists_locally": true,
+    "previous_runs_used_original_code_path": true,
+    "previous_runs_used_adapter_proxy_code": true,
+    "previous_results_can_be_called_reproduction": false,
+    "reason": "Local GMTracker code/checkpoints exist, but previous FGAP outputs are controlled subset/adapter experiments, not full official MOT17 reproduction unless full data and TrackEval protocol are verified."
+  },
+  "ScanNet": {
+    "original_paper_baseline_methods": [
+      "NN+mutual",
+      "NN+GMS",
+      "NN+PointCN",
+      "NN+OANet",
+      "SuperGlue",
+      "GMatcher",
+      "LoFTR",
+      "LoFTR+QuadTree",
+      "QuadTree+Ours"
+    ],
+    "original_code_exists_locally": true,
+    "original_checkpoint_exists_locally": true,
+    "original_training_script_exists_locally": false,
+    "original_evaluation_script_exists_locally": true,
+    "required_dataset_exists_locally": true,
+    "full_dataset_exists_locally": false,
+    "dataset_root": "external/SuperGluePretrainedNetwork/assets/scannet_sample_images",
+    "official_metric_code_exists_locally": true,
+    "previous_runs_used_original_code_path": false,
+    "previous_runs_used_adapter_proxy_code": true,
+    "previous_results_can_be_called_reproduction": false,
+    "reason": "Only sample ScanNet pairs/SuperGlue utilities are present; Stage 8 uses frozen MOT GraphNet through a ScanNet adapter, not reproduced original ScanNet GMatcher/QuadTree pipeline."
+  },
+  "3DMatch": {
+    "original_paper_baseline_methods": [
+      "GeoTransformer",
+      "GeoTransformer+Graph Matching"
+    ],
+    "original_code_exists_locally": true,
+    "original_checkpoint_exists_locally": false,
+    "original_training_script_exists_locally": false,
+    "original_evaluation_script_exists_locally": true,
+    "required_dataset_exists_locally": true,
+    "full_dataset_exists_locally": false,
+    "official_metric_code_exists_locally": true,
+    "previous_runs_used_original_code_path": false,
+    "previous_runs_used_adapter_proxy_code": true,
+    "previous_results_can_be_called_reproduction": false,
+    "reason": "Current 3DMatch results are mini/proxy outputs; exact official PIR labels/full benchmark assets are not verified locally."
+  }
+}

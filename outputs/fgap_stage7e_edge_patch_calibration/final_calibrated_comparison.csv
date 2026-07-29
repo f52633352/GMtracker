@@ -1,0 +1,9 @@
+GraphNet/SCS calls,NaN/Inf,assignment_agreement_with_frozen,assignment_agreement_with_full,candidate_gt_retention,candidate_reduction,cases,component_cost_reduction,fallback_rate,invariant_pass_rate,method,notes,overlap_reduction,overlap_score_after,overlap_score_before,probe_count_edge,probe_count_node,repair_rate,runtime_ms
+9.00/9.00,0/0,1.0,1.0,1.0,0.37959566326530614,20,0.0,0.0,1.0,frozen_fgap_no_llm,controlled internal edge/patch calibration experiment,0.0,0.0,0.0,0.0,8.0,0.0,277.9199450160377
+9.00/9.00,0/0,1.0,1.0,1.0,0.5294936933106577,20,0.04554183813443073,0.0,1.0,llm_hybrid,controlled internal edge/patch calibration experiment,0.0,0.0,0.0,0.0,8.0,0.0,279.866274993401
+9.00/9.00,0/0,1.0,1.0,1.0,0.5975666808390023,20,0.13952117626886146,0.0,1.0,student_probe_selection,controlled internal edge/patch calibration experiment,0.0,0.0,0.0,0.0,8.0,0.0,260.6035700067878
+9.00/9.00,0/0,1.0,1.0,1.0,0.592921697845805,20,0.14144173813443073,0.0,1.0,student_candidate_prior,controlled internal edge/patch calibration experiment,0.0,0.0,0.0,0.0,8.0,0.0,0.8156550175044686
+9.00/9.00,0/0,1.0,1.0,1.0,0.4237584325396826,20,0.0410888671875,0.0,1.0,best_edge_fusion,best edge fusion selected without GT,0.0,0.0,0.0,16.0,8.0,0.0,0.0
+9.00/9.00,0/0,1.0,1.0,1.0,0.3566490221088435,20,0.0,0.0,1.0,best_patch_student,best patch selected without GT,0.021954625949799213,0.03186501089964563,0.05381963684944485,0.0,8.0,0.0,0.0
+9.00/9.00,0/0,1.0,1.0,1.0,0.41259956065759634,20,0.0410888671875,0.0,1.0,best_edge_patch_combined,best patch selected without GT,0.034397010628378404,0.062016940733616036,0.09641395136199446,16.0,8.0,0.0,0.0
+9.00/9.00,0/0,1.0,1.0,1.0,0.41259956065759634,20,0.0410888671875,0.0,1.0,final_fapmatcher_calibrated,student prior + calibrated edge/patch decision; no LLM call,0.034397010628378404,0.062016940733616036,0.09641395136199446,16.0,8.0,0.0,0.0

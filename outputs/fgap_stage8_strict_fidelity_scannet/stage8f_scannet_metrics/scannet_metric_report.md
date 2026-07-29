@@ -1,0 +1,8 @@
+# Stage 8F ScanNet Metrics Report
+
+AUC@5: 0.0
+AUC@10: 0.0
+AUC@20: 0.0
+P: 0.020833333333333332
+MS: 0.020833333333333332
+Candidate Reduction: 0.875

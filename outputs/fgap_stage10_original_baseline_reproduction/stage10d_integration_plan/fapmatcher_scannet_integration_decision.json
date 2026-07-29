@@ -1,0 +1,7 @@
+{
+  "original_gmatcher_quadtree_assets_ready": false,
+  "available_baseline_type": "external_baseline_sanity",
+  "can_integrate_fapmatcher_into_reproduced_baseline_now": false,
+  "recommended_option": "Option 2 or 3",
+  "reason": "Original ScanNet baseline assets are incomplete, so FAPMatcher cannot yet be applied to a reproduced original baseline."
+}

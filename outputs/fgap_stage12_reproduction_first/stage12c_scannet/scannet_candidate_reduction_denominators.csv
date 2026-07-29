@@ -1,0 +1,2 @@
+method,full_keypoint_pair_space,baseline_candidate_graph,expanded_candidate_graph,sg_match_list,notes
+FAPMatcher-SG Anchor-Preserving,0.991485595703125,SuperGlue matches; no reduction for SG-matches-only baseline,0.5093157457765671,-3.5056119000949724,Negative SG-match-list reduction means the expanded graph keeps more candidates than the SG match list.

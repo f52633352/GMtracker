@@ -1,0 +1,2 @@
+student_trained,num_rows,mse,status,invalid_reason
+True,40,0.018389793041167037,STUDENT_ACTIVE,

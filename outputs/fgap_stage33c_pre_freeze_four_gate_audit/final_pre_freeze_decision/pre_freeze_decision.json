@@ -1,0 +1,6 @@
+{
+  "decision": "FREEZE_READY_WITH_CAVEATS",
+  "reason": "All gates pass at controlled/external/CPU-smoke evidence levels with conservative caveats.",
+  "official_claims_allowed": false,
+  "overall_lota": "LoTA-B/C"
+}

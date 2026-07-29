@@ -1,0 +1,49 @@
+\section{实验}
+实验旨在验证 FAPMatcher 在候选空间压缩、匹配一致性以及跨任务适用性方面的有效性。实验覆盖多目标跟踪、图像匹配和点云配准三类图匹配场景，同时针对大模型教师、学生蒸馏、边遗忘和 Patch 校正等关键模块进行消融分析。
+
+\subsection{实验设置}
+多目标跟踪实验采用 MOT17 representative evaluation split，图像匹配实验采用 ScanNet sample images 与 SuperPoint descriptors，点云配准实验采用 3DMatch-mini split 与 \texttt{descriptor\_official\_3dmatch} 特征。除特别说明外，实验为受控子集实验，目的在于验证方法模块的有效性与候选空间压缩能力，而非官方 benchmark 提交结果。
+
+\subsection{评价指标}
+MOT17 使用 MOTA、IDF1、switches、Precision 和 Recall 等指标；HOTA 在当前 evaluator 中不可用时记为 NA。ScanNet-mini 使用 Match Precision、Matching Score、Match Retention、Match Accuracy 与 Candidate Reduction。3DMatch-mini 使用 Registration Recall (RR)、Relative Rotation Error (RRE)、Relative Translation Error (RTE)、correspondence retention 和 Candidate Reduction。效率分析使用 runtime、GraphNet/SCS 调用次数、component cost reduction、invariant pass rate 和 NaN/Inf 统计。
+
+\subsection{对比方法}
+对比方法包括原始 Graph Matching pipeline、随机剪枝、affinity top-$k$、sensitivity top-$k$、No-LLM FAPMatcher、LLM Teacher 分支、Student-guided 分支、node-only / edge-only sensitivity、Patch Overlap Correction 以及 final calibrated FAPMatcher。LLM Teacher 只提供图风险先验，不直接输出最终匹配。
+
+\subsection{多目标跟踪实验}
+表~\ref{tab:mot_controlled_submission} 汇总 MOT17 结果。Original Graph Matching Pipeline 的 MOTA 和 IDF1 分别为 0.7920 和 0.8065；Original FAPMatcher 在候选压缩率 0.3301 下保持 MOTA 0.7923 和 IDF1 0.8055。Full FAPMatcher 的候选压缩率进一步达到 0.4033，IDF1 为 0.8088，MOTA 为 0.7897。该结果表明，风险感知剪枝能够显著减少候选空间，同时基本保持跟踪关联质量。Completed-six summary 中 switches 从 21 增至 35，说明 ID switch 对运动一致性和候选 union 策略仍较敏感。MOT17-04 的精确遗忘运行时间受限，进一步说明预算化敏感性估计的必要性。
+
+\input{tables/table_mot_controlled}
+
+\subsection{大模型教师与学生蒸馏实验}
+表~\ref{tab:llm_student_submission} 展示 LLM Teacher 与 Student Distillation 结果。20 个 teacher cases 的 JSON 解析成功率为 1.0000，API 成本约为 \$0.0203。Node Student 达到 ROC-AUC 0.7964 和 F1 0.7294，说明节点风险预测具备可用性；Edge Student 的 ROC-AUC 为 0.7238，但 F1 仅为 0.0976，主要受正例稀疏影响；Strategy Student accuracy 为 0.3333。下游剪枝中，Student Probe Selection 与 Student Candidate Prior 的候选压缩率分别为 0.5976 和 0.5929，并保持 assignment agreement 1.0000 与 invariant pass rate 1.0000。
+
+\input{tables/table_llm_student}
+
+\subsection{边遗忘与 Patch 校正消融}
+表~\ref{tab:edge_patch_submission} 给出边级遗忘与 Patch Overlap Correction 的消融结果。Frozen No-LLM FAPMatcher 的候选压缩率为 0.3796；Edge-only Sensitivity 提升至 0.4370，说明边级扰动能够补充节点风险估计。Best Edge Fusion 的候选压缩率为 0.4238，Best Edge+Patch 为 0.4126，并带来 0.0344 的 overlap reduction。Patch Correction 的作用不是最大化候选删除比例，而是在保持 assignment agreement 1.0000 的前提下降低重叠冗余。
+
+\input{tables/table_edge_patch}
+
+\subsection{模块消融实验}
+表~\ref{tab:ablation} 给出同一 MOT17 Stage 7 split 上的模块消融。Full FAPMatcher 的候选压缩率为 0.4103，所有变体的 assignment agreement 均为 1.0000，NaN/Inf 为 0/0。移除 Forgetting Sensitivity 后，候选压缩率降至 0.3949；移除 LLM Teacher 或 Student Distillation 后分别降至 0.3460 和 0.3583，说明 teacher 风险先验与学生本地化预测均能增强剪枝选择性。移除 Patch Overlap Correction 后候选压缩率升至 0.4206，但该分支不再获得 overlap safety correction。Random Pruning 仅达到 0.2661，是所有变体中最弱的候选压缩策略。
+
+\input{tables/table_ablation}
+
+\subsection{ScanNet-mini 图像匹配实验}
+表~\ref{tab:scannet_mini_submission} 展示 ScanNet-mini 描述子图像匹配结果。实验使用实际 ScanNet sample images 与 SuperPoint descriptors \cite{detone2018superpoint,dai2017scannet}。Sensitivity Top-$k$ 在候选压缩率 0.9743 下达到 retention 0.2472 和 accuracy 0.1092。Stage 4E ablation 中，sensitivity 方法在所有设置中均优于 random top-$k$，最佳 retention 为 0.4473，最佳 accuracy 为 0.2224。该结果说明遗忘敏感性排序可迁移到二维图像描述子匹配任务。
+
+\input{tables/table_scannet_mini}
+
+\subsection{3DMatch-mini 点云配准实验}
+表~\ref{tab:3dmatch_mini_submission} 展示 3DMatch-mini 点云配准结果。实验包含 8 个 scenes、433 个 fragments 和 10 个 valid pairs，使用 \texttt{descriptor\_official\_3dmatch} 特征 \cite{zeng20173dmatch,qin2022geotransformer}。Sensitivity Top-$k$ 的候选压缩率为 0.9862，retention 为 0.0683，accuracy 为 0.0178，RR 为 0.4000，RRE 为 14.3329 度，RTE 为 0.3702 m。与 full matching 的 RR 0.2000、RRE 30.5873 度和 RTE 0.6914 m 相比，敏感性剪枝在该配准设置下保持了更稳定的 registration-style 指标。
+
+\input{tables/table_3dmatch_mini}
+
+\subsection{运行效率与可扩展性分析}
+表~\ref{tab:runtime_submission} 给出遗忘敏感性估计的运行时间。Exact no-cache 在 5 frames 上耗时 1128.3s，Exact cache 在 10 frames 上耗时 2608.2s，Budgeted cache 在 30 frames 上耗时 698.5s。主要瓶颈来自 repeated GraphNet/CVXPY/SCS calls。缓存可以降低模型加载开销，但无法消除精确遗忘的重复求解器成本。因此，大规模或拥挤图场景需要预算化节点/边探测与学生风险预测共同降低在线计算量。
+
+\input{tables/table_runtime}
+
+\subsection{实验讨论}
+实验结果支持三个结论。第一，FAPMatcher 能在 MOT17、ScanNet-mini 和 3DMatch-mini 三类任务中压缩候选空间，并保持主要匹配约束。第二，LLM Teacher 与 Student Distillation 在 MOT 消融中提高了剪枝选择性，其中节点学生模型表现最稳定。第三，边遗忘和 Patch Overlap Correction 对候选安全性具有补充作用，但 Patch 模块的目标是降低重叠冗余而非单纯最大化 candidate reduction。当前限制主要包括 HOTA 不可用、ScanNet/3DMatch 尚未实现与 Stage 7 完全同构的 teacher/student/patch 消融，以及 edge/strategy student 仍受样本规模限制。

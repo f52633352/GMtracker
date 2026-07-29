@@ -1,0 +1,3 @@
+sequence,frame,strategy,baseline_switches,strategy_switches,switch_delta,mean_selected_iou,min_selected_iou,risk_score,diagnostic_note
+MOT17-04,19,adaptive_k_affinity_motion_union,2,3,1,0.8948919276822599,0.0,4.0,switch_delta_positive
+MOT17-04,20,adaptive_k_affinity_motion_union,0,1,1,0.9470561099935888,0.0,5.0,switch_delta_positive

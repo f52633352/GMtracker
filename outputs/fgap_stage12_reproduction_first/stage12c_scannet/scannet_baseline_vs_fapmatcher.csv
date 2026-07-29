@@ -1,0 +1,2 @@
+task,baseline_method,fapmatcher_method,baseline_AUC20,fapmatcher_AUC20,baseline_P,fapmatcher_P,baseline_MS,fapmatcher_MS,fapmatcher_candidate_reduction_full,fapmatcher_candidate_reduction_expanded,original_reproduction,classification
+ScanNet,SuperGlue-Sanity-RecoveredConvention,FAPMatcher-SG Anchor-Preserving,27.927087866427343,59.28133286394532,68.72021809766294,98.70064967516242,18.055555555555554,25.651041666666668,0.991485595703125,0.5093157457765671,False,AVAILABLE_EXTERNAL_BASELINE

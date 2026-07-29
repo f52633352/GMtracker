@@ -1,0 +1,21 @@
+FMR_pair_success,IR,PIR,PIR_proxy,RRE,RR_pair_success,RTE,candidate_reduction,method,metric_notes,metric_status,num_inliers,num_matches,pair_id
+True,0.06614128905150576,NA,NA,7.492390816815138,True,0.09073249984564993,0.0,GeoTransformer CPU-smoke baseline,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.,ok,235,3553,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52
+False,0.0,NA,NA,10.647118895753344,False,0.4357466318589678,0.0,GeoTransformer CPU-smoke baseline,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.,ok,0,4749,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49
+False,0.0,NA,NA,9.917478029298806,False,0.9664045113740087,0.0,GeoTransformer CPU-smoke baseline,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.,ok,0,4893,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7
+False,0.0,NA,NA,25.012886404289834,False,0.34242816018887995,0.0,GeoTransformer CPU-smoke baseline,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.,ok,0,4391,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48
+False,0.0,NA,NA,24.256662265074066,False,0.45268544336766997,0.0,GeoTransformer CPU-smoke baseline,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.,ok,0,4458,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47
+True,0.09797297297297297,NA,NA,6.377858294416981,True,0.1350481220492007,0.5001407261469182,FAPMatcher-GeoTransformer CPU-smoke,,,174,1776,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52
+False,0.0,NA,NA,9.510895930767097,False,0.4154881647194922,0.500105285323226,FAPMatcher-GeoTransformer CPU-smoke,,,0,2374,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49
+False,0.0,NA,NA,10.769675482628237,False,0.9902077278213266,0.5001021867974658,FAPMatcher-GeoTransformer CPU-smoke,,,0,2446,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7
+False,0.0,NA,NA,23.57466342370976,False,0.3267936465297545,0.4998861307219312,FAPMatcher-GeoTransformer CPU-smoke,,,0,2196,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48
+False,0.0,NA,NA,24.881915635198315,False,0.4426538664195962,0.5,FAPMatcher-GeoTransformer CPU-smoke,,,0,2229,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47
+True,0.07939189189189189,NA,NA,4.972620648347816,True,0.11254044251352856,0.5001407261469182,confidence_top_p,,,141,1776,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52
+False,0.0,NA,NA,9.958930232674136,False,0.4326376648576495,0.500105285323226,confidence_top_p,,,0,2374,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49
+False,0.0,NA,NA,10.156678493485801,False,0.972038096974193,0.5001021867974658,confidence_top_p,,,0,2446,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7
+False,0.0,NA,NA,25.26922966164101,False,0.3467153803485053,0.4998861307219312,confidence_top_p,,,0,2196,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48
+False,0.0,NA,NA,24.6621702880774,False,0.45048011854139935,0.5,confidence_top_p,,,0,2229,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47
+True,0.06475225225225226,NA,NA,5.313405659925611,True,0.09914385367141758,0.5001407261469182,random_pruning,,,115,1776,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52
+False,0.0,NA,NA,10.039855641511483,False,0.430514159791675,0.500105285323226,random_pruning,,,0,2374,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49
+False,0.0,NA,NA,10.216139409854573,False,0.9692352757910154,0.5001021867974658,random_pruning,,,0,2446,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7
+False,0.0,NA,NA,24.61686995219149,False,0.3371742909056781,0.4998861307219312,random_pruning,,,0,2196,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48
+False,0.0,NA,NA,24.248480746085214,False,0.45383642247094885,0.5,random_pruning,,,0,2229,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47

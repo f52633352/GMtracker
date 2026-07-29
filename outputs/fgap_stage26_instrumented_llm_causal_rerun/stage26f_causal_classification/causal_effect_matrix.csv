@@ -1,0 +1,6 @@
+effect,value
+probe_selection_changed,True
+sensitivity_ranking_changed,True
+retained_set_changed,True
+metric_changed,False
+classification,LLM_STUDENT_CAUSAL_BUT_NO_METRIC_GAIN_ON_5PAIR_CPU_SMOKE

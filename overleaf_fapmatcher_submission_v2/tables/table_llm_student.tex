@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{大模型教师与学生蒸馏结果}
+\label{tab:llm_student_submission}
+\begin{tabular}{lrrrr}
+\toprule
+Model / Method & Data & Main Metric & Candidate Reduction & Agreement \\
+\midrule
+LLM Teacher & 20 cases & parse success 1.0000 & NA & NA \\
+Node Student & 256 node rows & AUC 0.7964 / F1 0.7294 & NA & NA \\
+Edge Student & 848 edge rows & AUC 0.7238 / F1 0.0976 & NA & NA \\
+Strategy Student & 20 graph rows & Acc. 0.3333 / macro-F1 0.2500 & NA & NA \\
+Student Probe Selection & 20 cases & invariant 1.0000 & 0.5976 & 1.0000 \\
+Student Candidate Prior & 20 cases & invariant 1.0000 & 0.5929 & 1.0000 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：LLM Teacher 只读取 compact graph summary；API 成本约为 \$0.0203。}
+\end{table}

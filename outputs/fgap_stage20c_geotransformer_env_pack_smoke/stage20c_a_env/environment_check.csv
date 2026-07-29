@@ -1,0 +1,5 @@
+check,value,status
+conda_available,True,OK
+env_exists_before,True,OK
+env_exists_after,True,OK
+python_version,Python 3.8.20,OK

@@ -1,0 +1,48 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{multirow}
+\usepackage{geometry}
+\usepackage{array}
+
+\geometry{left=2.6cm,right=2.6cm,top=2.8cm,bottom=2.8cm}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\newcommand{\FAP}{FAPMatcher}
+\newcommand{\FGAP}{FGAP}
+\newcommand{\GM}{\mathrm{GM}}
+\newcommand{\TopK}{\mathrm{TopK}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\I}{\mathbb{I}}
+
+\title{FAPMatcher：基于遗忘敏感性的自适应图匹配划分方法}
+\author{作者待填}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文草稿仅整理当前冻结实验结果，用于 Overleaf 写作。所有实验均为 controlled internal evaluation 或 mini experiment，不是公开评测服务器提交，也不构成官方排行榜结论。
+\end{abstract}
+
+\tableofcontents
+
+\input{chapters/chapter3_method}
+\input{chapters/chapter4_experiments}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

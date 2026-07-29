@@ -1,0 +1,36 @@
+{
+  "protected_source_diff": "CLEAN",
+  "loftr_checkpoint_downloaded": true,
+  "loftr_checkpoint_path": "external\\scannet_baselines\\checkpoints\\loftr\\indoor_ds_new.ckpt",
+  "loftr_dependency_ready": false,
+  "loftr_smoke_run": false,
+  "loftr_auc5": "NA",
+  "loftr_auc10": "NA",
+  "loftr_auc20": "NA",
+  "loftr_P": "NA",
+  "loftr_MS": "NA",
+  "quadtree_checkpoint_downloaded": true,
+  "quadtree_checkpoint_path": "external\\scannet_baselines\\checkpoints\\quadtree\\indoor.ckpt",
+  "quadtree_dependency_ready": false,
+  "quadtree_smoke_run": false,
+  "quadtree_auc5": "NA",
+  "quadtree_auc10": "NA",
+  "quadtree_auc20": "NA",
+  "quadtree_P": "NA",
+  "quadtree_MS": "NA",
+  "superglue_smoke_metrics": {
+    "num_pairs": 3,
+    "AUC@5": 17.483098637825282,
+    "AUC@10": 25.408215985579307,
+    "AUC@20": 29.370774659456316,
+    "P": 48.074231177094376,
+    "MS": 12.760416666666666,
+    "method": "SuperGlue baseline"
+  },
+  "fapmatcher_sg_same_pair_metrics_available": false,
+  "next_recommended_action": "Install missing Python dependencies in an isolated environment, then rerun Stage 15B smoke.",
+  "blockers": [
+    "BLOCKED_DEPENDENCY:einops,yacs,kornia,pytorch_lightning",
+    "BLOCKED_DEPENDENCY:einops,yacs,kornia,pytorch_lightning"
+  ]
+}

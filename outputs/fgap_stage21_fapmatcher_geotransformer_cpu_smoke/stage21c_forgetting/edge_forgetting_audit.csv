@@ -1,0 +1,6 @@
+pair_id,edge_forgetting_used,drop_fraction,retained_edge_fraction
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,True,0.2499296369265409,0.7500703630734591
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,True,0.24994735733838702,0.750052642661613
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,True,0.24994890660126712,0.7500510933987329
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,True,0.25005693463903433,0.7499430653609657
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,True,0.25011215791834907,0.7498878420816509

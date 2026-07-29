@@ -1,0 +1,12 @@
+{
+  "command": "python experiments\\fgap_stage3\\run_stage3d_budgeted_validation.py --mot_root D:\\coding\\C\\MOT17\\train --npy_root npytrain_gt --sequences MOT17-04 MOT17-09 --exact_frames_mot17_04 5 --exact_frames_mot17_09 10 --budgets 4 8 12 --max_age 100 --n_init 1 --operator mean_mask --reid_thr -1.1 --checkpoint_policy sequence_aware --strategy adaptive_k_affinity_motion_union --base_k 2 --max_k 4 --gamma_iou 0.25 --enable_cache --output_dir outputs\\fgap_stage3d_budgeted_validation",
+  "selected_budget": null,
+  "state": {
+    "graphnet_calls": 794,
+    "scs_calls": 794,
+    "model_load_count": 1,
+    "checkpoint_load_count": 1,
+    "cpu_scs_fallback_count": 794
+  },
+  "caveat": "budgeted sensitivity is approximate; controlled internal only"
+}

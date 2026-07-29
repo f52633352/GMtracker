@@ -1,0 +1,4 @@
+pair_id,num_local_subgraphs,num_valid_local_subgraphs,num_local_matches_total,num_global_matches_after_aggregation,conflict_count,conflict_policy,aggregation_valid,invalid_reason
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,8,8,64,64,0,score_margin_or_sensitivity,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,8,8,64,64,0,score_margin_or_sensitivity,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,8,8,64,64,0,score_margin_or_sensitivity,True,

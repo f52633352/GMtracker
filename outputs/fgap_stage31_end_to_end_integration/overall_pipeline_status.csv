@@ -1,0 +1,6 @@
+component,status,claim_level,blocker
+MOT17,CONTROLLED_SUBSET_READY,weak/control,official MOT benchmark not run
+ScanNet,METRIC_ALIGNED_EXTERNAL_BASELINE_READY,external-baseline supported,original GMatcher assets unavailable
+3DMatch,MIXED_CPU_SMOKE_READY,CPU-smoke mixed,official CUDA/exact PIR unavailable
+metric_consistency,PASS,,
+claim_consistency,PASS,,

@@ -1,0 +1,7 @@
+strategy,sequence,candidate_reduction_ratio,component_cost_reduction_ratio,invariant_pass_rate,strict_assignment_subset_rate,repair_frame_rate,fallback_frame_rate,mean_final_k,NaN_count,Inf_count,baseline_agreement
+baseline_full_gm_adapter,MOT17-10,0.0,0.0,1.0,1.0,0.0,0.0,2.0,0,0,1.0
+sensitivity_topk_fixed_k2,MOT17-10,0.8386316862848555,0.18139819221746997,1.0,1.0,0.02,0.0,2.0,0,0,0.9129421161599653
+affinity_topk_fixed_k2,MOT17-10,0.8414566679857539,0.2758985818084479,1.0,1.0,0.0,0.0,2.0,0,0,0.9170903345319822
+sensitivity_topk_adaptive_k,MOT17-10,0.7014393420341358,0.0,1.0,1.0,0.0,0.0,3.96,0,0,0.9387131465026202
+sensitivity_affinity_union_k2,MOT17-10,0.8092866163085733,0.02653110821752918,1.0,1.0,0.0,0.0,2.0,0,0,0.9260641722884286
+sensitivity_safe_fullgm_fallback,MOT17-10,0.0,0.0,1.0,1.0,0.0,0.98,2.0,0,0,1.0

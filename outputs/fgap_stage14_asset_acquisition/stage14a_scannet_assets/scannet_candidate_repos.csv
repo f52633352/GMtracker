@@ -1,0 +1,4 @@
+name,url,task,priority,reason,clone_target,clone_status,commit,notes
+SuperGluePretrainedNetwork,https://github.com/magicleap/SuperGluePretrainedNetwork.git,ScanNet,3,validated local external baseline family,external\scannet_baselines\SuperGluePretrainedNetwork,not_attempted,,
+LoFTR,https://github.com/zju3dv/LoFTR.git,ScanNet,2,reproducible ScanNet image matching baseline candidate,external\scannet_baselines\LoFTR,not_attempted,,
+QuadTreeAttention,https://github.com/Tangshitao/QuadtreeAttention.git,ScanNet,1,QuadTree attention / LoFTR-family candidate,external\scannet_baselines\QuadTreeAttention,not_attempted,,

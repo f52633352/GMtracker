@@ -1,0 +1,8 @@
+{
+  "geotransformer_code_or_checkpoint_available": false,
+  "official_3dmatch_full_data_available": false,
+  "official_patch_overlap_labels_available": false,
+  "exact_PIR_available": false,
+  "classification": "MINI_PROXY_ONLY",
+  "source": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage6g_3dmatch_paper_metrics\\summary_3dmatch_paper_metrics.csv"
+}

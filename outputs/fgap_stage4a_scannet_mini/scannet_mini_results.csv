@@ -1,0 +1,1 @@
+pair_id,source_file,method,k,n_src,n_tgt,candidate_before,candidate_after,candidate_reduction,gt_available,gt_retention,match_accuracy,precision_at_matched,gt_correct,gt_total,assignment_agreement_with_full,runtime_ms,sensitivity_mode,has_nan,has_inf

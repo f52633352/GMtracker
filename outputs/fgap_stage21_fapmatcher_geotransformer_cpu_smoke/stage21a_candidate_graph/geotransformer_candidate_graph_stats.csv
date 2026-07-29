@@ -1,0 +1,6 @@
+pair_id,source_points,target_points,correspondences,mean_confidence,geometric_edge_count,candidate_graph_density,num_inliers,baseline_IR,baseline_FMR_success,baseline_RR_success,baseline_RRE,baseline_RTE
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,3553,3553,3553,0.10774322300257193,3552,1.0,235,0.06614128905150576,True,True,7.492390816815138,0.09073249984564993
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,4749,4749,4749,0.11621664932062563,4748,1.0,0,0.0,False,False,10.647118895753344,0.4357466318589678
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,4893,4893,4893,0.12986223972953015,4892,1.0,0,0.0,False,False,9.917478029298806,0.9664045113740087
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,4391,4391,4391,0.14112088751596094,4390,1.0,0,0.0,False,False,25.012886404289834,0.34242816018887995
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,4458,4458,4458,0.12220106863541552,4457,1.0,0,0.0,False,False,24.256662265074066,0.45268544336766997

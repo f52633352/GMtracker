@@ -1,0 +1,53 @@
+{
+  "found_checkpoints": [
+    {
+      "checkpoint_dir": "experiments\\moving\\params\\0001",
+      "params_path": "experiments\\moving\\params\\0001\\params.pt",
+      "size": 3152949
+    },
+    {
+      "checkpoint_dir": "experiments\\moving\\params\\0001\\fold0",
+      "params_path": "experiments\\moving\\params\\0001\\fold0\\params.pt",
+      "size": 6316510
+    },
+    {
+      "checkpoint_dir": "experiments\\moving\\params\\0001\\fold1",
+      "params_path": "experiments\\moving\\params\\0001\\fold1\\params.pt",
+      "size": 6316502
+    },
+    {
+      "checkpoint_dir": "experiments\\moving\\params\\0001\\fold2",
+      "params_path": "experiments\\moving\\params\\0001\\fold2\\params.pt",
+      "size": 6316508
+    },
+    {
+      "checkpoint_dir": "experiments\\static\\params\\0001",
+      "params_path": "experiments\\static\\params\\0001\\params.pt",
+      "size": 3152949
+    },
+    {
+      "checkpoint_dir": "experiments\\static\\params\\0001\\fold0",
+      "params_path": "experiments\\static\\params\\0001\\fold0\\params.pt",
+      "size": 3153073
+    },
+    {
+      "checkpoint_dir": "experiments\\static\\params\\0001\\fold1",
+      "params_path": "experiments\\static\\params\\0001\\fold1\\params.pt",
+      "size": 3153077
+    },
+    {
+      "checkpoint_dir": "experiments\\static\\params\\0001\\fold2",
+      "params_path": "experiments\\static\\params\\0001\\fold2\\params.pt",
+      "size": 3153069
+    }
+  ],
+  "selected": {
+    "checkpoint_policy": "sequence_aware",
+    "single_checkpoint_dir": null,
+    "static_checkpoint_dir": "experiments\\static\\params\\0001\\fold2",
+    "moving_checkpoint_dir": "experiments\\moving\\params\\0001\\fold2",
+    "static_checkpoint_found": true,
+    "moving_checkpoint_found": true,
+    "single_checkpoint_found": false
+  }
+}

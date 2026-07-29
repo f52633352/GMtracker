@@ -1,0 +1,4 @@
+method,same_pair_with_fapmatcher_sg,fapmatcher_sg_source,AUC@5,AUC@10,AUC@20,P,MS,comparison_valid,notes
+SuperGlue baseline,False,,17.483098637825282,25.408215985579307,29.370774659456316,48.074231177094376,12.760416666666666,False,No Stage 11D FAPMatcher-SG metrics were found for exactly the selected Stage 15B three-pair subset.
+LoFTR indoor baseline,False,,NA,NA,NA,NA,NA,False,No Stage 11D FAPMatcher-SG metrics were found for exactly the selected Stage 15B three-pair subset.
+QuadTree/LoFTR indoor baseline,False,,NA,NA,NA,NA,NA,False,No Stage 11D FAPMatcher-SG metrics were found for exactly the selected Stage 15B three-pair subset.

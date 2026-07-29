@@ -1,0 +1,9 @@
+{
+  "route": "MINI_PROXY_IMPROVEMENT_ONLY",
+  "baseline": "3DMatch-mini proxy",
+  "fapmatcher": "baseline + full FAPMatcher chain when original assets exist",
+  "current_best_local_method": "FAPMatcher 3DMatch-mini proxy",
+  "can_claim_original_reproduction": false,
+  "next_action": "Acquire GeoTransformer/original 3DMatch code, checkpoint, official eval, and overlap labels before claiming original 3DMatch reproduction.",
+  "user_approval_needed": "approval required to clone/download GeoTransformer/checkpoints/3DMatch assets"
+}

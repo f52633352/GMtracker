@@ -1,0 +1,6 @@
+pair_id,importance_source,mean_importance,LLM_student_active
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,LOCAL_GEOMETRIC_PROXY,0.38863767278753647,False
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,LOCAL_GEOMETRIC_PROXY,0.4469915675497807,False
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,LOCAL_GEOMETRIC_PROXY,0.39703238662675544,False
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,LOCAL_GEOMETRIC_PROXY,0.3527856783882047,False
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,LOCAL_GEOMETRIC_PROXY,0.39288369333418655,False

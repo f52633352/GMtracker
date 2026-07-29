@@ -1,0 +1,5 @@
+asset,status
+GeoTransformer/original 3DMatch graph matching code,missing
+GeoTransformer/original 3DMatch checkpoint,missing
+official 3DMatch evaluation script,missing_or_not_identified
+patch/superpoint overlap labels for exact PIR,missing_or_not_identified

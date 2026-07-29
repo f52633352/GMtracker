@@ -1,0 +1,7 @@
+edge_id,mode,k,num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.,local_graphnet_success_rate,aggregation_success_rate,low_minus_high_cut_rate,valid_config
+E1_coord_knn4,coord_knn,4,3,0.0,0.0,0.0,23.4375,23.4375,edge_E1_coord_knn4,0.5,1.0,1.0,0.0,True
+E2_coord_knn8,coord_knn,8,3,0.0,0.0,0.0,25.520833333333332,25.520833333333332,edge_E2_coord_knn8,0.5,1.0,1.0,0.0,True
+E3_radius_norm,radius,,3,0.0,0.0,0.0,23.958333333333336,23.958333333333336,edge_E3_radius_norm,0.5,1.0,1.0,0.0,True
+E4_descriptor_knn6,descriptor_knn,6,3,0.0,0.0,0.0,25.0,25.0,edge_E4_descriptor_knn6,0.5,1.0,1.0,0.0,True
+E5_superglue_neighborhood,superglue_neighborhood,6,3,0.0,0.0,0.0,25.0,25.0,edge_E5_superglue_neighborhood,0.5,1.0,1.0,0.0,True
+E6_hybrid_coord_descriptor,hybrid,6,3,0.0,0.0,0.0,25.0,25.0,edge_E6_hybrid_coord_descriptor,0.5,1.0,1.0,0.0,True

@@ -1,0 +1,7 @@
+API_cost,GraphNet/SCS_calls,NaN/Inf,agreement_with_llm,agreement_with_no_llm,candidate_reduction,cases,component_cost_reduction,fallback_rate,invariant_pass_rate,method,notes,probe_count,repair_rate,runtime_ms
+0.0,9.00/9.00,0/0,1.0,1.0,0.453125,6,0.0,0.0,1.0,fgap_no_llm,controlled internal LLM-distillation experiment,8.0,0.0,331.84783335309476
+,9.00/9.00,0/0,1.0,1.0,0.5807291666666666,6,0.0,0.0,1.0,llm_hybrid,controlled internal LLM-distillation experiment,8.0,0.0,352.99165003622574
+0.0,9.00/9.00,0/0,1.0,1.0,0.6588541666666666,6,0.0,0.0,1.0,student_probe_selection,controlled internal LLM-distillation experiment,8.0,0.0,342.4470833269879
+0.0,9.00/9.00,0/0,1.0,1.0,0.6640625,6,0.0,0.0,1.0,student_candidate_prior,controlled internal LLM-distillation experiment,8.0,0.0,1.2499666578757267
+0.0,9.00/9.00,0/0,1.0,1.0,0.5364583333333334,6,0.0,0.0,1.0,student_strategy_gate,controlled internal LLM-distillation experiment,8.0,0.0,1.0455166338942945
+0.0,9.00/9.00,0/0,1.0,1.0,0.5286458333333334,6,0.0,0.0,1.0,student_hybrid,controlled internal LLM-distillation experiment,8.0,0.0,0.9916833175035814

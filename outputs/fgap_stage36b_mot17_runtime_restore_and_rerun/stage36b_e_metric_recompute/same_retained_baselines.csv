@@ -1,0 +1,3 @@
+method,sequence,frames,MOTA,IDF1,FP,FN,IDs,Precision,Recall,candidate_reduction,metric_status
+confidence_top_p_same_retained,OVERALL,200.0,0.7340803228049535,0.7911716273141465,0.0,707.0,12.0,1.0,0.7387319108726289,same_retained,fresh_recomputed_stage36b_controlled
+random_same_retained,OVERALL,200.0,0.08526162096482356,0.13550712644448115,0.0,707.0,2021.0,1.0,0.7387319108726289,same_retained,fresh_recomputed_stage36b_controlled

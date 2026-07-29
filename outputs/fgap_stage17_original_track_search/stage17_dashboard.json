@@ -1,0 +1,34 @@
+{
+  "protected_source_diff": "CLEAN",
+  "scannet_original_track_found": false,
+  "scannet_original_code_path": "",
+  "scannet_checkpoint_status": "MISSING_OR_NOT_ORIGINAL",
+  "scannet_eval_status": "PARTIAL_OR_MISSING",
+  "scannet_minimal_smoke_possible": false,
+  "scannet_blockers": [
+    "No complete original ScanNet GMatcher/QuadTree experimental track found locally.",
+    "Available LoFTR/SuperGlue/QuadTree assets are external/supporting baselines unless tied to the reference paper's original track."
+  ],
+  "threedmatch_original_track_found": false,
+  "threedmatch_original_code_path": "D:/coding/C/GMTracker/external/threedmatch_baselines/FCGF/scripts/benchmark_3dmatch.py",
+  "threedmatch_checkpoint_status": "MISSING_OR_NOT_ORIGINAL",
+  "threedmatch_eval_status": "PARTIAL_OR_MISSING",
+  "threedmatch_exact_pir_label_status": "MISSING_OR_NOT_IDENTIFIED",
+  "threedmatch_minimal_smoke_possible": false,
+  "threedmatch_blockers": [
+    "No complete original 3DMatch code/checkpoint/eval/label bundle found locally.",
+    "GeoTransformer/FCGF assets are external baseline assets unless linked to the target paper's original track."
+  ],
+  "external_baselines_available": [
+    "FCGF",
+    "GeoTransformer",
+    "LoFTR",
+    "QuadTreeAttention",
+    "SuperGluePretrainedNetwork"
+  ],
+  "recommended_next_action": "Request or locate the target paper's official experiment repository/checkpoint links before further method integration claims.",
+  "user_approval_needed": [
+    "approval to clone/download a specific original-track repo/checkpoint if a trusted link is provided",
+    "approval before large checkpoint/data downloads"
+  ]
+}

@@ -1,0 +1,2 @@
+sample_count,prediction_std,target_std,mae_train,small_data_limitation
+20,0.05985864643140991,0.08859458222713174,0.04343135054115892,True

@@ -1,0 +1,9 @@
+{
+  "classification": "CHECKPOINT_APPROVAL_REQUIRED",
+  "next_action": "Approve/download LoFTR indoor and QuadTree/LoFTR ScanNet checkpoints, then run Stage 15B baseline smoke.",
+  "superglue_smoke_run": true,
+  "loftr_smoke_run": false,
+  "quadtree_smoke_run": false,
+  "checkpoint_approval_needed": true,
+  "dependency_setup_needed": false
+}

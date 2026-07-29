@@ -1,0 +1,11 @@
+method,sequence,frames_processed,mean_candidate_reduction_ratio,mean_component_cost_reduction_ratio,invariant_pass_rate,strict_assignment_subset_rate,repair_frame_rate,nan_count,inf_count,baseline_agreement,total_tracks_created,total_output_rows,mean_track_identity_purity,approximate_id_switch_count
+baseline_full_gm_adapter,MOT17-02,50,0.0,0.0,1.0,1.0,0.0,0,0,1.0,18,833,0.9664675874082368,2
+fgap_strict_sensitivity_topk_fixed,MOT17-02,50,0.829914881829638,0.23234513885714825,1.0,1.0,0.0,0,0,0.9917894736842107,18,833,0.9628824535361163,8
+baseline_full_gm_adapter,MOT17-05,50,0.0,0.0,1.0,1.0,0.0,0,0,1.0,8,234,0.8151076933099378,10
+fgap_strict_sensitivity_topk_fixed,MOT17-05,50,0.44422732426303846,0.28837070745112636,1.0,1.0,0.0,0,0,0.99,8,234,0.8210103096265566,10
+baseline_full_gm_adapter,MOT17-09,50,0.0,0.0,1.0,1.0,0.0,0,0,1.0,7,286,0.9591836734693878,1
+fgap_strict_sensitivity_topk_fixed,MOT17-09,50,0.5871927437641723,0.304483532095966,1.0,1.0,0.0,0,0,1.0,7,286,0.9591836734693878,1
+baseline_full_gm_adapter,MOT17-10,50,0.0,0.0,1.0,1.0,0.0,0,0,1.0,19,880,0.9111544095217012,14
+fgap_strict_sensitivity_topk_fixed,MOT17-10,50,0.8386316862848555,0.18139819221746997,1.0,1.0,0.02,0,0,0.9129421161599653,20,880,0.8709902492076862,29
+baseline_full_gm_adapter,OVERALL,200,0.0,0.0,1.0,1.0,0.0,0,0,1.0,52,2233,0.9129783409273159,27
+fgap_strict_sensitivity_topk_fixed,OVERALL,200,0.674991659035426,0.25164939265542763,1.0,1.0,0.005,0,0,0.973682897461044,53,2233,0.9035166714599367,48

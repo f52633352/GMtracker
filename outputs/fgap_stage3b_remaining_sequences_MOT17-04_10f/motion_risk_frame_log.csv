@@ -1,0 +1,11 @@
+sequence,frame,strategy,final_k,risk_score,candidate_reduction_ratio,component_cost_reduction_ratio,mean_selected_iou,min_selected_iou,low_iou_pair_count,mean_raw_cosine,min_raw_cosine,low_raw_cosine_pair_count,fallback_triggered,fallback_reason,motion_union_triggered,bbox_iou_used,invariant_passed,assignment_subset_of_candidates
+MOT17-04,1,adaptive_k_affinity_motion_union,2,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0,False,,False,False,True,True
+MOT17-04,2,adaptive_k_affinity_motion_union,5,3.0,0.7981591058514135,0.0,0.9598119355992205,0.8483896307934015,0,0.957898240986101,0.8743635002531256,0,False,,True,False,True,True
+MOT17-04,3,adaptive_k_affinity_motion_union,5,4.0,0.8036437246963563,0.0,0.976332169811586,0.8910155927728736,0,0.9618354472103307,0.9219120906454076,0,False,,True,False,True,True
+MOT17-04,4,adaptive_k_affinity_motion_union,5,4.0,0.8009446693657221,0.0,0.9744697349446032,0.8796068796068796,0,0.958293906468918,0.9145925832652084,0,False,,True,False,True,True
+MOT17-04,5,adaptive_k_affinity_motion_union,5,4.0,0.7982456140350878,0.0,0.9753261325832163,0.9078947368421053,0,0.9585141460240068,0.8902755732324246,0,False,,True,False,True,True
+MOT17-04,6,adaptive_k_affinity_motion_union,5,4.0,0.7989203778677463,0.0,0.9757566098101345,0.8917627789531154,0,0.958492657612168,0.8779538787343889,0,False,,True,False,True,True
+MOT17-04,7,adaptive_k_affinity_motion_union,5,4.0,0.8029689608636977,0.0,0.9735666779997064,0.9064469219583131,0,0.9557456767408271,0.8712323661918705,0,False,,True,False,True,True
+MOT17-04,8,adaptive_k_affinity_motion_union,5,4.0,0.7968960863697706,0.0,0.9723929580497813,0.9061612544758613,0,0.9570520286998665,0.9024822233613569,0,False,,True,False,True,True
+MOT17-04,9,adaptive_k_affinity_motion_union,5,4.0,0.8056680161943319,0.0,0.9784203763567729,0.9166666666666666,0,0.9612530513158501,0.9164187586506761,0,False,,True,False,True,True
+MOT17-04,10,adaptive_k_affinity_motion_union,5,4.0,0.7983367983367984,0.0,0.9727761073211628,0.909386930159443,0,0.9590592549457989,0.8880204713647869,0,False,,True,False,True,True

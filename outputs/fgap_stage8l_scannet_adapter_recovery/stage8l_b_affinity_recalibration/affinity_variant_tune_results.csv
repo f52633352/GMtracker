@@ -1,0 +1,7 @@
+affinity_id,desc_w,mutual_w,sg_w,coord_w,floor,scale,num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.,local_graphnet_success_rate,aggregation_success_rate,low_minus_high_cut_rate,valid_config
+B1_desc_cosine,1.0,0.0,0.0,0.0,0.05,1.0,3,0.0,0.0,0.0,22.916666666666664,22.916666666666664,affinity_B1_desc_cosine,0.5,1.0,1.0,0.0,True
+B2_desc_mutual_margin,0.8,0.7,0.0,0.0,0.05,1.2,3,0.0,0.0,0.0,24.479166666666664,24.479166666666664,affinity_B2_desc_mutual_margin,0.5,1.0,1.0,0.0,True
+B3_desc_superglue_prior,0.7,0.0,1.4,0.0,0.05,1.3,3,0.0,0.0,0.0,24.479166666666664,24.479166666666664,affinity_B3_desc_superglue_prior,0.5,1.0,1.0,0.0,True
+B4_desc_sg_coord_prior,0.6,0.0,1.2,0.3,0.05,1.3,3,0.0,0.0,0.0,22.395833333333336,22.395833333333336,affinity_B4_desc_sg_coord_prior,0.5,1.0,1.0,0.0,True
+B5_desc_geometry_spread,0.8,0.2,0.0,0.5,0.05,1.2,3,0.0,0.0,0.0,21.875,21.875,affinity_B5_desc_geometry_spread,0.5,1.0,1.0,0.0,True
+B6_tune_scalar_sg_calibrated,0.5,0.2,1.8,0.2,0.05,1.5,3,0.0,0.0,0.0,23.4375,23.4375,affinity_B6_tune_scalar_sg_calibrated,0.5,1.0,1.0,0.0,True

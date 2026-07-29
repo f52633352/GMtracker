@@ -1,0 +1,35 @@
+{
+  "protected_source_modified": false,
+  "relaxed_score_available": true,
+  "diffusion_forgetting_trained": true,
+  "diffusion_forgetting_used": true,
+  "scannet_llm_teacher_used": true,
+  "scannet_student_trained": true,
+  "importance_sensitivity_separated": true,
+  "measured_sensitivity_used": true,
+  "partition_uses_measured_sensitivity": true,
+  "local_graphnet_matching_success": true,
+  "scannet_auc_computed": true,
+  "can_call_full_fapmatcher_result": true,
+  "blockers": [],
+  "actual_llm_cost_usd": 0.0012292499999999999,
+  "llm_parse_success_rate": 1.0,
+  "llm_leakage_check": "PASS_COMPACT_SUMMARIES_ONLY",
+  "scannet_method_summary": {
+    "method": "FAPMatcher",
+    "num_pairs": 3,
+    "AUC@5": 0.0,
+    "AUC@10": 0.0,
+    "AUC@20": 0.0,
+    "P": 0.020833333333333332,
+    "MS": 0.020833333333333332,
+    "Cand.Red.": 0.875,
+    "local_graphnet_success_rate": 1.0,
+    "aggregation_success_rate": 1.0
+  },
+  "partition_cut_preference": {
+    "high_sensitivity_edges_cut_rate": 0.8743489583333334,
+    "low_sensitivity_edges_cut_rate": 0.887220591897688,
+    "low_minus_high_cut_rate": 0.012871633564354723
+  }
+}

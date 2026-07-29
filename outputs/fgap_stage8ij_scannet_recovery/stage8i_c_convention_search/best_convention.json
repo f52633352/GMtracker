@@ -1,0 +1,19 @@
+{
+  "config_id": 236,
+  "pose_mode": "T_1to0_inverse",
+  "intrinsics_mode": "official_scaled_to_resize_640x480",
+  "coord_mode": "raw",
+  "epi_threshold": 0.01,
+  "pose_threshold_px": 5.0,
+  "confidence_threshold": 0.0,
+  "valid_pairs": 12,
+  "mean_matches": 23.066666666666666,
+  "mean_inliers": 19.666666666666668,
+  "mean_precision": 77.42670569477166,
+  "mean_matching_score": 15.369480056980056,
+  "AUC@5": 9.442541142846594,
+  "AUC@10": 20.10602946129835,
+  "AUC@20": 32.54279271833026,
+  "pose_error_R_mean": 38.924789222187904,
+  "pose_error_t_mean": 13.496900204810595
+}

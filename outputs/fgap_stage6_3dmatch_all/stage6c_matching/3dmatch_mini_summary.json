@@ -1,0 +1,71 @@
+{
+  "label": "controlled 3DMatch-mini experiment, not full 3DMatch benchmark",
+  "num_pairs": 10,
+  "feature_modes": [
+    "descriptor_official_3dmatch"
+  ],
+  "summary_rows": [
+    {
+      "method": "affinity_topk",
+      "k": 2,
+      "probe_budget_nodes": 8,
+      "num_pairs": 10,
+      "candidate_reduction": 0.987945556640625,
+      "correspondence_retention": 0.0632771213592275,
+      "match_accuracy": 0.025012536334554025,
+      "candidate_gt_retention": 0.06628242074927954,
+      "agreement_with_full": 0.15771274424721016,
+      "inlier_ratio": 0.09548970720577886,
+      "runtime_ms": 9.492459986358881,
+      "has_nan": false,
+      "has_inf": false
+    },
+    {
+      "method": "full_matching",
+      "k": 0,
+      "probe_budget_nodes": 8,
+      "num_pairs": 10,
+      "candidate_reduction": 0.0,
+      "correspondence_retention": 1.0,
+      "match_accuracy": 0.023989467862452273,
+      "candidate_gt_retention": 1.0,
+      "agreement_with_full": 1.0,
+      "inlier_ratio": 0.0828125,
+      "runtime_ms": 5.351800005882978,
+      "has_nan": false,
+      "has_inf": false
+    },
+    {
+      "method": "random_topk",
+      "k": 2,
+      "probe_budget_nodes": 8,
+      "num_pairs": 10,
+      "candidate_reduction": 0.9892471313476563,
+      "correspondence_retention": 0.00832040016437648,
+      "match_accuracy": 0.0027054937375400887,
+      "candidate_gt_retention": 0.008645533141210375,
+      "agreement_with_full": 0.001962334278171962,
+      "inlier_ratio": 0.0231454218171505,
+      "runtime_ms": 11.383320030290633,
+      "has_nan": false,
+      "has_inf": false
+    },
+    {
+      "method": "sensitivity_topk",
+      "k": 2,
+      "probe_budget_nodes": 8,
+      "num_pairs": 10,
+      "candidate_reduction": 0.9861953735351563,
+      "correspondence_retention": 0.06832184512453142,
+      "match_accuracy": 0.01775040356526011,
+      "candidate_gt_retention": 0.07300672430355427,
+      "agreement_with_full": 0.12487499233359309,
+      "inlier_ratio": 0.09329134585218471,
+      "runtime_ms": 11.530409986153245,
+      "has_nan": false,
+      "has_inf": false
+    }
+  ],
+  "has_nan": false,
+  "has_inf": false
+}

@@ -1,0 +1,37 @@
+{
+  "config_id": "grid_07778",
+  "label": "quality_preserving_config",
+  "config": {
+    "candidate_reduction_target": 0.5,
+    "anchor_policy": "top90",
+    "min_candidates_per_track": 1,
+    "min_candidates_per_detection": 1,
+    "motion_protect": "on",
+    "identity_continuity_protect": "on",
+    "llm_prior_weight": 0.25,
+    "sensitivity_keep_weight": 1.0,
+    "edge_sensitivity_weight": 1.0,
+    "patch_or_overlap_protect": 0.25
+  },
+  "tune_metrics": {
+    "config_id": "grid_07778",
+    "candidate_reduction_target": 0.5,
+    "anchor_policy": "top90",
+    "min_candidates_per_track": 1,
+    "min_candidates_per_detection": 1,
+    "motion_protect": "on",
+    "identity_continuity_protect": "on",
+    "llm_prior_weight": 0.25,
+    "sensitivity_keep_weight": 1.0,
+    "edge_sensitivity_weight": 1.0,
+    "patch_or_overlap_protect": 0.25,
+    "MOTA": 0.7677951388888888,
+    "IDF1": 0.8469879898612636,
+    "FP": 0.0,
+    "FN": 385.0,
+    "IDs": 0.0,
+    "Precision": 1.0,
+    "Recall": 0.7677951388888888,
+    "candidate_reduction": 0.49897100093545366
+  }
+}

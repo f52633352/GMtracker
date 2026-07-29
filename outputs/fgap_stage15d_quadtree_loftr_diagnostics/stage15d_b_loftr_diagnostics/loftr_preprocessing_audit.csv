@@ -1,0 +1,7 @@
+pair_id,side,image,loaded,shape,height_multiple_of_8,width_multiple_of_8,min_value,max_value,mean_value
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,image0,scene0711_00_frame-001680.jpg,True,"(480, 640)",True,True,0,255,102.68006510416667
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,image1,scene0711_00_frame-001995.jpg,True,"(480, 640)",True,True,0,255,119.7425
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,image0,scene0713_00_frame-001320.jpg,True,"(480, 640)",True,True,0,255,135.28591145833335
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,image1,scene0713_00_frame-002025.jpg,True,"(480, 640)",True,True,0,255,128.82441080729166
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,image0,scene0722_00_frame-000045.jpg,True,"(480, 640)",True,True,0,255,89.505810546875
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,image1,scene0722_00_frame-000735.jpg,True,"(480, 640)",True,True,0,254,145.691591796875

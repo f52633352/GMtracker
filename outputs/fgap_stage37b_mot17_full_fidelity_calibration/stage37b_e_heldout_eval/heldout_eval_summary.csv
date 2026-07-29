@@ -1,0 +1,8 @@
+method,sequence,frames,MOTA,IDF1,FP,FN,IDs,Precision,Recall,candidate_reduction,metric_status
+baseline_full_gm_adapter,OVERALL,100.0,0.6982069568961327,0.7076352370470017,0.0,322.0,15.0,1.0,0.709668682856369,0.0,fresh_recomputed_stage37b_controlled
+FGAP_adaptive_k_affinity_motion_union,OVERALL,100.0,0.7001930542149013,0.7060454119277648,0.0,322.0,11.0,1.0,0.709668682856369,mixed_by_sequence,fresh_recomputed_stage37b_controlled
+MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B,OVERALL,100.0,0.6828355358643343,0.7152582446700093,0.0,322.0,50.0,1.0,0.709668682856369,0.4979337026290337,fresh_recomputed_stage37b_controlled
+Stage37B_quality_preserving_full_fidelity,OVERALL,100.0,0.6758841952486441,0.6744527332762627,0.0,322.0,64.0,1.0,0.709668682856369,0.49308781243087807,fresh_recomputed_stage37b_controlled
+Stage37B_balanced_full_fidelity,OVERALL,100.0,0.6758841952486441,0.6744527332762627,0.0,322.0,64.0,1.0,0.709668682856369,0.49308781243087807,fresh_recomputed_stage37b_controlled
+heldout_confidence_top_p_same_retained,OVERALL,100.0,0.7003655067210182,0.7353552647670295,0.0,322.0,12.0,1.0,0.709668682856369,same_retained,fresh_recomputed_stage37b_controlled
+heldout_random_same_retained,OVERALL,100.0,0.08217651266310655,0.12510700745994863,0.0,322.0,997.0,1.0,0.709668682856369,same_retained,fresh_recomputed_stage37b_controlled

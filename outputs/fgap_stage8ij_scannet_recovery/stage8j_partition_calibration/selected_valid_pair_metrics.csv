@@ -1,0 +1,4 @@
+config_id,pair_id,method,num_matches,num_inliers,precision,matching_score,pose_error_R,pose_error_t,pose_error_max,candidate_reduction,local_graphnet_success,aggregation_success,conflict_count,metric_status,metric_notes
+9,scene0711_00_frame-001680_scene0711_00_frame-001995_matches,FAPMatcher-Calibrated,64,24,0.375,0.375,167.0446818196232,50.97049464900086,167.0446818196232,0.875,True,True,0,ok,
+9,scene0713_00_frame-001320_scene0713_00_frame-002025_matches,FAPMatcher-Calibrated,64,22,0.34375,0.34375,80.95769509862843,41.363130890142436,80.95769509862843,0.875,True,True,0,ok,
+9,scene0722_00_frame-000045_scene0722_00_frame-000735_matches,FAPMatcher-Calibrated,64,12,0.1875,0.1875,142.59572798371173,18.576540709099643,142.59572798371173,0.875,True,True,0,ok,

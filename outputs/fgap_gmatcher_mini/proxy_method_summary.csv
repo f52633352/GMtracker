@@ -1,0 +1,5 @@
+method,method_variant,valid_for_full_method,valid_for_proxy_partition_method,ablation_only,num_pairs,AUC@5,AUC@10,AUC@20,P,MS,Cand.Red.,mean_num_subgraphs,local_matching_success_rate,aggregation_success_rate,mean_conflict_count,mean_runtime_sec,fallback_solver_used_rate,nan_or_inf_count,invalid_reason
+AffinityPartition-Ablation,affinity_partition,False,False,True,3,0.0,0.0,0.0,0.015625,0.015625,0.875,8.0,1.0,1.0,0.0,0.5734018332635363,0.0,0,
+RandomPartition-Ablation,random_partition,False,False,True,3,0.0,0.0,0.0,0.03125,0.03125,0.875,8.0,1.0,1.0,0.0,0.5582948333273331,0.0,0,
+SensitivityPartition-Proxy,measured_proxy_partition,False,True,False,3,0.0,0.0,0.0,0.026041666666666668,0.026041666666666668,0.875,8.0,1.0,1.0,0.0,0.5724801332689822,0.0,0,
+UnpartitionedGraphNet,full_graph,False,False,False,3,0.0,0.0,0.0,0.015625,0.015625,0.0,1.0,1.0,1.0,0.0,2.9853872999859354,0.0,0,

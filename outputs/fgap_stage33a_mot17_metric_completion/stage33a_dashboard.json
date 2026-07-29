@@ -1,0 +1,21 @@
+{
+  "protected_source_diff": "CLEAN",
+  "mot_split_recovered": true,
+  "baseline_run_or_recovered": "recovered",
+  "fapmatcher_run_or_recovered": "recovered",
+  "same_split_verified": true,
+  "MOTA_available": true,
+  "IDF1_available": true,
+  "FP_FN_IDs_available": true,
+  "Precision_Recall_available": true,
+  "HOTA_available": false,
+  "MT_ML_available": false,
+  "candidate_reduction_available": true,
+  "mot_metric_alignment_status": "MOT_CONTROLLED_METRIC_ALIGNED_CORE",
+  "can_use_mot17_in_final_evidence": true,
+  "blockers": [
+    "HOTA_DETA_ASSA_LOCA_UNAVAILABLE_IN_CONTROLLED_EVALUATOR",
+    "MT_ML_NOT_EMITTED_BY_CONTROLLED_EVAL"
+  ],
+  "recommended_next_action": "Patch final ledger/tables with Stage 33A MOT core controlled metrics; keep official benchmark claims disallowed."
+}

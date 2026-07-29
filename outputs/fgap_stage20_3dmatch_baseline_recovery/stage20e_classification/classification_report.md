@@ -1,0 +1,1 @@
+3DMatch status after Stage 20: `CHECKPOINT_APPROVAL_REQUIRED`

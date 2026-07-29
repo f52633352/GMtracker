@@ -1,0 +1,7 @@
+active,component
+True,LLM Teacher
+True,3DMatch Student
+True,diffusion-style node forgetting
+True,edge forgetting
+True,measured sensitivity
+True,sensitivity partition

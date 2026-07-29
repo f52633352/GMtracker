@@ -1,0 +1,13 @@
+method,sequence,frames,MOTA,IDF1,FP,FN,IDs,Precision,Recall,candidate_reduction,metric_status
+MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B,MOT17-02,50.0,0.7230902777777778,0.8130982367758186,0.0,319.0,0.0,1.0,0.7230902777777778,0.4979337026290337,fresh_recomputed_stage36b_controlled
+MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B,MOT17-05,50.0,0.5384615384615384,0.6334841628959276,0.0,195.0,3.0,1.0,0.5454545454545454,0.4979337026290337,fresh_recomputed_stage36b_controlled
+MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B,MOT17-09,50.0,0.8125,0.8808777429467085,0.0,66.0,0.0,1.0,0.8125,0.4979337026290337,fresh_recomputed_stage36b_controlled
+MOT17_FULL_FIDELITY_FAPMATCHER_STAGE36B,MOT17-10,50.0,0.8272095332671301,0.7970323264440912,0.0,127.0,47.0,1.0,0.8738828202581926,0.4979337026290337,fresh_recomputed_stage36b_controlled
+confidence_top_p_same_retained,MOT17-02,50.0,0.7230902777777778,0.8130982367758186,0.0,319.0,0.0,1.0,0.7230902777777778,same_retained,fresh_recomputed_stage36b_controlled
+confidence_top_p_same_retained,MOT17-05,50.0,0.5337995337995338,0.6153846153846154,0.0,195.0,5.0,1.0,0.5454545454545454,same_retained,fresh_recomputed_stage36b_controlled
+confidence_top_p_same_retained,MOT17-09,50.0,0.8125,0.8808777429467085,0.0,66.0,0.0,1.0,0.8125,same_retained,fresh_recomputed_stage36b_controlled
+confidence_top_p_same_retained,MOT17-10,50.0,0.8669314796425025,0.8553259141494436,0.0,127.0,7.0,1.0,0.8738828202581926,same_retained,fresh_recomputed_stage36b_controlled
+random_same_retained,MOT17-02,50.0,0.05555555555555558,0.10579345088161209,0.0,319.0,769.0,1.0,0.7230902777777778,same_retained,fresh_recomputed_stage36b_controlled
+random_same_retained,MOT17-05,50.0,0.09324009324009319,0.1568627450980392,0.0,195.0,194.0,1.0,0.5454545454545454,same_retained,fresh_recomputed_stage36b_controlled
+random_same_retained,MOT17-09,50.0,0.13068181818181823,0.1786833855799373,0.0,66.0,240.0,1.0,0.8125,same_retained,fresh_recomputed_stage36b_controlled
+random_same_retained,MOT17-10,50.0,0.061569016881827254,0.10068892421833599,0.0,127.0,818.0,1.0,0.8738828202581926,same_retained,fresh_recomputed_stage36b_controlled

@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "mot_controlled",
+      "type": "result",
+      "source": "outputs/fgap_paper_metric_aligned/mot_paper_metrics.csv"
+    },
+    {
+      "id": "scannet_stage19",
+      "type": "result",
+      "source": "outputs/fgap_stage19_metric_aligned_external_baselines/stage19_dashboard.json"
+    },
+    {
+      "id": "threedmatch_stage29",
+      "type": "result",
+      "source": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage29_all80_cpu_smoke_locked_eval\\stage29_dashboard.json"
+    },
+    {
+      "id": "stage30_ledger",
+      "type": "ledger",
+      "source": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30b_ledger\\final_experiment_ledger.csv"
+    },
+    {
+      "id": "stage30_claim_audit",
+      "type": "claim_audit",
+      "source": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage30_final_experiment_ledger\\stage30c_claim_audit\\claim_audit_matrix.csv"
+    },
+    {
+      "id": "stage31_lock",
+      "type": "consistency_lock",
+      "source": "outputs/fgap_stage31_end_to_end_integration"
+    }
+  ],
+  "edges": [
+    {
+      "from": "mot_controlled",
+      "to": "stage30_ledger",
+      "relation": "feeds"
+    },
+    {
+      "from": "scannet_stage19",
+      "to": "stage30_ledger",
+      "relation": "feeds"
+    },
+    {
+      "from": "threedmatch_stage29",
+      "to": "stage30_ledger",
+      "relation": "feeds"
+    },
+    {
+      "from": "stage30_ledger",
+      "to": "stage31_lock",
+      "relation": "locks_metrics"
+    },
+    {
+      "from": "stage30_claim_audit",
+      "to": "stage31_lock",
+      "relation": "locks_claims"
+    }
+  ]
+}

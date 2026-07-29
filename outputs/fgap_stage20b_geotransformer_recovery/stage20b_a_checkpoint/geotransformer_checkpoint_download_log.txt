@@ -1,0 +1,2 @@
+Downloading https://github.com/qinzheng93/GeoTransformer/releases/download/1.0.0/geotransformer-3dmatch.pth.tar -> external\threedmatch_baselines\checkpoints\geotransformer\geotransformer-3dmatch.pth.tar
+Downloaded size: 39433572

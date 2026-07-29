@@ -1,0 +1,14 @@
+{
+  "cases": 20,
+  "node_rows": 256,
+  "positive_node_label_rate": 0.5625,
+  "edge_rows": 848,
+  "positive_edge_label_rate": 0.10495283018867925,
+  "strategy_label_distribution": {
+    "affinity_union": 18,
+    "adaptive_k": 1,
+    "motion_union": 1
+  },
+  "missing_feature_counts": {},
+  "teacher_output_dir": "outputs\\fgap_stage7a_llm_guided_fgap_api_budget"
+}

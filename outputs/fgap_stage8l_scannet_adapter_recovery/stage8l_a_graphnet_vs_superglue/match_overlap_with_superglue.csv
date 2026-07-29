@@ -1,0 +1,10 @@
+pair_id,num_graphnet_matches,num_superglue_pairs_in_graph,overlap_count,overlap_rate_with_superglue,superglue_recall_from_graphnet
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,64,16,3,0.046875,0.1875
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,64,14,0,0.0,0.0
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,64,9,1,0.015625,0.1111111111111111
+scene0726_00_frame-000135_scene0726_00_frame-000210_matches,64,18,1,0.015625,0.05555555555555555
+scene0738_00_frame-000885_scene0738_00_frame-001065_matches,64,8,1,0.015625,0.125
+scene0743_00_frame-000000_scene0743_00_frame-001275_matches,64,7,1,0.015625,0.14285714285714285
+scene0752_00_frame-000075_scene0752_00_frame-001440_matches,64,7,1,0.015625,0.14285714285714285
+scene0755_00_frame-000120_scene0755_00_frame-002055_matches,64,8,1,0.015625,0.125
+scene0758_00_frame-000165_scene0758_00_frame-000510_matches,64,16,6,0.09375,0.375

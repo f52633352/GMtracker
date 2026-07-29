@@ -1,0 +1,13 @@
+artifact,path,exists,status
+Stage36B retained associations,C:\code\C\GMTracker\outputs\fgap_stage36b_mot17_runtime_restore_and_rerun\stage36b_d_retained_associations\retained_association_outputs,True,PRESENT
+Stage36B metrics,C:\code\C\GMTracker\outputs\fgap_stage36b_mot17_runtime_restore_and_rerun\stage36b_e_metric_recompute\mot17_full_fidelity_summary.csv,True,PRESENT
+Stage34A LLM labels,C:\code\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_c_llm_teacher\mot17_llm_parsed.jsonl,True,PRESENT
+Stage34A Student model,C:\code\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_d_student\student_model.pkl,True,PRESENT
+Stage34A Student predictions,C:\code\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_d_student\student_predictions.csv,True,PRESENT
+diffusion forgetting,C:\code\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_e_forgetting\node_forgetting_audit.csv,True,PRESENT
+edge forgetting,C:\code\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_e_forgetting\edge_forgetting_audit.csv,True,PRESENT
+measured sensitivity,C:\code\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_f_sensitivity\node_sensitivity.csv,True,PRESENT
+partition config,C:\code\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_g_partition\selected_config.json,True,PRESENT
+MOT17 data,C:\code\C\MOT17\train,True,PRESENT
+npytrain_gt,C:\code\C\GMTracker\npytrain_gt,True,PRESENT
+Stage33A metrics,C:\code\C\GMTracker\outputs\fgap_stage33a_mot17_metric_completion\stage33a_c_metrics\mot17_metric_summary.csv,True,PRESENT

@@ -1,0 +1,6 @@
+abs_shift,llm_student_importance,pair_id,proxy_importance
+0.25136232721246354,0.64,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,0.38863767278753647
+0.1930084324502193,0.64,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,0.4469915675497807
+0.24296761337324457,0.64,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,0.39703238662675544
+0.28721432161179533,0.64,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,0.3527856783882047
+0.31711630666581353,0.7100000000000001,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,0.39288369333418655

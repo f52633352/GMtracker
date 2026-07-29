@@ -1,0 +1,5 @@
+run_name,frames,total_runtime_sec,avg_frame_ms,avg_graphnet_calls_per_frame,avg_scs_calls_per_frame,avg_probe_runs_per_frame,model_load_count,checkpoint_load_count,candidate_reduction,invariant_pass_rate,NaN_count,Inf_count,notes
+MOT17-04 exact 5f no-cache,5,1128.324121200014,225664.79470001068,63.4,63.4,61.8,317,317,0.6401986227897158,1.0,0,0,exact_sensitivity
+MOT17-04 exact 5f cache,5,1208.439610100002,241687.88793997373,63.4,63.4,61.8,1,1,0.6401986227897158,1.0,0,0,exact_sensitivity
+MOT17-04 exact 10f cache,10,2608.163311499986,260816.27466999926,71.1,71.1,69.3,1,1,0.7203783353580924,1.0,0,0,exact_sensitivity
+MOT17-04 budgeted 30f cache,30,698.4508313999977,23281.673669995507,9.666666666666666,9.666666666666666,7.733333333333333,1,1,0.7511923503488956,1.0,0,0,approximate_budgeted_sensitivity

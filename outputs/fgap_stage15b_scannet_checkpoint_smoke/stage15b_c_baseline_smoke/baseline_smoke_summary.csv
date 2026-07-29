@@ -1,0 +1,4 @@
+num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,status
+3,17.483098637825282,25.408215985579307,29.370774659456316,48.074231177094376,12.760416666666666,SuperGlue baseline,
+0,NA,NA,NA,NA,NA,LoFTR indoor baseline,"BLOCKED_DEPENDENCY:einops,yacs,kornia,pytorch_lightning"
+0,NA,NA,NA,NA,NA,QuadTree/LoFTR indoor baseline,"BLOCKED_DEPENDENCY:einops,yacs,kornia,pytorch_lightning"

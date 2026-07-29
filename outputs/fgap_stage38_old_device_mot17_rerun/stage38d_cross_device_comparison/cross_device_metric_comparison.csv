@@ -1,0 +1,17 @@
+method,metric,new_device_reference,old_device_value,absolute_difference,source,status
+baseline_full_gm_adapter,MOTA,0.7330010478925109,0.7330010478925109,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+baseline_full_gm_adapter,IDF1,0.7796627106328159,0.7796627106328159,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+baseline_full_gm_adapter,IDs,15.0,15.0,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+baseline_full_gm_adapter,candidate_reduction,0.0,0.0,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+Stage33A_FGAP,MOTA,0.7333430548852284,0.7333430548852284,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+Stage33A_FGAP,IDF1,0.7786159089044318,0.7786159089044318,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+Stage33A_FGAP,IDs,14.0,14.0,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+Stage33A_FGAP,candidate_reduction,0.33008025653508455,0.33008025653508455,0.0,stage34a_recovered,SAME_WITHIN_TOLERANCE
+Stage36B_full_fidelity,MOTA,0.7253153373766115,,,stage36b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING
+Stage36B_full_fidelity,IDF1,0.7811231172656364,,,stage36b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING
+Stage36B_full_fidelity,IDs,50.0,,,stage36b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING
+Stage36B_full_fidelity,candidate_reduction,0.4979337026290337,,,stage36b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING
+Stage37B_selected_all200,MOTA,0.7218,,,stage37b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING
+Stage37B_selected_all200,IDF1,0.7607,,,stage37b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING
+Stage37B_selected_all200,IDs,64.0,,,stage37b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING
+Stage37B_selected_all200,candidate_reduction,0.4959,,,stage37b_old_device_rerun,NOT_COMPARABLE_OLD_RERUN_MISSING

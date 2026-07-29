@@ -1,0 +1,20 @@
+{"case_id": "MOT17-02_f000001_000", "edge_importance": 0.5, "node_importance": 0.5, "partition_risk": 0.0, "probe_priority": 0.5, "risk_note": "Low risk due to no ambiguity and low affinity pairs."}
+{"case_id": "MOT17-02_f000002_001", "edge_importance": 0.75, "node_importance": 0.85, "partition_risk": 0.2, "probe_priority": 0.9, "risk_note": "Low risk due to high appearance and motion affinity."}
+{"case_id": "MOT17-02_f000003_002", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000004_003", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000005_004", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000006_005", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.1, "probe_priority": 0.85, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000007_006", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000008_007", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000009_008", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000010_009", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000011_010", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high appearance and motion affinity."}
+{"case_id": "MOT17-02_f000012_011", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000013_012", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000014_013", "edge_importance": 0.7, "node_importance": 0.8, "partition_risk": 0.2, "probe_priority": 0.9, "risk_note": "Low risk due to high appearance and motion affinity."}
+{"case_id": "MOT17-02_f000015_014", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high appearance and motion affinity."}
+{"case_id": "MOT17-02_f000016_015", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000017_016", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000018_017", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000019_018", "edge_importance": 0.8, "node_importance": 0.9, "partition_risk": 0.2, "probe_priority": 0.7, "risk_note": "Low risk due to high motion IOU and appearance affinity."}
+{"case_id": "MOT17-02_f000020_019", "edge_importance": 0.43, "node_importance": 0.88, "partition_risk": 0.2, "probe_priority": 0.57, "risk_note": "Moderate risk due to low motion IOU and high candidate edge count."}

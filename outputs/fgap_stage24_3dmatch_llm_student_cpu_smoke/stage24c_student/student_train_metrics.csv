@@ -1,0 +1,2 @@
+limitation,num_samples,status
+very small LLM-labeled CPU-smoke set,5,trained_tiny_lookup_student

@@ -1,0 +1,5 @@
+test_name,cvxpy_version,scs_version,installed_solvers,scs_available,solve_success,status,objective_value,solution_finite,exception_type,exception_message,runtime_sec
+SCS_gpu_true_indirect,1.9.1,3.2.11,CLARABEL;SCS;SCIPY;HIGHS;OSQP,True,False,None,,False,ImportError,cannot import name '_scs_gpu' from 'scs' (C:\Users\fx\AppData\Roaming\Python\Python313\site-packages\scs\__init__.py),0.025123400148004293
+SCS_gpu_false_indirect,1.9.1,3.2.11,CLARABEL;SCS;SCIPY;HIGHS;OSQP,True,True,optimal,0.18749994045002216,True,,,0.061051599914208055
+SCS_indirect,1.9.1,3.2.11,CLARABEL;SCS;SCIPY;HIGHS;OSQP,True,True,optimal,0.18749994045002216,True,,,0.00673829996958375
+SCS_default,1.9.1,3.2.11,CLARABEL;SCS;SCIPY;HIGHS;OSQP,True,True,optimal,0.1875000030864329,True,,,0.008734500035643578

@@ -1,0 +1,6 @@
+pair_id,PIR,PIR_proxy,FMR_pair_success,IR,RR_pair_success,RRE,RTE,num_matches,num_inliers,metric_status,metric_notes
+7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,NA,NA,True,0.06614128905150576,True,7.492390816815138,0.09073249984564993,3553,235,ok,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.
+7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,NA,NA,False,0.0,False,10.647118895753344,0.4357466318589678,4749,0,ok,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.
+7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,NA,NA,False,0.0,False,9.917478029298806,0.9664045113740087,4893,0,ok,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.
+7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,NA,NA,False,0.0,False,25.012886404289834,0.34242816018887995,4391,0,ok,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.
+7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,NA,NA,False,0.0,False,24.256662265074066,0.45268544336766997,4458,0,ok,GeoTransformer smoke; exact PIR labels unavailable; IR/FMR/RR from output correspondences and Stage6 transform.

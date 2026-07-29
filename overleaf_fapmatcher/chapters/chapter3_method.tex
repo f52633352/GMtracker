@@ -1,0 +1,326 @@
+\section{方法}
+
+本章给出 Forgetting-based Adaptive Partitioning Matcher（\FAP）的理论定义与方法流程。\FAP 的核心目标不是重新训练一个 Graph Matching 模型，而是在已有匹配器的基础上估计图中节点、边以及候选匹配对的风险，从而对候选空间进行自适应剪枝、划分和严格掩码匹配。方法由 Graph Summary、Forgetting Sensitivity、LLM Teacher Prior、Student Distillation、Candidate Pruning、Subgraph Partitioning 和 Patch Overlap Correction 共同构成。需要强调的是，LLM Teacher 只作为风险先验，不直接预测最终匹配。
+
+\subsection{Problem Definition}
+
+给定源图与目标图
+\[
+\mathcal{G}_s=(\mathcal{V}_s,\mathcal{E}_s),\quad
+\mathcal{G}_t=(\mathcal{V}_t,\mathcal{E}_t),
+\]
+其中 $|\mathcal{V}_s|=n_s$，$|\mathcal{V}_t|=n_t$。源节点和目标节点分别具有特征
+\[
+\mathbf{h}_i^s\in\mathbb{R}^d,\quad
+\mathbf{h}_j^t\in\mathbb{R}^d.
+\]
+图匹配任务的目标是在两组节点之间寻找一组满足一对一约束的对应关系。对于多目标跟踪中的 track-to-detection matching，节点可以表示历史轨迹和当前检测；对于 image matching 或 point cloud registration，节点可以表示关键点、局部描述子或几何片段。
+
+\FAP 关注的问题是：当 $n_s$ 和 $n_t$ 增大时，完整候选空间 $n_s n_t$ 以及由边关系诱导的二次项会迅速放大，使得 Graph Matching 的求解与重复推理开销难以扩展。因此，我们希望构造一个候选集合 $\Omega\subseteq \mathcal{V}_s\times\mathcal{V}_t$，使其尽可能保留关键匹配，同时显著缩小搜索空间。
+
+\subsection{Original Graph Matching Formulation}
+
+首先定义节点相似度矩阵。对于任意源节点 $i$ 与目标节点 $j$，vertex affinity 为
+\[
+B_{ij}=
+\cos(\mathbf{h}_i^s,\mathbf{h}_j^t)
+=
+\frac{(\mathbf{h}_i^s)^\top \mathbf{h}_j^t}
+{\|\mathbf{h}_i^s\|_2\|\mathbf{h}_j^t\|_2}.
+\]
+为了刻画图结构，可以构造边特征
+\[
+\mathbf{e}_{ii'}^s=
+\mathrm{norm}([\mathbf{h}_i^s,\mathbf{h}_{i'}^s]),\quad
+\mathbf{e}_{jj'}^t=
+\mathrm{norm}([\mathbf{h}_j^t,\mathbf{h}_{j'}^t]).
+\]
+对应的 edge affinity 写为
+\[
+M_{(i,j),(i',j')}=
+\cos(\mathbf{e}_{ii'}^s,\mathbf{e}_{jj'}^t).
+\]
+
+令 $X\in\mathbb{R}^{n_s\times n_t}$ 表示 relaxed matching matrix，$x=\mathrm{vec}(X)$。经典二次图匹配可写为
+\[
+x^\star =
+\arg\min_{x\in\mathcal{D}}
+\frac{1}{2}x^\top Qx-b^\top x,
+\]
+其中 $b=\mathrm{vec}(B)$，$Q$ 由 edge affinity 构造，$\mathcal{D}$ 表示匹配约束集合：
+\[
+X\mathbf{1}\leq \mathbf{1},\quad
+X^\top\mathbf{1}\leq \mathbf{1},\quad
+X_{ij}\geq 0.
+\]
+对于等规模且要求 complete matching 的场景，还可使用更强约束
+\[
+X\mathbf{1}= \mathbf{1},\quad
+X^\top\mathbf{1}= \mathbf{1}.
+\]
+该形式揭示了图匹配的主要计算压力：节点候选数随 $n_s n_t$ 增长，而边一致性项会在候选匹配对之间形成更高阶耦合。
+
+\subsection{Forgetting Sensitivity over Nodes}
+
+\FAP 的基本思想是：如果忘掉某个节点后，匹配分数分布或最终 assignment 明显变化，则该节点是高敏感节点，应当在候选剪枝时给予更多保护或探测预算。记干净匹配结果为
+\[
+X^0=\mathrm{GM}(\mathcal{G}_s,\mathcal{G}_t),
+\]
+对节点 $v$ 施加 forgetting perturbation 后得到
+\[
+X^{(v)}=\mathrm{GM}(\phi_v(\mathcal{G}_s,\mathcal{G}_t)).
+\]
+节点遗忘算子包括三类：
+\[
+\mathbf{h}_v \leftarrow \mathbf{0},
+\quad
+\mathbf{h}_v \leftarrow
+\frac{1}{|\mathcal{V}|-1}\sum_{u\neq v}\mathbf{h}_u,
+\quad
+\mathbf{h}_v \leftarrow \mathrm{norm}(\mathbf{h}_v+\epsilon).
+\]
+其中第一种为 drop，第二种为 mean mask，第三种为 Gaussian noise。冻结实验中主要使用 mean mask 作为稳定的默认算子。
+
+为了比较匹配分布，引入温度为 $\tau$ 的行归一化 score distribution：
+\[
+P^0_{ij}=
+\frac{\exp(X^0_{ij}/\tau)}
+{\sum_{j'}\exp(X^0_{ij'}/\tau)}.
+\]
+节点 $v$ 的分数扰动由三部分组成。首先是 L1 差异：
+\[
+D_{\mathrm{L1}}(v)=
+\frac{1}{n_sn_t}\|X^0-X^{(v)}\|_1.
+\]
+其次是 Jensen--Shannon 分布差异：
+\[
+D_{\mathrm{JS}}(v)=
+\frac{1}{n_s}\sum_i
+\mathrm{JS}(P^0_{i,:}\|P^{(v)}_{i,:}).
+\]
+最后是 assignment change：
+\[
+D_{\mathrm{assign}}(v)=
+\frac{1}{n_s}
+\sum_i \mathbb{I}[\pi_i^0\neq \pi_i^{(v)}].
+\]
+综合节点敏感度定义为
+\[
+S_{\mathrm{node}}(v)=
+\lambda_1\widehat{D}_{\mathrm{L1}}(v)
++\lambda_2\widehat{D}_{\mathrm{JS}}(v)
++\lambda_3\widehat{D}_{\mathrm{assign}}(v).
+\]
+其中 $\widehat{\cdot}$ 表示在当前 graph case 内做归一化。
+
+\subsection{Edge-level Forgetting Sensitivity}
+
+节点遗忘只能描述单个实体对匹配的影响，而图匹配中的许多风险来自关系边。为此，\FAP 进一步定义 edge-level forgetting。对边 $e=(u,v)$ 的扰动包括
+\[
+\mathbf{e}_{uv}\leftarrow \mathbf{0},
+\quad
+\mathbf{e}_{uv}\leftarrow \bar{\mathbf{e}},
+\quad
+\mathbf{e}_{uv}\leftarrow \mathrm{norm}(\mathbf{e}_{uv}+\epsilon).
+\]
+类似节点敏感度，边敏感度定义为
+\[
+S_{\mathrm{edge}}(e)=
+\mu_1\widehat{D}_{\mathrm{L1}}(e)
++\mu_2\widehat{D}_{\mathrm{JS}}(e)
++\mu_3\widehat{D}_{\mathrm{assign}}(e).
+\]
+在大图中不枚举所有边，而是根据端点低 margin、candidate ambiguity、component boundary、student edge priority 等非 GT 信号选取预算内边集合。Stage 7C/D 中的实现采用 controlled score-level edge perturbation，以避免修改原始 GMTracker 源码。
+
+\subsection{LLM-guided Teacher Prior}
+
+LLM Teacher 的作用是分析 compact graph summary 并给出风险先验，而不是求解匹配。LLM 可见的信息仅包括节点数、affinity margin、candidate graph statistics、motion/IoU risk、score uncertainty 和 component structure。它不能看到 GT identity、GT match、baseline assignment 或 final metric。
+
+LLM 输出记为
+\[
+\mathcal{T}_{\mathrm{LLM}}=
+(\mathcal{P}_s,\mathcal{P}_t,\mathcal{E}_{\mathrm{pri}},a).
+\]
+其中 $\mathcal{P}_s,\mathcal{P}_t$ 表示建议探测的源/目标节点，$\mathcal{E}_{\mathrm{pri}}$ 表示高风险候选边，$a$ 表示推荐剪枝策略。LLM edge prior 定义为
+\[
+L_{ij}=
+\mathbb{I}[(i,j)\in\mathcal{E}_{\mathrm{pri}}].
+\]
+该分支的意义是将语言模型用于 graph risk estimation，而不是让语言模型产生最终 assignment。
+
+\subsection{Student Distillation for Risk Prediction}
+
+为了避免推理时持续调用 LLM，\FAP 使用轻量 student model 蒸馏 LLM Teacher 的风险判断。三个 student 分别学习节点风险、候选边优先级和图级策略：
+\[
+f_\theta^{n}(z_v)\rightarrow \hat{y}_v,
+\quad
+f_\theta^{e}(z_{ij})\rightarrow \hat{y}_{ij},
+\quad
+f_\theta^{g}(z_\mathcal{G})\rightarrow \hat{a}.
+\]
+节点软标签由 LLM 标签和非 GT proxy risk 混合：
+\[
+y_v = \rho y_v^{\mathrm{LLM}}
++(1-\rho)y_v^{\mathrm{proxy}}.
+\]
+训练目标为
+\[
+\mathcal{L}_{\mathrm{distill}}
+=
+\lambda_n\mathrm{BCE}(\hat{y}_v,y_v)
++\lambda_e\mathrm{BCE}(\hat{y}_{ij},y_{ij})
++\lambda_g\mathrm{CE}(\hat{a},a).
+\]
+该 student 不预测最终匹配，只预测风险信号和剪枝策略。
+
+\subsection{Sensitivity-guided Candidate Pruning}
+
+端点敏感度首先被映射到候选对：
+\[
+S^{\mathrm{end}}_{ij}=
+\frac{1}{2}
+(\widehat{S}_s(i)+\widehat{S}_t(j)).
+\]
+结合 node sensitivity 与 edge sensitivity 后得到 pair sensitivity：
+\[
+S^{\mathrm{pair}}_{ij}
+=
+\beta_n S^{\mathrm{node}}_{ij}
++\beta_e S^{\mathrm{edge}}_{ij}.
+\]
+候选打分为
+\[
+C_{ij}=
+\alpha \widehat{B}_{ij}
++\beta S^{\mathrm{pair}}_{ij}
++\gamma G_{ij}
++\delta L_{ij}.
+\]
+其中 $G_{ij}$ 表示 geometry/motion term，例如 MOT 中的 IoU 或运动一致性；$L_{ij}$ 表示 LLM 或 student prior。
+
+Top-$k$ 双向剪枝定义为
+\[
+\Omega_k=
+\Omega_k^{s\rightarrow t}\cup\Omega_k^{t\rightarrow s},
+\]
+其中
+\[
+\Omega_k^{s\rightarrow t}
+=
+\{(i,j)\mid j\in\mathrm{TopK}(C_{i,:},k)\}.
+\]
+类似地，$\Omega_k^{t\rightarrow s}$ 为每个目标节点保留 top-$k$ 源节点。候选压缩率为
+\[
+R_{\mathrm{cand}}
+=
+1-\frac{|\Omega_k|}{n_sn_t}.
+\]
+
+\subsection{Subgraph Partitioning and Strict Masked Matching}
+
+剪枝后的匹配必须严格限制在候选集合中：
+\[
+\widetilde{X}_{ij}=
+\begin{cases}
+X_{ij}, & (i,j)\in\Omega_k,\\
+-\infty, & (i,j)\notin\Omega_k.
+\end{cases}
+\]
+因此最终匹配满足
+\[
+\mathrm{supp}(X^\star_\Omega)\subseteq\Omega_k.
+\]
+将候选边看作二部图
+\[
+\mathcal{H}_\Omega=(\mathcal{V}_s\cup\mathcal{V}_t,\Omega_k),
+\]
+并分解为连通分量
+\[
+\mathcal{H}_\Omega=
+\bigcup_{c=1}^{C}\mathcal{H}^{(c)}_\Omega.
+\]
+完整匹配的 cost proxy 与分块后的 cost proxy 分别为
+\[
+\mathcal{C}_{\mathrm{full}}=n_s^3n_t^3,
+\]
+\[
+\mathcal{C}_{\mathrm{part}}=
+\sum_c
+|\mathcal{V}_s^{(c)}|^3
+|\mathcal{V}_t^{(c)}|^3.
+\]
+对应 cost reduction 为
+\[
+R_{\mathrm{cost}}=
+1-\frac{\mathcal{C}_{\mathrm{part}}}{\mathcal{C}_{\mathrm{full}}}.
+\]
+
+\subsection{Patch Overlap Correction}
+
+严格剪枝可能误删高置信候选，也可能保留过多高度重叠的冗余候选。Patch Overlap Correction 通过保护项与重叠惩罚项修正候选概率。令 $p_{ij}$ 为 keep probability 或 normalized candidate score，$q_{ij}$ 为 clean full-matching confidence。保护项为
+\[
+\mathcal{L}_{\mathrm{protect}}
+=
+\sum_{ij}q_{ij}(1-p_{ij}).
+\]
+重叠冗余项为
+\[
+\mathcal{L}_{\mathrm{overlap}}
+=
+\sum_i\sum_{j\neq j'}
+p_{ij}p_{ij'}O^t_{jj'}
++
+\sum_j\sum_{i\neq i'}
+p_{ij}p_{i'j}O^s_{ii'}.
+\]
+若进行可训练 patch，则总损失可写为
+\[
+\mathcal{L}_{\mathrm{patch}}
+=
+\mathcal{L}_{\mathrm{teacher}}
++\lambda_p\mathcal{L}_{\mathrm{protect}}
++\lambda_o\mathcal{L}_{\mathrm{overlap}}.
+\]
+当前冻结实现采用更稳健的 score correction：
+\[
+C'_{ij}=C_{ij}+\rho q_{ij}-\eta \Delta^{\mathrm{overlap}}_{ij}.
+\]
+其中 $\rho$ 控制高置信保护，$\eta$ 控制重叠惩罚。
+
+\subsection{Budgeted Sensitivity for Large Graphs}
+
+精确遗忘需要对每个节点或每条边重复运行匹配器，成本较高。实际系统中先构造非 GT 风险分数 $r(v)$，再选取预算集合
+\[
+\mathcal{P}=\mathrm{TopK}(r(v),B_p).
+\]
+对被探测节点使用真实 forgetting sensitivity：
+\[
+\widehat{S}(v)=S(v),\quad v\in\mathcal{P}.
+\]
+对未探测节点使用 proxy：
+\[
+\widehat{S}(v)=r(v),\quad v\notin\mathcal{P}.
+\]
+边遗忘同理使用 edge budget $B_e$。
+
+\subsection{Complexity Analysis}
+
+设一次基础 Graph Matching 的时间为 $T_{\mathrm{GM}}$。精确节点遗忘需要
+\[
+O((n_s+n_t)T_{\mathrm{GM}}),
+\]
+预算节点遗忘需要
+\[
+O(B_pT_{\mathrm{GM}}),
+\]
+边遗忘若使用预算 $B_e$，则需要
+\[
+O(B_eT_{\mathrm{GM}}).
+\]
+候选剪枝后的 strict masked matching 在最坏情况下仍可能接近完整匹配，但在候选图分裂为多个较小 component 时，实际 cost proxy 由 $\mathcal{C}_{\mathrm{full}}$ 降为 $\mathcal{C}_{\mathrm{part}}$。因此，\FAP 的扩展性来自两个层面：第一，预算化 sensitivity 避免全量重复探测；第二，候选剪枝与 component partition 缩小后续匹配空间。
+
+\subsection{Method Summary}
+
+最终的 \FAP 不是单一模块，而是一套风险估计与严格剪枝框架：首先构造 compact graph summary；然后由 LLM Teacher 或本地 Student 估计风险先验；接着通过 node forgetting 与 edge forgetting 获得 sensitivity；再将 affinity、sensitivity、motion/geometry 与 prior 合成为 candidate score；之后进行 top-$k$ union pruning、component partition 和 strict masked assignment；最后使用 Patch Overlap Correction 保护高置信候选并抑制冗余重叠候选。
+
+需要诚实说明的是，当前 LLM/student、edge forgetting 与 patch correction 均在 controlled internal evaluation 中验证，不能被表述为公开评测结论。实验章节只报告冻结输出中的数值，并保留对应 caveat。

@@ -1,0 +1,7 @@
+module,import_ready,returncode,stdout,stderr
+geotransformer.ext,False,1,,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+ModuleNotFoundError: No module named 'geotransformer.ext'
+
+ERROR conda.cli.main_run:execute(127): `conda run python -c import geotransformer.ext as ext; print('IMPORT_OK'); print(ext)` failed. (See above for error)
+"

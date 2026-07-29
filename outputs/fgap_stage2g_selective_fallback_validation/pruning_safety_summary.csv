@@ -1,0 +1,13 @@
+strategy,sequence,candidate_reduction_ratio,component_cost_reduction_ratio,invariant_pass_rate,strict_assignment_subset_rate,repair_frame_rate,fallback_frame_rate,mean_final_k,mean_risk_score,high_risk_frame_rate,NaN_count,Inf_count,baseline_agreement
+baseline_full_gm_adapter,MOT17-02,0.0,0.0,1.0,1.0,0.0,0.0,2.0,0.0,0.0,0,0,1.0
+sensitivity_topk_adaptive_k,MOT17-02,0.6699392287688497,0.0,1.0,1.0,0.0,0.0,3.96,2.62,0.98,0,0,0.996
+adaptive_k_expand_on_risk,MOT17-02,0.5968826306121577,0.0,1.0,1.0,0.0,0.0,4.94,2.62,0.98,0,0,0.996
+baseline_full_gm_adapter,MOT17-05,0.0,0.0,1.0,1.0,0.0,0.0,2.0,0.0,0.0,0,0,1.0
+sensitivity_topk_adaptive_k,MOT17-05,0.13658517573696144,0.0,1.0,1.0,0.0,0.0,3.96,3.02,0.98,0,0,1.0
+adaptive_k_expand_on_risk,MOT17-05,0.06550240929705216,0.0,1.0,1.0,0.0,0.0,4.94,3.02,0.98,0,0,1.0
+baseline_full_gm_adapter,MOT17-09,0.0,0.0,1.0,1.0,0.0,0.0,2.0,0.0,0.0,0,0,1.0
+sensitivity_topk_adaptive_k,MOT17-09,0.1964285714285714,0.0,1.0,1.0,0.0,0.0,3.96,2.92,0.98,0,0,1.0
+adaptive_k_expand_on_risk,MOT17-09,0.055,0.0,1.0,1.0,0.0,0.0,4.94,2.92,0.98,0,0,1.0
+baseline_full_gm_adapter,MOT17-10,0.0,0.0,1.0,1.0,0.0,0.0,2.0,0.0,0.0,0,0,1.0
+sensitivity_topk_adaptive_k,MOT17-10,0.7014393420341358,0.0,1.0,1.0,0.0,0.0,3.96,3.16,0.98,0,0,0.9387131465026202
+adaptive_k_expand_on_risk,MOT17-10,0.636090596072224,0.0,1.0,1.0,0.0,0.0,4.94,3.12,0.98,0,0,0.9460031897926635

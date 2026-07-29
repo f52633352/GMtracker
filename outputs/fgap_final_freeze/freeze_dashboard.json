@@ -1,0 +1,34 @@
+{
+  "freeze_status": "PASS",
+  "timestamp": "2026-06-19T05:43:04.262898+00:00",
+  "git_status_summary": "?? experiments/fgap_final_check/\n?? experiments/fgap_paper_metrics/\n?? experiments/fgap_stage1/\n?? experiments/fgap_stage2/\n?? experiments/fgap_stage3/\n?? experiments/fgap_stage4/\n?? experiments/fgap_stage6/\n?? external/\n?? outputs/",
+  "original_source_modified": false,
+  "required_files_present": true,
+  "csv_readability_pass": true,
+  "metric_schema_pass": true,
+  "caveat_check_pass": true,
+  "blockers": [],
+  "warnings": [
+    "Invalid literal check in outputs\\fgap_stage4d_scannet_descriptor_mini\\scannet_descriptor_mini_results.csv: gt_retention: 4 invalid literal values without reason/note/status column",
+    "Invalid literal check in outputs\\fgap_stage4d_scannet_descriptor_mini\\scannet_descriptor_mini_results.csv: match_accuracy: 4 invalid literal values without reason/note/status column",
+    "Invalid literal check in outputs\\fgap_stage4d_scannet_descriptor_mini\\scannet_descriptor_mini_results.csv: precision_at_matched: 4 invalid literal values without reason/note/status column",
+    "Invalid literal check in outputs\\fgap_stage4d_scannet_descriptor_mini\\scannet_descriptor_mini_results.csv: gt_correct: 4 invalid literal values without reason/note/status column",
+    "Invalid literal check in outputs\\fgap_stage4d_scannet_descriptor_mini\\scannet_descriptor_mini_results.csv: gt_total: 4 invalid literal values without reason/note/status column",
+    "Unsafe-claim phrase `official MOTChallenge result` found in outputs\\fgap_paper_metric_aligned\\mot_paper_metrics.csv with caveat context",
+    "Unsafe-claim phrase `official MOTChallenge result` found in outputs\\fgap_paper_metric_aligned\\mot_paper_metrics_report.md with caveat context",
+    "Unsafe-claim phrase `official 3DMatch benchmark` found in outputs\\fgap_paper_metric_aligned\\paper_metric_manifest.csv with caveat context",
+    "Unsafe-claim phrase `full ScanNet benchmark` found in outputs\\fgap_stage4d_scannet_descriptor_mini\\scannet_descriptor_mini_summary.json with caveat context",
+    "Unsafe-claim phrase `full ScanNet benchmark` found in outputs\\fgap_stage4d_scannet_descriptor_mini\\stage4d_descriptor_mini_report.md with caveat context",
+    "Unsafe-claim phrase `full ScanNet benchmark` found in outputs\\fgap_stage4e_scannet_descriptor_ablation\\stage4e_ablation_report.md with caveat context",
+    "Unsafe-claim phrase `full ScanNet benchmark` found in outputs\\fgap_stage4e_scannet_descriptor_ablation\\stage4e_ablation_summary.json with caveat context",
+    "Unsafe-claim phrase `SOTA` found in outputs\\fgap_stage3_tables\\claim_safety_notes.md with caveat context",
+    "Unsafe-claim phrase `beats GMTracker` found in outputs\\fgap_stage3_tables\\claim_safety_notes.md with caveat context"
+  ],
+  "key_result_summary": {
+    "mot_controlled_reduction_marker_present": true,
+    "scannet_descriptor_mini_markers_present": true,
+    "threedmatch_mini_markers_present": true
+  },
+  "manifest_file_count": 46,
+  "caveat": "controlled internal evaluation on small subsets, not official benchmarks"
+}

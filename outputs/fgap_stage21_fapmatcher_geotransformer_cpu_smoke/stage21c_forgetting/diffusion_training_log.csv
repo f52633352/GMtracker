@@ -1,0 +1,2 @@
+status,reason
+not_trained,deterministic descriptor-space diffusion surrogate used for CPU-smoke

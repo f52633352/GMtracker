@@ -1,0 +1,3 @@
+dataset,result_type,original_reproduction,notes
+ScanNet,FAPMATCHER_EXTERNAL_BASELINE_INTEGRATION,False,LoFTR external baseline; not original GMatcher reproduction.
+3DMatch,MINI_PROXY_ONLY,False,GeoTransformer/FCGF readiness only unless smoke metrics are produced.

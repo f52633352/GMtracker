@@ -1,0 +1,200 @@
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` ckpt = checkpoint_path or "experiments/static/params/0001/params.pt" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` "checkpoint_path": ckpt, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` "checkpoint_exists": os.path.exists(ckpt), 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` "checkpoint trained for MOT association", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.", 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:266` if self.checkpoint_path and os.path.exists(self.checkpoint_path): 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:267` return self.checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:274` self.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:275` self.metadata.checkpoint_path = path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:281` ckpt = self._resolve_checkpoint() 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:283` raise StrictMethodBlocker("GMTRACKER_PARAMS_PT_CHECKPOINT_MISSING") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` checkpoint_path: str = "" 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` checkpoint_path: Optional[str] = None, 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:236` self.checkpoint_path = checkpoint_path 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:243` self.metadata = SolverMetadata(strict_method=self.strict_method, checkpoint_path=checkpoint_path or "") 
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:265` def _resolve_checkpoint(self) -> Optional[str]: 

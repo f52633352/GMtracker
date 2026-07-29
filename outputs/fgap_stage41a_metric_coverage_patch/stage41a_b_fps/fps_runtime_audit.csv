@@ -1,0 +1,6 @@
+method,runtime_found,FPS,reason,candidate_runtime_files
+baseline_full_gm_adapter,False,NOT_RECORDED,No trustworthy method runtime_seconds or total runtime log found in final artifacts,
+Stage33A FGAP,False,NOT_RECORDED,No trustworthy method runtime_seconds or total runtime log found in final artifacts,
+Stage36B full-fidelity,False,NOT_RECORDED,No trustworthy method runtime_seconds or total runtime log found in final artifacts,
+confidence top-p,False,NOT_RECORDED,No trustworthy method runtime_seconds or total runtime log found in final artifacts,
+random,False,NOT_RECORDED,No trustworthy method runtime_seconds or total runtime log found in final artifacts,

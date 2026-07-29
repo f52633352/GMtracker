@@ -1,0 +1,4 @@
+config_id,pair_id,method,num_matches,num_inliers,precision,matching_score,pose_error_R,pose_error_t,pose_error_max,candidate_reduction,local_graphnet_success,aggregation_success,conflict_count,quadrants0,quadrants1,hull_area_proxy0,hull_area_proxy1
+20,scene0711_00_frame-001680_scene0711_00_frame-001995_matches,cfg_20,64,25,0.390625,0.390625,170.16781805116833,46.473498424024136,170.16781805116833,0.875,True,True,0,4,4,227808.0,203490.0
+20,scene0713_00_frame-001320_scene0713_00_frame-002025_matches,cfg_20,64,19,0.296875,0.296875,68.52320148414196,40.063045405040484,68.52320148414196,0.875,True,True,0,4,4,69513.0,70395.0
+20,scene0722_00_frame-000045_scene0722_00_frame-000735_matches,cfg_20,64,13,0.203125,0.203125,142.59572798371173,18.576540709099643,142.59572798371173,0.875,True,True,0,4,4,213210.0,267155.0

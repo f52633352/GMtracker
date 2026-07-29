@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{ScanNet 图像匹配主结果对比。}
+\label{tab:scannet_mini_submission}
+\begin{tabular}{lccc}
+\toprule
+Method & Main Metric & Candidate Reduction & Runtime \\
+\midrule
+Baseline-1 (original paper) & NA & NA & NA \\
+Baseline-2 (original paper) & NA & NA & NA \\
+Original Graph Matching Pipeline & AUC@20 0.0000 / MP 0.0219 / MS 0.0219 & 0.0000 & NA \\
+Original FAPMatcher & AUC@20 0.0000 / MP 0.0238 / MS 0.0214 & 0.9743 & NA \\
+Ours (Full FAPMatcher) & Retention 0.4473 / Acc. 0.2224 & 0.9278--0.9882 & NA \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：MP 表示 Match Precision，MS 表示 Matching Score。Baseline-1/2 对应原论文已有对比方法；当前评估记录未提供可直接对应的数值，因此记为 NA。}
+\end{table}

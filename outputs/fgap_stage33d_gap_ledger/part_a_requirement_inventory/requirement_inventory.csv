@@ -1,0 +1,37 @@
+category,requirement,dataset
+core_method,LLM Teacher,
+core_method,Student importance,
+core_method,importance vs sensitivity separation,
+core_method,diffusion-style node forgetting,
+core_method,edge forgetting,
+core_method,measured sensitivity,
+core_method,sensitivity-weighted partition,
+core_method,local matching / aggregation,
+core_method,candidate reduction,
+core_method,fresh metrics from actual retained IDs where applicable,
+metric,MOTA,MOT17
+metric,IDF1,MOT17
+metric,FP,MOT17
+metric,FN,MOT17
+metric,IDs,MOT17
+metric,Precision,MOT17
+metric,Recall,MOT17
+metric,HOTA,MOT17
+metric,MT,MOT17
+metric,ML,MOT17
+metric,AUC@5,ScanNet
+metric,AUC@10,ScanNet
+metric,AUC@20,ScanNet
+metric,P,ScanNet
+metric,MS,ScanNet
+metric,PIR,3DMatch
+metric,FMR,3DMatch
+metric,IR,3DMatch
+metric,RR,3DMatch
+metric,RRE,3DMatch
+metric,RTE,3DMatch
+reproduction,original ScanNet/GMatcher track,
+reproduction,original 3DMatch/GeoTransformer official CUDA track,
+reproduction,MOT official benchmark if required,
+reproduction,same-split baseline vs method,
+reproduction,final locked rerun,

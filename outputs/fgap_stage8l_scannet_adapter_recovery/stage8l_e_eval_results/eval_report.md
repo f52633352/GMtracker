@@ -1,0 +1,3 @@
+old_stage8k: {'num_pairs': '6', 'AUC@5': 0.0, 'AUC@10': 0.0, 'AUC@20': 0.0, 'P': 18.75, 'MS': 18.75, 'method': 'Stage8K-AUC-Priority'}
+auc_priority: {'num_pairs': 6, 'AUC@5': 0.0, 'AUC@10': 0.0, 'AUC@20': 0.0, 'P': 21.614583333333336, 'MS': 21.614583333333336, 'method': 'Stage8L-AUC-Priority', 'Cand.Red.': 0.5, 'local_graphnet_success_rate': 1.0, 'aggregation_success_rate': 1.0, 'low_minus_high_cut_rate': 0.0}
+balanced: {'num_pairs': 6, 'AUC@5': 0.0, 'AUC@10': 0.0, 'AUC@20': 0.0, 'P': 21.875, 'MS': 21.875, 'method': 'Stage8L-Balanced', 'Cand.Red.': 0.5, 'local_graphnet_success_rate': 1.0, 'aggregation_success_rate': 1.0, 'low_minus_high_cut_rate': 0.0}

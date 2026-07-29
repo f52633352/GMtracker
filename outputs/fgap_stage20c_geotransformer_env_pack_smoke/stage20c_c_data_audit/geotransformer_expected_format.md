@@ -1,0 +1,1 @@
+GeoTransformer official 3DMatch expects packed `.pth` dataset items under data/3DMatch with keys such as ref_points, src_points, ref_feats, src_feats, transform, and benchmark metadata. The recovered Stage6 manifest stores file references plus GT/correspondence metadata and needs an adapter.

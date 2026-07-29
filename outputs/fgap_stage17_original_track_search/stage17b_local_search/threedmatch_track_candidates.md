@@ -1,0 +1,249 @@
+# 3DMatch Track Candidates
+
+Total relevant-ish hits: 2260
+
+## METRIC_UTILITY_ONLY
+
+- `D:/coding/C/GMTracker/experiments/fgap_final_check/final_sanity_check.py:62` [code] "llm_parse_errors.csv",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/cvxpy_scs_backend_shim.py:33` [code] backend_override_used = False
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/cvxpy_scs_backend_shim.py:36` [code] backend_override_used = True
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/cvxpy_scs_backend_shim.py:54` [code] arr = np.asarray(var.value, dtype=float)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/cvxpy_scs_backend_shim.py:55` [code] if np.isnan(arr).any() or np.isinf(arr).any():
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/cvxpy_scs_backend_shim.py:66` [code] "backend_override_used": backend_override_used,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:10` [code] arr = np.asarray(x, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:11` [code] n = np.linalg.norm(arr)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:13` [code] return arr
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:14` [code] return arr / n
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:49` [code] pool = np.asarray(descriptor_pool, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:51` [code] raise RuntimeError(DIFFUSION_MISSING)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:81` [code] desc0 = np.asarray(graph.descriptors0, dtype=np.float32).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:82` [code] desc1 = np.asarray(graph.descriptors1, dtype=np.float32).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:9` [code] edges0 = np.asarray(graph.edges0, dtype=np.int64).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:10` [code] edges1 = np.asarray(graph.edges1, dtype=np.int64).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:14` [code] raise ValueError(f"unknown graph_side: {graph_side}")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:30` [code] raise ValueError(f"Unknown edge forgetting mode: {mode}")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:53` [code] forgotten_graph.pairwise_iou_prior = np.asarray(graph.pairwise_iou_prior, dtype=np.float32).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:55` [code] forgotten_graph.kf_gate_prior = np.asarray(graph.kf_gate_prior, dtype=np.float32).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:6` [code] def _select_diverse(indices: np.ndarray, scores: np.ndarray, coords: np.ndarray | None, budget: int) -> List[int]:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:17` [code] existing = coords[np.asarray(chosen, dtype=np.int64)]
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:37` [code] score = np.asarray(node_importance_prior, dtype=np.float64).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:39` [code] score = 0.75 * score + 0.25 * np.asarray(uncertainty, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:59` [code] score = np.asarray(edge_importance_prior, dtype=np.float64).copy()
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:61` [code] score = 0.75 * score + 0.25 * np.asarray(uncertainty, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:72` [code] node_importance_prior: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:73` [code] edge_importance_prior: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:16` [code] "kf_gate: torch.Tensor/array [n_src, n_tgt], -1 means gated",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:30` [code] backend_override_used: bool = False
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:47` [code] class StrictMethodBlocker(RuntimeError):
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:68` [code] self.keypoints0 = np.asarray(keypoints0, dtype=np.float32)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:69` [code] self.keypoints1 = np.asarray(keypoints1, dtype=np.float32)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:70` [code] self.descriptors0 = _safe_l2(np.asarray(descriptors0, dtype=np.float32))
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/local_subgraph_matching.py:47` [code] "backend_shim_used": bool(meta.get("backend_override_used")),
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/match_aggregation.py:49` [metric_or_eval_reference] assignments = [(src, item["tgt"]) for src, item in sorted(chosen.items())]
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:8` [metric_or_eval_reference] from experiments.fgap_stage4.scannet_pose_metrics import evaluate_correspondences, pose_auc
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:14` [code] idx0 = np.asarray([i for i, _ in pairs], dtype=np.int64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:15` [code] idx1 = np.asarray([j for _, j in pairs], dtype=np.int64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:21` [metric_or_eval_reference] return evaluate_correspondences(k0, k1, meta.K0, meta.K1, meta.T_0to1, total_keypoints0=len(graph.keypoints0))
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:31` [code] "backend_override_used",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:58` [code] "backend_override_used",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:30` [code] "error_R", "error_t", "pose_error", "nan_or_inf", "runtime_sec",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_method_fidelity_audit.py:60` [code] result = subprocess.run(cmd, cwd=REPO_ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_method_fidelity_audit.py:89` [code] with open(path, "r", encoding="utf-8", errors="ignore") as handle:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_proxy_partition_metric_check.py:61` [code] "error_R",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_proxy_partition_metric_check.py:62` [code] "error_t",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_solver_backend_audit.py:45` [code] obj = cp.Minimize(cp.sum_squares(np.array([[2.0, 0.0], [0.0, 1.0]]) @ x) - np.array([1.0, 0.5]).T @ x)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_solver_backend_audit.py:56` [code] finite = bool(success and np.isfinite(np.asarray(x.value, dtype=float)).all())
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:6` [code] def row_softmax(x: np.ndarray, tau: float = 1.0) -> np.ndarray:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:7` [code] arr = np.asarray(x, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:8` [code] if arr.size == 0:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:9` [code] return arr
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:10` [code] z = arr / max(float(tau), 1e-12)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:16` [code] def compute_distribution_shift(P_clean: np.ndarray, P_forget: np.ndarray) -> Dict[str, float]:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:17` [code] a = np.asarray(P_clean, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_estimator.py:18` [code] b = np.asarray(P_forget, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:7` [code] arr = np.asarray(x, dtype=np.float64)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:8` [code] if arr.size == 0:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:9` [code] return arr
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:10` [code] lo, hi = float(np.min(arr)), float(np.max(arr))
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:12` [code] return np.zeros_like(arr)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:13` [code] return (arr - lo) / (hi - lo)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:17` [code] arr = np.asarray(edge_sensitivity, dtype=np.float64).reshape(-1)
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/sensitivity_partition.py:19` [code] available = arr[offset : offset + count]
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/teacher_student_importance.py:10` [metric_or_eval_reference] UNAVAILABLE = "UNAVAILABLE_BUT_REPORTED"
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/candidate_pruning.py:35` [code] def deterministic_random_scores(seed: int, method: str, shape: Tuple[int, int]) -> np.ndarray:
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/candidate_pruning.py:41` [code] def normalized_matrix(matrix: np.ndarray) -> np.ndarray:
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/candidate_pruning.py:42` [code] return minmax_normalize(np.asarray(matrix, dtype=np.float64).reshape(-1)).reshape(matrix.shape)
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/candidate_pruning.py:46` [code] src_features: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/candidate_pruning.py:47` [code] tgt_features: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/candidate_pruning.py:48` [code] gt_perm: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:22` [code] src_features: np.ndarray
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:23` [code] tgt_features: np.ndarray
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:33` [code] def _selected_feature_matrix(src_features: np.ndarray, tgt_features: np.ndarray, side: str) -> np.ndarray:
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:38` [code] raise ValueError(f"side must be 'src' or 'tgt', got {side!r}")
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:42` [code] src_features: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:43` [code] tgt_features: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:45` [code] selected: np.ndarray,
+- `D:/coding/C/GMTracker/experiments/fgap_stage1/forgetting_probe.py:53` [code] src_features: np.ndarray,
+
+## ORIGINAL_TRACK_CANDIDATE
+
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_3dmatch_paper_metrics.py:16` [code] "RR",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_3dmatch_paper_metrics.py:17` [metric_or_eval_reference] "RRE",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_3dmatch_paper_metrics.py:18` [metric_or_eval_reference] "RTE",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_3dmatch_paper_metrics.py:20` [metric_or_eval_reference] "FMR",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_3dmatch_paper_metrics.py:22` [metric_or_eval_reference] "correspondence_retention",
+- `D:/coding/C/GMTracker/experiments/fgap_stage6/run_stage6g_3dmatch_paper_metrics.py:22` [metric_or_eval_reference] parser.add_argument("--tau_fmr", type=float, default=0.05)
+- `D:/coding/C/GMTracker/experiments/fgap_stage6/run_stage6g_3dmatch_paper_metrics.py:23` [metric_or_eval_reference] parser.add_argument("--tau_rre", type=float, default=15.0)
+- `D:/coding/C/GMTracker/experiments/fgap_stage6/run_stage6g_3dmatch_paper_metrics.py:24` [metric_or_eval_reference] parser.add_argument("--tau_rte", type=float, default=0.30)
+- `D:/coding/C/GMTracker/experiments/fgap_stage6/run_stage6_3dmatch_all.py:29` [code] transform_errors,
+- `D:/coding/C/GMTracker/experiments/fgap_stage6/run_stage6_3dmatch_all.py:44` [metric_or_eval_reference] "correspondence_retention",
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/FCGF/scripts/benchmark_3dmatch.py:0` [code] benchmark_3dmatch.py
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/FCGF/scripts/benchmark_3dmatch.py:19` [code] from scripts.benchmark_util import do_single_pair_matching, gen_matching_pair, gather_results
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/FCGF/scripts/benchmark_3dmatch.py:30` [code] o3d.utility.set_verbosity_level(o3d.utility.VerbosityLevel.Error)
+- `D:/coding/C/GMTracker/outputs/fgap_stage12_reproduction_first/stage12d_3dmatch/threedmatch_asset_status.json:5` [metric_or_eval_reference] "exact_PIR_available": false,
+- `D:/coding/C/GMTracker/outputs/fgap_stage12_reproduction_first/stage12d_3dmatch/threedmatch_baseline_metrics.csv:1` [metric_or_eval_reference] method,result_type,num_pairs,PIR,PIR_proxy,FMR,IR,RR,RRE,RTE,CandidateReduction,Retention,metric_status,metric_notes
+- `D:/coding/C/GMTracker/outputs/fgap_stage12_reproduction_first/stage12d_3dmatch/threedmatch_baseline_metrics.csv:2` [metric_or_eval_reference] Full Matching mini baseline,MINI_PROXY_ONLY,10.0,NA,0.0032379150390625,0.0,0.012109375,0.2,30.587347999145173,0.6913935064819187,0.0,1.0,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"
+- `D:/coding/C/GMTracker/outputs/fgap_stage12_reproduction_first/stage12d_3dmatch/threedmatch_baseline_vs_fapmatcher.csv:1` [other] task,baseline_method,fapmatcher_method,baseline_RR,fapmatcher_RR,baseline_IR,fapmatcher_IR,baseline_candidate_reduction,fapmatcher_candidate_reduction,official_reproduction,classification
+- `D:/coding/C/GMTracker/outputs/fgap_stage12_reproduction_first/stage12d_3dmatch/threedmatch_fapmatcher_metrics.csv:1` [metric_or_eval_reference] method,result_type,num_pairs,PIR,PIR_proxy,FMR,IR,RR,RRE,RTE,CandidateReduction,Retention,metric_status,metric_notes
+- `D:/coding/C/GMTracker/outputs/fgap_stage12_reproduction_first/stage12d_3dmatch/threedmatch_fapmatcher_metrics.csv:2` [metric_or_eval_reference] FAPMatcher 3DMatch-mini proxy,MINI_PROXY_ONLY,10.0,NA,0.01167667112527939,0.0,0.013066576660041972,0.4,14.332890220966883,0.3701568503522013,0.9861953735351563,0.06832184512453142,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"
+- `D:/coding/C/GMTracker/outputs/fgap_stage12_reproduction_first/stage12d_3dmatch/threedmatch_reproduction_status.md:5` [metric_or_eval_reference] Exact PIR is unavailable; PIR_proxy is reported instead.
+- `D:/coding/C/GMTracker/outputs/fgap_stage13b_scannet_3dmatch_recovery/scannet_fapmatcher_plan/scannet_next_integration_plan.json:5` [metric_or_eval_reference] "current_best_local_method": "FAPMatcher-SG Anchor-Preserving",
+- `D:/coding/C/GMTracker/outputs/fgap_stage13b_scannet_3dmatch_recovery/scannet_fapmatcher_plan/scannet_next_integration_plan.md:6` [metric_or_eval_reference] - current best local method: FAPMatcher-SG Anchor-Preserving
+- `D:/coding/C/GMTracker/outputs/fgap_stage13b_scannet_3dmatch_recovery/threedmatch_baseline_recovery/threedmatch_missing_assets.csv:5` [metric_or_eval_reference] patch/superpoint overlap labels for exact PIR,missing_or_not_identified
+- `D:/coding/C/GMTracker/outputs/fgap_stage13b_scannet_3dmatch_recovery/threedmatch_fapmatcher_plan/threedmatch_next_integration_plan.json:5` [metric_or_eval_reference] "current_best_local_method": "FAPMatcher 3DMatch-mini proxy",
+- `D:/coding/C/GMTracker/outputs/fgap_stage13b_scannet_3dmatch_recovery/threedmatch_fapmatcher_plan/threedmatch_next_integration_plan.md:6` [metric_or_eval_reference] - current best local method: FAPMatcher 3DMatch-mini proxy
+- `D:/coding/C/GMTracker/outputs/fgap_stage14_asset_acquisition/stage14b_3dmatch_assets/threedmatch_asset_acquisition_report.md:6` [metric_or_eval_reference] - exact_pir_labels_found: False
+- `D:/coding/C/GMTracker/outputs/fgap_stage14_asset_acquisition/stage14b_3dmatch_assets/threedmatch_cloned_repos.csv:3` [other] FCGF,https://github.com/chrischoy/FCGF.git,3DMatch,3,reproducible 3DMatch registration baseline candidate,D:\coding\C\GMTracker\external\threedmatch_baselines\FCGF,cloned,0612340ead256adb5449da8088f506e947e44b4c,,benchmark.py;demo.py;lib\eval.py;scripts\benchmark_3dmatch.py;scripts\benchmark_util.py;scripts\test_kitti.
+- `D:/coding/C/GMTracker/outputs/fgap_stage14_asset_acquisition/stage14b_3dmatch_assets/threedmatch_missing_checkpoints.csv:4` [checkpoint_or_weight_reference] overlap labels for exact PIR,yes for exact PIR,yes if download needed
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/pairwise_3dmatch_metrics.csv:1` [metric_or_eval_reference] pair_id,scene,method,k,max_points,probe_budget_nodes,num_source_points,num_target_points,num_predicted_correspondences,num_inlier_correspondences,IR,PIR,PIR_proxy,FMR_pair_success,RRE,RTE,RR_pair_success,candidate_reduction,correspondence_retention,match_accuracy,metric_status,metric_notes
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/pairwise_3dmatch_metrics.csv:2` [metric_or_eval_reference] 7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,7-scenes-redkitchen,full_matching,0,256,8,256,256,256,7,0.02734375,NA,0.005889892578125,False,29.9110128238222,0.8124447360351863,False,0.0,1.0,0.02158273381294964,ok,controlled_3dmatch_mini; PIR_exact_unavailable; PIR_proxy_from_retained_candidate_inliers; gt_corresponden
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/pairwise_3dmatch_metrics.csv:3` [metric_or_eval_reference] 7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,7-scenes-redkitchen,random_topk,2,256,8,256,256,254,2,0.007874015748031496,NA,0.004273504273504274,False,75.59540258843967,0.9511596472691356,False,0.989288330078125,0.014388489208633094,0.007194244604316547,ok,controlled_3dmatch_mini; PIR_exact_unavailable; PIR_proxy_from
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/pairwise_3dmatch_metrics.csv:4` [metric_or_eval_reference] 7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,7-scenes-redkitchen,affinity_topk,2,256,8,256,256,191,7,0.03664921465968586,NA,0.01507537688442211,False,23.438001826121585,0.4820926069937039,False,0.98785400390625,0.07194244604316546,0.02877697841726619,ok,controlled_3dmatch_mini; PIR_exact_unavailable; PIR_proxy_from_r
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/pairwise_3dmatch_metrics.csv:5` [metric_or_eval_reference] 7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,7-scenes-redkitchen,sensitivity_topk,2,256,8,256,256,186,5,0.026881720430107527,NA,0.015590200445434299,False,18.739310235795937,0.4961557940264203,False,0.986297607421875,0.09352517985611511,0.014388489208633094,ok,controlled_3dmatch_mini; PIR_exact_unavailable; PIR_proxy
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/pairwise_3dmatch_metrics.csv:6` [metric_or_eval_reference] sun3d-home_at-home_at_scan1_2013_jan_1__cloud_bin_25_cloud_bin_26,sun3d-home_at-home_at_scan1_2013_jan_1,full_matching,0,256,8,256,256,256,1,0.00390625,NA,0.0015869140625,False,14.693560600230883,0.3269102808362627,False,0.0,1.0,0.012048192771084338,ok,controlled_3dmatch_mini; PIR_exact_unavailable; PIR_proxy_from_reta
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/registration_failures.csv:2` [other] sun3d-hotel_umd-maryland_hotel1__cloud_bin_38_cloud_bin_39,NA,load_case,NA,256,8,load_failed,ValueError('non-finite point or descriptor values')
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/stage6g_3dmatch_paper_metric_report.md:3` [doc] This is a controlled 3DMatch-mini metric completion run, not a full official 3DMatch benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/stage6g_3dmatch_paper_metric_report.md:10` [metric_or_eval_reference] - Exact PIR computable: false
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/stage6g_3dmatch_paper_metric_report.md:11` [metric_or_eval_reference] - PIR_proxy used: true
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/stage6g_3dmatch_paper_metric_report.md:13` [metric_or_eval_reference] - tau_fmr: 0.05
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/summary_3dmatch_paper_metrics.csv:1` [metric_or_eval_reference] method,num_pairs,PIR,PIR_proxy,FMR,mean_IR,RR,mean_RRE,mean_RTE,candidate_reduction,correspondence_retention,match_accuracy,metric_status,metric_notes
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/summary_3dmatch_paper_metrics.csv:2` [metric_or_eval_reference] affinity_topk,10,NA,0.011888208916478937,0.0,0.014453218682081548,0.4,16.025451395437116,0.36240962186307135,0.987945556640625,0.0632771213592275,0.025012536334554025,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/summary_3dmatch_paper_metrics.csv:3` [metric_or_eval_reference] best_sensitivity_setting,10,NA,0.008377623984742141,0.0,0.006063929403178896,0.2,35.78815739461529,0.8101303998729656,0.96082763671875,0.12232370095440086,0.026785714285714284,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/summary_3dmatch_paper_metrics.csv:4` [metric_or_eval_reference] full_matching,10,NA,0.0032379150390625,0.0,0.012109375,0.2,30.587347999145173,0.6913935064819187,0.0,1.0,0.023989467862452273,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/summary_3dmatch_paper_metrics.csv:5` [metric_or_eval_reference] random_topk,10,NA,0.0028307075339858837,0.0,0.004318441983598394,0.0,116.54575131734653,2.2154555426056595,0.9892471313476563,0.00832040016437648,0.0027054937375400887,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"
+- `D:/coding/C/GMTracker/outputs/fgap_stage6g_3dmatch_paper_metrics/summary_3dmatch_paper_metrics.csv:6` [metric_or_eval_reference] sensitivity_topk,10,NA,0.01167667112527939,0.0,0.013066576660041972,0.4,14.332890220966883,0.3701568503522013,0.9861953735351563,0.06832184512453142,0.01775040356526011,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6_final_3dmatch_report.md:3` [doc] This is a controlled 3DMatch-mini experiment, not a full 3DMatch benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6_final_3dmatch_report.md:13` [metric_or_eval_reference] - GT transforms/correspondences available: true
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6_final_3dmatch_report.md:29` [metric_or_eval_reference] - Best sensitivity by retention: {'max_points': 128, 'k': 3, 'probe_budget_nodes': 4, 'method': 'sensitivity_topk', 'num_pairs': 10, 'candidate_reduction': 0.96082763671875, 'correspondence_retention': 0.12232370095440086, 'match_accuracy': 0.026785714285714284, 'candidate_gt_retention': 0.11969111969111969, 'agreement
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6_final_dashboard.json:19` [metric_or_eval_reference] "gt_transforms_correspondences_exist": true,
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6_final_dashboard.json:26` [config] "label": "controlled 3DMatch-mini audit, not full 3DMatch benchmark",
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6a_audit/3dmatch_audit.json:2` [config] "label": "controlled 3DMatch-mini audit, not full 3DMatch benchmark",
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6a_audit/3dmatch_audit.md:3` [doc] This is a controlled 3DMatch-mini audit, not a full 3DMatch benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6b_pairs/point_pair_cases.csv:1` [metric_or_eval_reference] pair_id,scene,cloud0,cloud1,n_src,n_tgt,feature_mode,has_gt_transform,has_gt_correspondence,correspondence_count,source_file
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_report.md:3` [doc] This is a controlled 3DMatch-mini experiment, not a full 3DMatch benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_report.md:6` [metric_or_eval_reference] - GT correspondences/transforms available: true
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_report.md:21` [doc] - controlled 3DMatch-mini, not full benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_report.md:22` [doc] - No model was trained and no full 3DMatch benchmark was run.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_results.csv:1` [metric_or_eval_reference] pair_id,scene,method,k,probe_budget_nodes,n_src,n_tgt,candidate_before,candidate_after,candidate_reduction,correspondence_retention,match_accuracy,candidate_gt_retention,agreement_with_full,inlier_ratio,runtime_ms,feature_mode,sensitivity_mode,has_gt_transform,has_gt_correspondence,has_nan,has_inf
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_summary.json:2` [config] "label": "controlled 3DMatch-mini experiment, not full 3DMatch benchmark",
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_summary.json:14` [metric_or_eval_reference] "correspondence_retention": 0.0632771213592275,
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6c_matching/3dmatch_mini_summary.json:29` [metric_or_eval_reference] "correspondence_retention": 1.0,
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6d_ablation/ablation_results.csv:1` [metric_or_eval_reference] max_points,k,probe_budget_nodes,method,num_pairs,candidate_reduction,correspondence_retention,match_accuracy,candidate_gt_retention,agreement_with_full,inlier_ratio,runtime_ms,has_nan,has_inf
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6d_ablation/stage6d_ablation_report.md:3` [doc] This is a controlled 3DMatch-mini ablation, not a full 3DMatch benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6d_ablation/stage6d_ablation_report.md:58` [doc] - controlled 3DMatch-mini, not full benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6e_registration/registration_mini_report.md:3` [doc] This is a controlled 3DMatch-mini registration-style metric, not an official registration benchmark.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6e_registration/registration_mini_report.md:5` [doc] | method | pairs | rotation error deg | translation error m | inlier ratio | recall |
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6e_registration/registration_mini_report.md:13` [metric_or_eval_reference] - SVD uses mini matched correspondences only; no RANSAC or official protocol is claimed.
+- `D:/coding/C/GMTracker/outputs/fgap_stage6_3dmatch_all/stage6e_registration/registration_mini_results.csv:1` [metric_or_eval_reference] pair_id,scene,method,k,probe_budget_nodes,num_correspondences,candidate_reduction,inlier_ratio,rotation_error_deg,translation_error_m,registration_recall,status
+- `D:/coding/C/GMTracker/overleaf_fapmatcher/tables/table_3dmatch_mini.tex:5` [doc] \begin{tabular}{lrrrrrr}
+- `D:/coding/C/GMTracker/overleaf_fapmatcher/tables/table_3dmatch_mini.tex:7` [metric_or_eval_reference] Method & Pairs & Cand. Red. & Retention & Acc. & RRE & RR \\
+- `D:/coding/C/GMTracker/overleaf_fapmatcher_submission_draft/tables/table_3dmatch_mini.tex:11` [metric_or_eval_reference] Original Graph Matching Pipeline & RR 0.2000 / RRE 30.5873 / RTE 0.6914 & 0.0000 & NA \\
+- `D:/coding/C/GMTracker/overleaf_fapmatcher_submission_draft/tables/table_3dmatch_mini.tex:12` [metric_or_eval_reference] Original FAPMatcher & RR 0.4000 / RRE 14.3329 / RTE 0.3702 & 0.9862 & NA \\
+- `D:/coding/C/GMTracker/overleaf_fapmatcher_submission_v2/tables/table_3dmatch_mini.tex:9` [metric_or_eval_reference] Full Matching & RR 0.2000 / RRE 30.5873 / RTE 0.6914 & 0.0000 & NA \\
+- `D:/coding/C/GMTracker/overleaf_fapmatcher_submission_v2/tables/table_3dmatch_mini.tex:11` [metric_or_eval_reference] Affinity Top-$k$ & RR 0.4000 / RRE 16.0255 / RTE 0.3624 & 0.9879 & NA \\
+- `D:/coding/C/GMTracker/overleaf_fapmatcher_submission_v2/tables/table_3dmatch_mini.tex:12` [metric_or_eval_reference] Sensitivity Top-$k$ & RR 0.4000 / RRE 14.3329 / RTE 0.3702 & 0.9862 & NA \\
+- `D:/coding/C/GMTracker/overleaf_fapmatcher_submission_v2/tables/table_3dmatch_mini.tex:17` [metric_or_eval_reference] \footnotesize{注：受控子集实验；非全量 3DMatch 评测。RRE 单位为 degree，RTE 单位为 meter。}
+
+## EXTERNAL_SUBSTITUTE
+
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/threedmatch_baseline_recovery.py:6` [code] "GeoTransformer",
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/threedmatch_baseline_recovery.py:7` [code] "geotransformer",
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/threedmatch_fapmatcher_integration_next.py:7` [code] next_action = "Run GeoTransformer/original graph matching smoke on local pairs, then attach full FAPMatcher with the same registration metric protocol."
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/threedmatch_fapmatcher_integration_next.py:11` [checkpoint_or_weight_reference] next_action = "Acquire GeoTransformer/original 3DMatch code, checkpoint, official eval, and overlap labels before claiming original 3DMatch reproduction."
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/threedmatch_fapmatcher_integration_next.py:12` [checkpoint_or_weight_reference] needs_approval = "approval required to clone/download GeoTransformer/checkpoints/3DMatch assets"
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/threedmatch_fapmatcher_integration_next.py:15` [code] "baseline": "GeoTransformer/original 3DMatch graph matching" if route == "ORIGINAL_BASELINE_INTEGRATION" else "3DMatch-mini proxy",
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/baseline_smoke_planner.py:35` [checkpoint_or_weight_reference] lines.append("- 3DMatch: GeoTransformer/original checkpoint remains unresolved.")
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/threedmatch_asset_acquisition.py:15` [code] "geotransformer",
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/threedmatch_asset_acquisition.py:16` [code] "GeoTransformer",
+- `D:/coding/C/GMTracker/experiments/fgap_stage17/run_stage17_original_track_search.py:48` [code] "GeoTransformer",
+- `D:/coding/C/GMTracker/experiments/fgap_stage6/README.md:4` [doc] It is not a full 3DMatch benchmark and does not train GeoTransformer, SuperPoint,
+- `D:/coding/C/GMTracker/experiments/fgap_stage9/original_experiment_inventory.py:16` [code] "GeoTransformer",
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/.gitignore:0` [other] .gitignore
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/LICENSE:0` [other] LICENSE
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/LICENSE:15` [other] THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/LICENSE:16` [other] IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:0` [doc] README.md
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:1` [doc] # Geometric Transformer for Fast and Robust Point Cloud Registration
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:5` [doc] [Geometric Transformer for Fast and Robust Point Cloud Registration](https://arxiv.org/abs/2202.06688).
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:11` [metric_or_eval_reference] We study the problem of extracting accurate correspondences for point cloud registration. Recent keypoint-free methods bypass the detection of repeatable keypoints which is difficult in low-overlap scenarios, showing great potential in registration. They seek correspondences over downsampled superpoints, which are then
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:17` [checkpoint_or_weight_reference] 2022.03.30: Code and pretrained models on KITTI and ModelNet40 release.
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:25` [checkpoint_or_weight_reference] 2022.02.14: Code and pretrained model on 3DMatch/3DLoMatch release.
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:32` [doc] # It is recommended to create a new environment
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/README.md:33` [doc] conda create -n geotransformer python==3.8
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/requirements.txt:0` [doc] requirements.txt
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:0` [code] setup.py
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:6` [code] name='geotransformer',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:10` [code] name='geotransformer.ext',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:12` [code] 'geotransformer/extensions/extra/cloud/cloud.cpp',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:13` [code] 'geotransformer/extensions/cpu/grid_subsampling/grid_subsampling.cpp',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:14` [code] 'geotransformer/extensions/cpu/grid_subsampling/grid_subsampling_cpu.cpp',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:15` [code] 'geotransformer/extensions/cpu/radius_neighbors/radius_neighbors.cpp',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:16` [code] 'geotransformer/extensions/cpu/radius_neighbors/radius_neighbors_cpu.cpp',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/setup.py:17` [code] 'geotransformer/extensions/pybind.cpp',
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/assets/teaser.png:0` [other] teaser.png
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/3DLoMatch.pkl:0` [other] 3DLoMatch.pkl
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/3DMatch.pkl:0` [other] 3DMatch.pkl
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/train.pkl:0` [other] train.pkl
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/val.pkl:0` [other] val.pkl
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/7-scenes-redkitchen/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/7-scenes-redkitchen/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/7-scenes-redkitchen/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_uc-scan3/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_uc-scan3/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_uc-scan3/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel1/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel1/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel1/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel3/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel3/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel3/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-mit_76_studyroom-76-1studyroom2/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-mit_76_studyroom-76-1studyroom2/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-mit_76_studyroom-76-1studyroom2/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DLoMatch/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/7-scenes-redkitchen/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/7-scenes-redkitchen/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/7-scenes-redkitchen/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_uc-scan3/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_uc-scan3/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_uc-scan3/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_umd-maryland_hotel1/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_umd-maryland_hotel1/gt.log:0` [other] gt.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_umd-maryland_hotel1/gt_overlap.log:0` [other] gt_overlap.log
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_umd-maryland_hotel3/gt.info:0` [other] gt.info
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/data/3DMatch/metadata/benchmarks/3DMatch/sun3d-hotel_umd-maryland_hotel3/gt.log:0` [other] gt.log
+

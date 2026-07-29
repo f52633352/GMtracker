@@ -1,0 +1,58 @@
+dataset,requirement_type,requirement,status,reason_category,detail
+MOT17,core_method,LLM Teacher,NOT_IMPLEMENTED,PREVIOUSLY_DEPRIORITIZED_BY_USER,"final MOT completion focused on metric alignment, not LLM/Student chain"
+MOT17,core_method,Student importance,NOT_IMPLEMENTED,PREVIOUSLY_DEPRIORITIZED_BY_USER,"final MOT completion focused on metric alignment, not LLM/Student chain"
+MOT17,core_method,importance vs sensitivity separation,PARTIALLY_IMPLEMENTED,,recovered controlled/proxy path; final MOT path lacks full LLM/Student chain
+MOT17,core_method,diffusion-style node forgetting,NOT_IMPLEMENTED,PREVIOUSLY_DEPRIORITIZED_BY_USER,"final MOT completion focused on metric alignment, not LLM/Student chain"
+MOT17,core_method,edge forgetting,PARTIALLY_IMPLEMENTED,,recovered controlled/proxy path; final MOT path lacks full LLM/Student chain
+MOT17,core_method,measured sensitivity,PARTIALLY_IMPLEMENTED,,recovered controlled/proxy path; final MOT path lacks full LLM/Student chain
+MOT17,core_method,sensitivity-weighted partition,PARTIALLY_IMPLEMENTED,,recovered controlled/proxy path; final MOT path lacks full LLM/Student chain
+MOT17,core_method,local matching / aggregation,IMPLEMENTED_WITH_CAVEAT,,controlled tracking output with candidate reduction
+MOT17,core_method,candidate reduction,IMPLEMENTED_WITH_CAVEAT,,controlled tracking output with candidate reduction
+MOT17,core_method,fresh metrics from actual retained IDs where applicable,NOT_IMPLEMENTED,PREVIOUSLY_DEPRIORITIZED_BY_USER,"final MOT completion focused on metric alignment, not LLM/Student chain"
+MOT17,metric,MOTA,FULLY_IMPLEMENTED,,present in patched ledger
+MOT17,metric,IDF1,FULLY_IMPLEMENTED,,present in patched ledger
+MOT17,metric,FP,FULLY_IMPLEMENTED,,present in patched ledger
+MOT17,metric,FN,FULLY_IMPLEMENTED,,present in patched ledger
+MOT17,metric,IDs,FULLY_IMPLEMENTED,,present in patched ledger
+MOT17,metric,Precision,FULLY_IMPLEMENTED,,present in patched ledger
+MOT17,metric,Recall,FULLY_IMPLEMENTED,,present in patched ledger
+MOT17,metric,HOTA,NOT_IMPLEMENTED,TOOL_UNAVAILABLE,controlled evaluator did not emit this metric
+MOT17,metric,MT,NOT_IMPLEMENTED,TOOL_UNAVAILABLE,controlled evaluator did not emit this metric
+MOT17,metric,ML,NOT_IMPLEMENTED,TOOL_UNAVAILABLE,controlled evaluator did not emit this metric
+ScanNet,core_method,LLM Teacher,IMPLEMENTED_WITH_CAVEAT,,adapter/no new API in Stage 19
+ScanNet,core_method,Student importance,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,importance vs sensitivity separation,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,diffusion-style node forgetting,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,edge forgetting,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,measured sensitivity,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,sensitivity-weighted partition,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,local matching / aggregation,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,candidate reduction,FULLY_IMPLEMENTED,,FAPMatcher-LoFTR chain used on same held-out split
+ScanNet,core_method,fresh metrics from actual retained IDs where applicable,IMPLEMENTED_WITH_CAVEAT,,same split metric-aligned evaluation; retained-ID concept applies primarily to 3DMatch raw correspondences
+ScanNet,metric,AUC@5,FULLY_IMPLEMENTED,,present in patched ledger
+ScanNet,metric,AUC@10,FULLY_IMPLEMENTED,,present in patched ledger
+ScanNet,metric,AUC@20,FULLY_IMPLEMENTED,,present in patched ledger
+ScanNet,metric,P,FULLY_IMPLEMENTED,,present in patched ledger
+ScanNet,metric,MS,FULLY_IMPLEMENTED,,present in patched ledger
+3DMatch,core_method,LLM Teacher,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,Student importance,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,importance vs sensitivity separation,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,diffusion-style node forgetting,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,edge forgetting,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,measured sensitivity,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,sensitivity-weighted partition,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,local matching / aggregation,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,candidate reduction,IMPLEMENTED_WITH_CAVEAT,,"implemented under CPU-smoke adapter, not official CUDA"
+3DMatch,core_method,fresh metrics from actual retained IDs where applicable,FULLY_IMPLEMENTED,,Stage 27-29 fresh metrics from actual retained raw correspondence IDs
+3DMatch,metric,PIR,NOT_IMPLEMENTED,METRIC_LABEL_UNAVAILABLE,exact PIR/overlap labels unavailable; PIR_proxy not used
+3DMatch,metric,FMR,FULLY_IMPLEMENTED,,present in patched ledger
+3DMatch,metric,IR,FULLY_IMPLEMENTED,,present in patched ledger
+3DMatch,metric,RR,FULLY_IMPLEMENTED,,present in patched ledger
+3DMatch,metric,RRE,FULLY_IMPLEMENTED,,present in patched ledger
+3DMatch,metric,RTE,FULLY_IMPLEMENTED,,present in patched ledger
+ScanNet,reproduction,original ScanNet/GMatcher track,NOT_IMPLEMENTED,ORIGINAL_REPO_OR_ASSET_NOT_FOUND,Stage 17/18 failed to locate official original track; external LoFTR baseline substituted
+3DMatch,reproduction,original 3DMatch/GeoTransformer official CUDA track,NOT_IMPLEMENTED,LOCAL_ENVIRONMENT_BLOCKED,official CUDA extension blocked by CPU torch/nvcc/CUDA_HOME/MSVC limitations; CPU-smoke adapter used
+MOT17,reproduction,MOT official benchmark if required,NOT_IMPLEMENTED,REPRO_COMMAND_MISSING,controlled subset completed; official MOTChallenge route not run
+all,reproduction,same-split baseline vs method,FULLY_IMPLEMENTED,,same split verified or locked for current evidence level
+3DMatch,reproduction,final locked rerun,FULLY_IMPLEMENTED,,Stage 32 3DMatch locked rerun matched ledger
+MOT17/ScanNet,reproduction,final locked rerun,PARTIALLY_IMPLEMENTED,REPRO_COMMAND_MISSING,Stage 32 could not rerun MOT/ScanNet due missing concrete final rerun commands

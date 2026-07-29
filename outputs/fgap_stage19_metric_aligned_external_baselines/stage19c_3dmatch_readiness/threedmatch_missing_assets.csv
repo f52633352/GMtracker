@@ -1,0 +1,5 @@
+baseline,asset,status
+GeoTransformer,checkpoint,missing_or_unresolved
+GeoTransformer,exact PIR labels,missing_or_unresolved
+FCGF,checkpoint,missing_or_unresolved
+FCGF,exact PIR labels,missing_or_unresolved

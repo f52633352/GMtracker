@@ -1,0 +1,6 @@
+baseline,module,available,status,blocker_type
+FCGF,torch,True,OK,
+FCGF,numpy,True,OK,
+FCGF,scipy,True,OK,
+FCGF,sklearn,True,OK,
+FCGF,MinkowskiEngine,False,ModuleNotFoundError: No module named 'MinkowskiEngine',BLOCKED_HEAVY_DEPENDENCY

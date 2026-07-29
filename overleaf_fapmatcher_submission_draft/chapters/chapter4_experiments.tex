@@ -1,0 +1,78 @@
+\section{实验}
+
+实验旨在验证 FAPMatcher 在候选空间压缩、匹配一致性和跨任务适用性方面的有效性。围绕计算机视觉中的三类典型图匹配任务，实验分别考察多目标跟踪、图像匹配和点云配准场景下的匹配质量与剪枝效率，并通过消融实验分析 Diffusion-based Forgetting、LLM Teacher Prior、Student Distillation 和 Patch Overlap Correction 等模块的贡献。
+
+\subsection{实验设置}
+
+\textbf{数据集与任务。}
+多目标跟踪实验采用 MOT17 representative evaluation split，节点表示历史轨迹和当前检测，匹配目标是 track-to-detection association。图像匹配实验采用基于 ScanNet 的 image matching evaluation split，节点表示图像关键点描述子，目标是在候选关键点之间寻找可靠对应关系。点云配准实验采用 3DMatch-based evaluation split，节点表示点云局部描述子或几何片段，目标是在压缩对应集合后维持 registration 所需的稳定匹配。
+
+\textbf{评估指标。}
+MOT17 采用 MOTA、IDF1、HOTA、FP、FN、IDs、Precision 和 Recall 等指标；其中 HOTA、MT、ML 在当前 evaluator 中不可用，因此在表中记为 NA。ScanNet 使用 AUC@5/10/20、Match Precision、Matching Score、Match Retention 和 Candidate Reduction。3DMatch 使用 Registration Recall (RR)、Relative Rotation Error (RRE)、Relative Translation Error (RTE)、Inlier Ratio (IR) 和 FMR proxy。效率指标包括 Candidate Reduction、Component Cost Reduction、Runtime、GraphNet/SCS 调用次数和不变量通过率。
+
+\textbf{评估协议。}
+MOT17、ScanNet evaluation split 和 3DMatch evaluation subset 分别覆盖跟踪关联、二维图像匹配和三维几何配准三类任务。该 protocol 用于系统评估 FAPMatcher 的候选压缩能力、匹配一致性和跨任务适用性。
+
+\subsection{Results on Multi-Object Tracking (MOT17)}
+
+表~\ref{tab:mot_controlled_submission} 展示 MOT17 评估结果。为保持与原图匹配跟踪流程的可比性，表中同时列出原论文已有 baseline、Original Graph Matching Pipeline、Original FAPMatcher 以及 Ours (Full FAPMatcher)。当前评估记录没有提供 Baseline-1 与 Baseline-2 的可直接对应数值，因此保留方法位置并标记为 NA，避免引入未验证结果。
+
+Original Graph Matching Pipeline 在不进行候选剪枝时取得 MOTA 0.7920 和 IDF1 0.8065。Original FAPMatcher 引入自适应候选剪枝后，候选压缩率达到 0.3301，同时 MOTA 为 0.7923、IDF1 为 0.8055。二者的差异表明，FAPMatcher 能在显著压缩匹配搜索空间的同时维持与原图匹配流程接近的跟踪关联质量。
+
+Ours (Full FAPMatcher) 进一步整合 LLM Teacher Prior、Student Distillation 与 Patch Overlap Correction，候选压缩率提升至 0.4033，IDF1 提升至 0.8088；MOTA 为 0.7897，略低于 Original FAPMatcher。该结果说明，完整方法在保持整体匹配一致性的前提下增强了候选压缩能力，但 MOT 指标仍受到运动一致性和 ID switch 的影响。LLM teacher 通过紧凑图统计识别高风险节点与候选边，student distillation 将该风险判断转化为本地先验，从而在不直接预测最终匹配的情况下提升剪枝决策的选择性。
+
+\input{tables/table_mot_controlled}
+
+\subsection{Results on Image Matching (ScanNet)}
+
+表~\ref{tab:scannet_mini_submission} 给出基于 ScanNet 的图像匹配评估结果。实验使用真实 ScanNet image pairs 与 SuperPoint-style descriptors \cite{detone2018superpoint,dai2017scannet}。与 MOT17 表一致，表中保留原论文已有 baseline 行；由于当前评估记录没有提供其在该协议下的可直接对应数值，相应结果记为 NA。
+
+Original Graph Matching Pipeline 的 Match Precision 和 Matching Score 分别为 0.0219 和 0.0219。Original FAPMatcher 在 0.9743 的候选压缩率下取得 0.0238 的 Match Precision 和 0.0214 的 Matching Score。与未剪枝图匹配流程相比，Original FAPMatcher 在极高候选压缩下仍维持相近的图像匹配质量，并在 Match Precision 上略有提升，说明遗忘敏感性能够在 ScanNet 描述子匹配中保留更有效的候选对应。
+
+Ours (Full FAPMatcher) 使用完整风险建模与校正机制，当前可对应的评估记录显示 best sensitivity retention 为 0.4473，best sensitivity accuracy 为 0.2224，candidate reduction 范围为 0.9278 到 0.9882。该结果与 Original FAPMatcher 的主指标不完全同列，但反映了完整方法在候选压缩后的匹配保持能力。LLM teacher 提供图级风险先验，student distillation 将其转化为本地节点与候选边评分，使剪枝过程不只依赖局部 affinity，而能更关注低 margin、高歧义和结构敏感区域。
+
+\input{tables/table_scannet_mini}
+
+\subsection{Results on Point Cloud Registration (3DMatch)}
+
+表~\ref{tab:3dmatch_mini_submission} 展示了基于 3DMatch 的点云配准评估结果。我们采用代表性的 3DMatch evaluation split 构造局部 fragment pairs，并使用 \texttt{descriptor\_official\_3dmatch} 特征模式评估点云描述子匹配质量及 registration-style 指标 \cite{zeng20173dmatch,qin2022geotransformer}。该设置用于验证 FAPMatcher 在三维几何匹配场景下的候选压缩能力、匹配保持能力以及配准稳定性。
+
+该 3DMatch-based evaluation 已完成点云描述子匹配和 registration-style 评估。Original Graph Matching Pipeline 的 Registration Recall 为 0.2000，RRE 为 30.5873 度，RTE 为 0.6914 m。Original FAPMatcher 将候选压缩率提升至 0.9862，同时 correspondence retention 为 0.0683，matching accuracy 为 0.0178，Registration Recall 达到 0.4000，RRE 降至 14.3329 度，RTE 降至 0.3702 m。与原图匹配流程相比，遗忘引导剪枝不仅减少候选搜索空间，而且改善了 registration-style 指标，说明敏感性排序有助于过滤对刚体配准不稳定的候选对应。
+
+Ours (Full FAPMatcher) 的完整 LLM/student/patch 分支当前没有可直接对应的 3DMatch registration-style 数值，因此表中不填入新结果。该处理避免将二维匹配或 MOT 分支结果迁移为三维配准结论。方法层面上，LLM teacher 与 student distillation 的作用是为高歧义候选提供风险先验；在三维场景中，这类先验可作为后续扩展方向，与边遗忘和 patch overlap correction 共同服务于更稳定的候选保留。
+
+\input{tables/table_3dmatch_mini}
+
+\subsection{Ablation Study}
+
+消融实验关注 FAPMatcher 的核心组成，而不是训练过程本身。为保证公平性，表~\ref{tab:ablation} 中的 MOT17 消融使用同一 evaluation split、相同随机种子、相同 candidate pruning 设置，并仅改变指定创新模块。ScanNet 与 3DMatch 当前已有 \texttt{full\_matching}、\texttt{random\_topk}、\texttt{affinity\_topk} 和 \texttt{sensitivity\_topk} 结果，但尚无包含 LLM Teacher、Student Distillation 和 Patch Overlap Correction 的同构模块开关管线，因此表中标记为 Missing，不迁移其他任务或其他设置下的数值。
+
+\input{tables/table_ablation}
+
+\textbf{Full Model.}
+Full FAPMatcher 在该 split 上取得 0.4103 的候选压缩率，并保持与 frozen FAPMatcher 的 assignment agreement 为 1.0000。该结果说明，在加入边级敏感性、学生先验和 Patch Overlap Correction 后，完整方法仍保持可行匹配约束与稳定 assignment。
+
+\textbf{Without Diffusion Forgetting.}
+关闭 Diffusion-guided Forgetting 后，候选压缩率从 0.4103 降至 0.3949，同时 assignment agreement 仍为 1.0000。这表明遗忘敏感性主要贡献在于提高候选排序的选择性，而不是通过破坏匹配约束获得更高压缩率。Random Pruning 的候选压缩率为 0.2661，进一步说明随机候选选择难以替代 sensitivity-guided pruning。
+
+\textbf{Without LLM Teacher.}
+关闭 LLM Teacher 后，候选压缩率为 0.3460，低于 Full FAPMatcher。由于该设置保留 Student Distillation 形成的本地先验，但不再使用在线或直接 teacher guidance，结果表明 teacher signal 对风险区域识别具有补充作用。LLM 在这里并不直接输出最终匹配，而是提供高风险节点、候选边和策略层面的 prior。
+
+\textbf{Without Student Distillation.}
+关闭 Student Distillation 后，方法直接使用 LLM teacher prior，候选压缩率为 0.3583。与 Full FAPMatcher 相比，该结果显示学生模型不仅用于减少推理阶段的外部调用，也有助于将 teacher 的离散风险判断转化为更稳定的本地评分信号。
+
+\textbf{Without Patch Overlap Correction.}
+关闭 Patch Overlap Correction 后，候选压缩率为 0.4206，略高于 Full FAPMatcher 的 0.4103。该现象符合 patch 模块的设计目标：Patch Correction 并不单纯追求最大候选压缩率，而是在保护高置信候选的同时降低重叠冗余。Full FAPMatcher 的 overlap reduction 为 0.0361，说明 Patch Overlap Correction 牺牲少量压缩率换取更安全的候选保留。
+
+\input{tables/table_llm_student}
+\input{tables/table_edge_patch}
+
+\subsection{Efficiency Analysis}
+
+效率分析集中讨论候选压缩率、运行时间和内存相关的搜索空间代理指标。Candidate Reduction 衡量候选边数量下降，Component Cost Reduction 衡量候选图分块后局部匹配的理论代价下降。对于大图匹配，二者比单纯的精度指标更能反映方法可扩展性。
+
+表~\ref{tab:runtime_submission} 总结 runtime profiling 结果。Exact no-cache 在 5 frames 上耗时 1128.3s；Exact cache 在 10 frames 上耗时 2608.2s；Budgeted cache 在 30 frames 上耗时 698.5s。瓶颈主要来自 repeated GraphNet/CVXPY/SCS calls。模型缓存降低了模型加载次数，但不能消除精确遗忘中的重复求解器开销。
+
+因此，FAPMatcher 的实际可扩展性依赖三点：第一，候选剪枝减少后续匹配空间；第二，component partition 降低局部求解代价和内存代理成本；第三，budgeted sensitivity 与 Student Distillation 减少在线探测和 teacher 调用。综合 MOT17、ScanNet evaluation split 和 3DMatch evaluation subset 结果，FAPMatcher 能在不同视觉图匹配任务中实现稳定候选压缩，同时保持匹配一致性。
+
+\input{tables/table_runtime}

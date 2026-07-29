@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{LLM Teacher 与 Student Distillation 结果。}
+\label{tab:llm_student_submission}
+\begin{tabular}{lrrrr}
+\toprule
+模型/方法 & 数据规模 & 主要指标 & 候选压缩率 & 一致性 \\
+\midrule
+LLM Teacher & 20 cases & parse success 1.0000 & NA & NA \\
+Node Student & 256 node rows & AUC 0.7964 / F1 0.7294 & NA & NA \\
+Edge Student & 848 edge rows & AUC 0.7238 / F1 0.0976 & NA & NA \\
+Strategy Student & 20 graph rows & Acc. 0.3333 / macro-F1 0.2500 & NA & NA \\
+No-LLM FAPMatcher & 6 held-out cases & invariant 1.0000 & 0.4531 & 1.0000 \\
+LLM Hybrid & 6 held-out cases & invariant 1.0000 & 0.5807 & 1.0000 \\
+Student Probe Selection & 6 held-out cases & invariant 1.0000 & 0.6589 & 1.0000 \\
+Student Candidate Prior & 6 held-out cases & invariant 1.0000 & 0.6641 & 1.0000 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：LLM 仅作为 compact graph summary 上的风险教师先验，不直接输出最终匹配。Teacher API 成本约为 \$0.0203。}
+\end{table}

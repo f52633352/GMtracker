@@ -1,0 +1,2 @@
+method,num_sequences,MOTA,IDF1,FP,FN,IDs,CandidateReduction,Precision,Recall,HOTA,result_type
+baseline_full_gm_adapter,5,0.7330010478925109,0.779662710632816,0.0,1414.0,30.0,0.0,1.0,0.0,UNAVAILABLE_TRACK_EVAL_NOT_RUN,controlled_subset_same_metric_table

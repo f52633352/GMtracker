@@ -1,0 +1,5 @@
+method,num_pairs,mean_runtime_sec,total_runtime_sec,mean_num_subgraphs,local_matching_success_rate,aggregation_success_rate
+AffinityPartition-Ablation,3,0.5734018332635363,1.7202054997906089,8.0,1.0,1.0
+RandomPartition-Ablation,3,0.5582948333273331,1.6748844999819994,8.0,1.0,1.0
+SensitivityPartition-Proxy,3,0.5724801332689822,1.7174403998069465,8.0,1.0,1.0
+UnpartitionedGraphNet,3,2.9853872999859354,8.956161899957806,1.0,1.0,1.0

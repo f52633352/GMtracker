@@ -1,0 +1,22 @@
+{
+  "recommendation": "FREEZE_NOW_WITH_CAVEATS",
+  "caveats": [
+    "controlled/external/CPU-smoke only",
+    "no official/SOTA/full benchmark claims"
+  ],
+  "blocking_gaps": [],
+  "optional_strengthening_gaps": [
+    "MOT official TrackEval/HOTA/MT/ML",
+    "original ScanNet/GMatcher track",
+    "official GeoTransformer CUDA extension",
+    "exact 3DMatch PIR labels",
+    "concrete MOT/ScanNet locked rerun commands"
+  ],
+  "forbidden_claims": [
+    "official MOTChallenge benchmark",
+    "official 3DMatch reproduction",
+    "original GMatcher/official GeoTransformer reproduction",
+    "SOTA",
+    "full benchmark completion"
+  ]
+}

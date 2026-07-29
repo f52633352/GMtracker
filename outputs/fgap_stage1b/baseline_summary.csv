@@ -1,0 +1,3 @@
+case_id,seed,mode,n_src,n_tgt,checkpoint_mode,use_reranking,solver_status,solver_time_ms,clean_accuracy,score_map_min,score_map_max,score_map_mean,has_nan,has_inf
+seed0_easy_n4_rerank0,0,easy,4,4,identity_cross_graph_no_checkpoint,False,cpu_scs_fallback,18.699900014325976,1.0,0.1751217246055603,0.40223222970962524,0.25,False,False
+seed0_ambiguous_n4_rerank0,0,ambiguous,4,4,identity_cross_graph_no_checkpoint,False,cpu_scs_fallback,11.614000017289072,1.0,0.16460870206356049,0.4271480143070221,0.25,False,False

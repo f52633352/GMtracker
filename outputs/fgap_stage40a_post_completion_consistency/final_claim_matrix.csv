@@ -1,0 +1,5 @@
+claim,status
+MOT controlled subset metric package includes MT/ML,SUPPORTED
+ScanNet locked rerun external baseline confirmed,SUPPORTED
+3DMatch PIR_proxy completed for CPU-smoke,SUPPORTED
+official benchmark/SOTA/full reproduction,NOT_ALLOWED

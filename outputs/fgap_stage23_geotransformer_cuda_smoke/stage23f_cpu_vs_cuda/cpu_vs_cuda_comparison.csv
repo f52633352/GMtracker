@@ -1,0 +1,2 @@
+FMR,IR,PIR,PIR_proxy,RR,RRE,RTE,method,num_inliers,num_matches,num_pairs
+0.2,0.013228257810301153,NA,NA,0.2,15.465307282246238,0.4575994493270352,GeoTransformer CPU-smoke adapter,47.0,4408.8,5

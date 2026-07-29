@@ -1,0 +1,28 @@
+dataset,required_metric,present_in_patched_table,computed_in_previous_stage,source_stage,source_file,exact_value_if_available,unavailable_reason,table_target
+MOT17,IDF1,True,True,Stage37F/37E/38D,patched stage artifacts,0.7796627106328159; 0.7786159089044318; 0.7811231172656364,,main_or_supplemental
+MOT17,HOTA,True,True,Stage37F/37E/38D,patched stage artifacts,79.962; 79.799; 78.597,,main_or_supplemental
+MOT17,MOTA,True,True,Stage37F/37E/38D,patched stage artifacts,0.7330010478925109; 0.7333430548852284; 0.7253153373766115,,main_or_supplemental
+MOT17,MT,True,True,Stage37F/37E/38D,patched stage artifacts,43; 43; 43,,main_or_supplemental
+MOT17,ML,True,True,Stage37F/37E/38D,patched stage artifacts,8; 8; 8,,main_or_supplemental
+MOT17,FP,True,True,Stage37F/37E/38D,patched stage artifacts,0.0; 0.0; 0.0,,main_or_supplemental
+MOT17,FN,True,True,Stage37F/37E/38D,patched stage artifacts,707.0; 707.0; 707.0,,main_or_supplemental
+MOT17,IDs / IDSw,True,True,Stage37F/37E/38D,patched stage artifacts,15.0; 14.0; 50.0,,main_or_supplemental
+MOT17,AssA,True,True,Stage37F/37E/38D,patched stage artifacts,84.972; 84.352; 82.196,,main_or_supplemental
+MOT17,DetA,True,True,Stage37F/37E/38D,patched stage artifacts,75.248; 75.492; 75.156,,main_or_supplemental
+MOT17,LocA,True,True,Stage37F/37E/38D,patched stage artifacts,99.794; 99.824; 99.909,,main_or_supplemental
+MOT17,FPS,True,False,Stage37F/37E/38D,patched stage artifacts,NOT_RECORDED; NOT_RECORDED; NOT_RECORDED,NOT_RECORDED,main_or_supplemental
+MOT17,Candidate Reduction,True,True,Stage37F/37E/38D,patched stage artifacts,0.0; 0.33008025653508455; 0.4979337026290337,,main_or_supplemental
+ScanNet,AUC@5,True,True,Stage37C,patched stage artifacts,23.96804535100159; 38.11099442780858,,main_or_supplemental
+ScanNet,AUC@10,True,True,Stage37C,patched stage artifacts,49.96746382726304; 60.72216388057095,,main_or_supplemental
+ScanNet,AUC@20,True,True,Stage37C,patched stage artifacts,66.65039858029819; 72.02774860695216,,main_or_supplemental
+ScanNet,P,True,True,Stage37C,patched stage artifacts,61.50829576922657; 73.4875299265299,,main_or_supplemental
+ScanNet,MS,True,True,Stage37C,patched stage artifacts,61.50829576922657; 64.3006781693149,,main_or_supplemental
+ScanNet,Candidate Reduction,True,True,Stage37C,patched stage artifacts,0.0; 0.24996957783372645,,main_or_supplemental
+3DMatch,PIR,True,False,Stage39A/29,patched stage artifacts,UNAVAILABLE_EXACT_LABELS_NOT_FOUND; UNAVAILABLE_EXACT_LABELS_NOT_FOUND; UNAVAILABLE_EXACT_LABELS_NOT_FOUND,EXACT_LABELS_UNAVAILABLE,main_or_supplemental
+3DMatch,PIR_proxy,True,True,Stage39A/29,patched stage artifacts,0.01723592887066461; 0.017899961829385594; 0.01798226546052337,,main_or_supplemental
+3DMatch,FMR,True,True,Stage39A/29,patched stage artifacts,0.0875; 0.0875; 0.0875,,main_or_supplemental
+3DMatch,IR,True,True,Stage39A/29,patched stage artifacts,0.01723592887066461; 0.017899961829385594; 0.01798226546052337,,main_or_supplemental
+3DMatch,RR,True,True,Stage39A/29,patched stage artifacts,0.125; 0.125; 0.125,,main_or_supplemental
+3DMatch,RRE,True,True,Stage39A/29,patched stage artifacts,36.12678312393387; 40.15979180148134; 40.176295778496694,,main_or_supplemental
+3DMatch,RTE,True,True,Stage39A/29,patched stage artifacts,0.7538280309532174; 0.7893939254897491; 0.787467209166634,,main_or_supplemental
+3DMatch,Candidate Reduction,True,True,Stage39A/29,patched stage artifacts,0.0; 0.5000054952372347; 0.5999977627442525,,main_or_supplemental

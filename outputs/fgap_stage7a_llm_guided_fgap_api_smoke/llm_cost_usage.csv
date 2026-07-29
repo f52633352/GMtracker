@@ -1,0 +1,4 @@
+case_id,request_sent,status,requested_model,response_model,model_fallback_used,prompt_chars,estimated_input_tokens,estimated_output_tokens,estimated_cost_usd,actual_prompt_tokens,actual_completion_tokens,actual_total_tokens,actual_cost_usd,cumulative_estimated_cost_usd,cumulative_actual_or_estimated_cost_usd
+MOT17-05_frame2_n4_case0,True,ok,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,False,3824,956.0,500.0,0.0011824000000000001,1267,194,1461,0.0008171999999999999,0.0011824000000000001,0.0008171999999999999
+MOT17-09_frame2_n6_case0,True,ok,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,False,4722,1180.5,500.0,0.0012722,1598,182,1780,0.0009304000000000001,0.0024546000000000004,0.0017476
+MOT17-10_frame2_n8_case0,True,ok,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,False,5611,1402.75,500.0,0.0013611,1922,230,2152,0.0011368,0.0038157000000000004,0.0028844

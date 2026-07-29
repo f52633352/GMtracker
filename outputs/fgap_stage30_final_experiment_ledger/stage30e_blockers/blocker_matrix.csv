@@ -1,0 +1,6 @@
+blocker,impact,resolution,required_for_current_paper_target,estimated_risk
+official 3DMatch GeoTransformer CUDA extension,Prevents official GeoTransformer/3DMatch benchmark claim.,Use CUDA-capable Linux/WSL or install supported CUDA/NVCC/MSVC route with approval.,"no, if CPU-smoke claims are acceptable",high
+exact PIR labels unavailable,Prevents exact PIR reporting; PIR remains unavailable rather than proxy.,Locate official overlap labels or implement clearly labeled proxy only.,"no for CPU-smoke, yes for official-style 3DMatch PIR",medium
+original ScanNet/GMatcher assets unavailable,Prevents original GMatcher reproduction or improvement claim.,"Acquire author/original experiment code, checkpoints, configs, and eval scripts.","no, if LoFTR external-baseline framing is acceptable",high
+MOT official benchmark not run,MOT evidence remains controlled-subset only; HOTA unavailable.,Run official MOTChallenge/TrackEval protocol if needed.,depends on desired MOT claim strength,medium
+3DMatch remains CPU-smoke,No official benchmark/full benchmark/original reproduction claim.,Resolve official extension and official evaluation assets.,"no, if clearly labeled CPU-smoke",medium

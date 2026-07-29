@@ -1,0 +1,2 @@
+task,status,status_label,reason,official_or_original_gmatcher
+ScanNet,SCANNET_RERUN_NOT_AVAILABLE,SCANNET_LOFTR_METRIC_ALIGNED_EXTERNAL_BASELINE,Stage 31 reproducibility package does not include a concrete final ScanNet locked rerun command.,False

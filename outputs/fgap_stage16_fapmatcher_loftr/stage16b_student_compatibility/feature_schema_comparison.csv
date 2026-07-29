@@ -1,0 +1,3 @@
+schema,features,source
+Stage11_ScanNet_Student,degree;best_affinity;affinity_std,candidate graph node_affinity
+Stage16_LoFTR_Graph,degree;best_affinity;affinity_std,LoFTR candidate graph node_affinity

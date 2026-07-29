@@ -1,0 +1,336 @@
+# ScanNet Track Candidates
+
+Total relevant-ish hits: 3190
+
+## ORIGINAL_TRACK_CANDIDATE
+
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/cvxpy_scs_backend_shim.py:0` [code] cvxpy_scs_backend_shim.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:0` [code] diffusion_node_forgetting.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:90` [code] from experiments.fgap_gmatcher_mini.gmatcher_fapmatcher_adapter import ScanNetGraph
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/diffusion_node_forgetting.py:92` [code] return ScanNetGraph(
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:0` [code] edge_forgetting.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:7` [code] from experiments.fgap_gmatcher_mini.gmatcher_fapmatcher_adapter import ScanNetGraph
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/edge_forgetting.py:37` [code] forgotten_graph = ScanNetGraph(
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/forgetting_probe_selector.py:0` [code] forgetting_probe_selector.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:0` [code] gmatcher_adapter_contract.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:5` [checkpoint_or_weight_reference] def build_gmatcher_adapter_contract(checkpoint_path: str | None = None) -> Dict[str, object]:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:6` [checkpoint_or_weight_reference] ckpt = checkpoint_path or "experiments/static/params/0001/params.pt"
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:26` [checkpoint_or_weight_reference] "checkpoint_path": ckpt,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:27` [checkpoint_or_weight_reference] "checkpoint_exists": os.path.exists(ckpt),
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:43` [checkpoint_or_weight_reference] "checkpoint trained for MOT association",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:48` [checkpoint_or_weight_reference] "No native ScanNet/GMatcher checkpoint is present; available checkpoint is MOT GMTracker params.pt.",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_adapter_contract.py:56` [code] lines = ["# GMatcher / GMTracker Adapter Contract", ""]
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:0` [code] gmatcher_fapmatcher_adapter.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:10` [code] from experiments.fgap_gmatcher_mini.cvxpy_scs_backend_shim import CvxpySCSBackendShim
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:23` [checkpoint_or_weight_reference] checkpoint_path: str = ""
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:51` [code] class ScanNetGraph:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:104` [code] def subset(self, node_indices0: Sequence[int], node_indices1: Sequence[int]) -> "ScanNetGraph":
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:107` [code] sub = ScanNetGraph(
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:215` [code] class GMatcherMiniAdapter:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:219` [code] or SuperGlue filtering as GMatcher. ScanNet image-pair graph construction is not
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/gmatcher_fapmatcher_adapter.py:228` [checkpoint_or_weight_reference] checkpoint_path: Optional[str] = None,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/local_subgraph_matching.py:0` [code] local_subgraph_matching.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/local_subgraph_matching.py:15` [code] def run_local_gmatcher(adapter, graph, subgraph: Dict[str, object]) -> Dict[str, object]:
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/local_subgraph_matching.py:75` [code] local_results = [run_local_gmatcher(adapter, graph, subgraph) for subgraph in subgraphs]
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/match_aggregation.py:0` [code] match_aggregation.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:0` [code] proxy_metric_analysis.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:7` [code] from experiments.fgap_gmatcher_mini.sensitivity_partition import build_partition_graph, partition_by_sensitivity
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:8` [metric_or_eval_reference] from experiments.fgap_stage4.scannet_pose_metrics import evaluate_correspondences, pose_auc
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:21` [metric_or_eval_reference] return evaluate_correspondences(k0, k1, meta.K0, meta.K1, meta.T_0to1, total_keypoints0=len(graph.keypoints0))
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:31` [metric_or_eval_reference] auc5, auc10, auc20 = pose_auc(errors, [5, 10, 20])
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:40` [metric_or_eval_reference] "AUC@5": auc5,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:41` [metric_or_eval_reference] "AUC@10": auc10,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/proxy_metric_analysis.py:42` [metric_or_eval_reference] "AUC@20": auc20,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:0` [doc] README.md
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:1` [doc] # FAPMatcher / GMatcher-mini Method Fidelity
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:13` [doc] 7. frozen original GMatcher / GMTracker local subgraph matching,
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:22` [doc] - SuperGlue filtering is not Full FAPMatcher.
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:25` [doc] - Hungarian / greedy / nearest-neighbor matching is not a replacement for frozen GMatcher.
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:36` [doc] python experiments\fgap_gmatcher_mini\run_method_fidelity_audit.py `
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:37` [doc] --output_dir outputs\fgap_gmatcher_mini
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:43` [doc] python experiments\fgap_gmatcher_mini\run_gmatcher_fapmatcher_scannet_mini.py `
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/README.md:48` [doc] --output_dir outputs\fgap_gmatcher_mini
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:0` [code] run_clean_vs_forgotten_sensitivity.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:15` [code] from experiments.fgap_gmatcher_mini.diffusion_node_forgetting import (
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:20` [code] from experiments.fgap_gmatcher_mini.edge_forgetting import apply_edge_forgetting
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:21` [code] from experiments.fgap_gmatcher_mini.forgetting_probe_selector import select_edge_probe_targets, select_node_probe_targets
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:22` [code] from experiments.fgap_gmatcher_mini.gmatcher_fapmatcher_adapter import GMatcherMiniAdapter
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:23` [code] from experiments.fgap_gmatcher_mini.run_gmatcher_adapter_backend_unblock import (
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:32` [code] from experiments.fgap_gmatcher_mini.sensitivity_estimator import estimate_edge_sensitivity, estimate_node_sensitivity
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:33` [code] from experiments.fgap_gmatcher_mini.teacher_student_importance import (
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_clean_vs_forgotten_sensitivity.py:178` [code] adapter = GMatcherMiniAdapter(
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:0` [code] run_gmatcher_adapter_backend_unblock.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:15` [code] from experiments.fgap_gmatcher_mini.gmatcher_fapmatcher_adapter import GMatcherMiniAdapter
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:16` [code] from experiments.fgap_gmatcher_mini.local_subgraph_matching import extract_local_subgraph, run_all_local_subgraphs
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:279` [checkpoint_or_weight_reference] parser.add_argument("--pair_list", default="external/SuperGluePretrainedNetwork/assets/scannet_sample_pairs_with_gt.txt")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:280` [code] parser.add_argument("--descriptor_npz_dir", default="outputs/fgap_stage4d_scannet_descriptor_mini/descriptor_npz")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:287` [checkpoint_or_weight_reference] parser.add_argument("--checkpoint_path", default="experiments/static/params/0001/params.pt")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:288` [code] parser.add_argument("--output_dir", default="outputs/fgap_gmatcher_mini")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:310` [code] path = os.path.join(output_dir, "gmatcher_fapmatcher_method_fidelity_report.md")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_backend_unblock.py:314` [code] text = text.replace("- original local GMatcher adapter missing\n", "")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:0` [code] run_gmatcher_adapter_verification.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:15` [code] from experiments.fgap_gmatcher_mini.gmatcher_adapter_contract import build_gmatcher_adapter_contract, contract_to_markdown
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:16` [code] from experiments.fgap_gmatcher_mini.gmatcher_fapmatcher_adapter import GMatcherMiniAdapter
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:17` [code] from experiments.fgap_gmatcher_mini.local_subgraph_matching import extract_local_subgraph, run_all_local_subgraphs
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:18` [code] from experiments.fgap_gmatcher_mini.match_aggregation import aggregate_local_matches_with_policy
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:30` [checkpoint_or_weight_reference] "checkpoint_path",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:124` [checkpoint_or_weight_reference] "checkpoint_path": adapter.checkpoint_path or "",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:245` [checkpoint_or_weight_reference] parser.add_argument("--pair_list", default="external/SuperGluePretrainedNetwork/assets/scannet_sample_pairs_with_gt.txt")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_adapter_verification.py:246` [code] parser.add_argument("--descriptor_npz_dir", default="outputs/fgap_stage4d_scannet_descriptor_mini/descriptor_npz")
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:0` [code] run_gmatcher_fapmatcher_scannet_mini.py
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:15` [code] from experiments.fgap_gmatcher_mini.gmatcher_fapmatcher_adapter import GMatcherMiniAdapter, StrictMethodBlocker
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:16` [code] from experiments.fgap_gmatcher_mini.scannet_pose_metrics import load_pair_metadata, pair_id_from_names
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:17` [code] from experiments.fgap_gmatcher_mini.teacher_student_importance import audit_teacher_student_availability
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:34` [metric_or_eval_reference] "method", "method_variant", "valid_for_main_result", "invalid_reason", "num_pairs", "AUC@5", "AUC@10",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:35` [metric_or_eval_reference] "AUC@20", "P", "MS", "Cand.Red.", "original_solver_used_rate", "fallback_solver_used_rate",
+- `D:/coding/C/GMTracker/experiments/fgap_gmatcher_mini/run_gmatcher_fapmatcher_scannet_mini.py:85` [code] "graph_builder": "scannet_descriptor_pair_graph",
+
+## METRIC_UTILITY_ONLY
+
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/collect_paper_metric_tables.py:101` [metric_or_eval_reference] "original_paper_metric_entries": "AUC@5; AUC@10; AUC@20; Match Precision; Matching Score",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/collect_paper_metric_tables.py:102` [metric_or_eval_reference] "our_metric_entries_available": "AUC@5/10/20 best-effort when OpenCV pose estimation succeeds; Match Precision; Matching Score; candidate reduction; retention; accuracy",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_scannet_paper_metrics.py:118` [metric_or_eval_reference] def pose_auc(errors: Sequence[float], thresholds: Sequence[float]) -> List[float]:
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_scannet_paper_metrics.py:248` [metric_or_eval_reference] auc5, auc10, auc20 = pose_auc(pose_errors, [5.0, 10.0, 20.0])
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_scannet_paper_metrics.py:259` [metric_or_eval_reference] "setting": "stage4e_descriptor_ablation_best_effort_pose_auc",
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_reproduction_runner.py:18` [metric_or_eval_reference] for key in ["AUC@5", "AUC@10", "AUC@20", "P", "MS", "Cand.Red."]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_reproduction_runner.py:26` [metric_or_eval_reference] for metric in ["AUC@5", "AUC@10", "AUC@20", "P", "MS"]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_reproduction_runner.py:55` [metric_or_eval_reference] - AUC@5/10/20: {baseline_summary.get('AUC@5')}/{baseline_summary.get('AUC@10')}/{baseline_summary.get('AUC@20')}
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_reproduction_runner.py:61` [metric_or_eval_reference] - AUC@5/10/20: {fap_summary.get('AUC@5')}/{fap_summary.get('AUC@10')}/{fap_summary.get('AUC@20')}
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_partition.py:94` [metric_or_eval_reference] return max(valid, key=lambda r: (float(r["AUC@20"]), float(r["AUC@10"]), float(r["AUC@5"]), float(r["P"]), float(r["MS"]), float(r["Cand.Red."])))
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_sanity_baselines.py:98` [metric_or_eval_reference] for key in ["AUC@5", "AUC@10", "AUC@20", "P", "MS", "Cand.Red."]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage12/scannet_reproduction_and_fapmatcher.py:11` [metric_or_eval_reference] "AUC@5": dash.get("baseline_auc5", 0.0),
+- `D:/coding/C/GMTracker/experiments/fgap_stage12/scannet_reproduction_and_fapmatcher.py:26` [metric_or_eval_reference] "AUC@5": m.get("AUC@5", 0.0),
+- `D:/coding/C/GMTracker/experiments/fgap_stage4/scannet_pose_metrics.py:126` [metric_or_eval_reference] def pose_auc(errors: Sequence[float], thresholds: Sequence[float]) -> List[float]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/README.md:17` [metric_or_eval_reference] 9. ScanNet paper-style AUC@5/10/20, P, MS, and candidate reduction.
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/run_stage8h_strict_metric_improvement.py:19` [metric_or_eval_reference] from experiments.fgap_stage4.scannet_pose_metrics import load_pair_metadata, pair_id_from_names, pose_auc
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/run_stage8_strict_fidelity_scannet.py:20` [metric_or_eval_reference] from experiments.fgap_stage4.scannet_pose_metrics import evaluate_correspondences, load_pair_metadata, pair_id_from_names, pose_auc
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/scannet_match_quality_recovery.py:53` [metric_or_eval_reference] return max(valid, key=lambda r: (float(r["AUC@20"]), float(r["AUC@10"]), float(r["AUC@5"]), float(r["P"]), float(r["MS"])))
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/scannet_paper_metrics_strict.py:6` [metric_or_eval_reference] pose_auc,
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/scannet_performance_optimization.py:78` [metric_or_eval_reference] return max(valid, key=lambda r: (float(r["AUC@20"]), float(r["AUC@10"]), float(r["AUC@5"]), float(r["P"]), float(r["MS"])))
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/strict_metric_diagnostics.py:7` [metric_or_eval_reference] from experiments.fgap_stage4.scannet_pose_metrics import evaluate_correspondences, pose_auc
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/strict_metric_diagnostics.py:24` [metric_or_eval_reference] auc5, auc10, auc20 = pose_auc([float(r["pose_error_max"]) for r in selected], [5, 10, 20])
+- `D:/coding/C/GMTracker/experiments/fgap_stage8/strict_metric_diagnostics.py:28` [metric_or_eval_reference] "AUC@5": auc5,
+- `D:/coding/C/GMTracker/experiments/fgap_stage9/original_experiment_inventory.py:28` [metric_or_eval_reference] "pose_auc",
+- `D:/coding/C/GMTracker/experiments/fgap_stage9/reproduction_gap_analysis.py:10` [metric_or_eval_reference] - Stage8L balanced FAPMatcher: AUC@5/10/20=0.0/0.0/0.0, P/MS=21.875/21.875, Candidate Reduction=0.5.
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/geotransformer/modules/registration/matching.py:20` [metric_or_eval_reference] r"""Extract the indices of correspondences from matching scores matrix (max selection).
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/geotransformer/modules/registration/matching.py:74` [metric_or_eval_reference] r"""Extract the indices of correspondences from matching scores matrix (thresholding selection).
+- `D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer/geotransformer/modules/registration/matching.py:104` [metric_or_eval_reference] r"""Extract the indices of correspondences from matching scores matrix (global top-k selection).
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/paper_metric_aligned_report.md:26` [metric_or_eval_reference] | method | max keypoints | k | probe | AUC@5 | AUC@10 | AUC@20 | MatchPrecision | MatchingScore | reduction | retention | accuracy |
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:2` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,full_matching,15,64,0,4,NA,NA,NA,0.026041666666666668,0.026041666666666668,0.0,1.0,0.22144274376417233,1.0,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe_budget_nodes=8; MatchingScore uses correct_match
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:3` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,random_topk,15,64,1,4,NA,NA,NA,0.0,0.0,0.9767252604166666,0.01020408163265306,0.0,0.010014316987961045,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe_budget_nodes=8; MatchingScore uses correct_matches/s
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:4` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,affinity_topk,15,64,1,4,NA,NA,NA,0.028506911217437536,0.020833333333333332,0.9745279947916666,0.3206490929705215,0.11600056689342404,0.3578790779324948,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe_bud
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:5` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,sensitivity_topk,15,64,1,4,NA,NA,NA,0.03678380014784686,0.026041666666666668,0.9732421875,0.29308390022675734,0.22243480725623582,0.35223863660870575,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe_budge
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:6` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,full_matching,15,64,0,8,NA,NA,NA,0.026041666666666668,0.026041666666666668,0.0,1.0,0.22144274376417233,1.0,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe_budget_nodes=8; MatchingScore uses correct_match
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:7` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,random_topk,15,64,1,8,NA,NA,NA,0.005080721747388414,0.004166666666666667,0.9767740885416667,0.024305555555555556,0.024305555555555556,0.01004387215440307,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe_b
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:8` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,affinity_topk,15,64,1,8,NA,NA,NA,0.028506911217437536,0.020833333333333332,0.9745279947916666,0.3206490929705215,0.11600056689342404,0.3578790779324948,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe_bud
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics.csv:9` [metric_or_eval_reference] stage4e_descriptor_ablation_best_effort_pose_auc,sensitivity_topk,15,64,1,8,NA,NA,NA,0.036594469794357806,0.026041666666666668,0.9732259114583334,0.29308390022675734,0.22243480725623582,0.3522605556179665,partial_paper_aligned,"AUC not computed for ablation-only row; pose AUC restricted to max_keypoints=128, k=2, probe
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics_report.md:9` [metric_or_eval_reference] - Match Precision and Matching Score use controlled GT-match labels from existing descriptor `.npz` files.
+- `D:/coding/C/GMTracker/outputs/fgap_paper_metric_aligned/scannet_paper_metrics_report.md:11` [metric_or_eval_reference] | method | max kpts | k | probe | AUC@5 | AUC@10 | AUC@20 | precision | matching score | reduction | retention | accuracy |
+- `D:/coding/C/GMTracker/outputs/fgap_stage10_original_baseline_reproduction/stage10b_scannet_baseline/scannet_baseline_reproduction_report.md:7` [metric_or_eval_reference] - AUC@5: 11.66140174635457
+- `D:/coding/C/GMTracker/outputs/fgap_stage10_original_baseline_reproduction/stage10b_scannet_baseline/scannet_baseline_summary.csv:1` [metric_or_eval_reference] num_pairs,AUC@5,AUC@10,AUC@20,P,MS,baseline,num_valid_pairs,result_type
+- `D:/coding/C/GMTracker/outputs/fgap_stage10_original_baseline_reproduction/stage10c_gap_analysis/baseline_vs_stage8_fapmatcher.csv:2` [metric_or_eval_reference] AUC@5,11.66140174635457,0.0,-11.66140174635457
+- `D:/coding/C/GMTracker/outputs/fgap_stage10_original_baseline_reproduction/stage10c_gap_analysis/scannet_reproduction_gap_report.md:7` [metric_or_eval_reference] - AUC@5/10/20: 11.66140174635457/22.520842399521353/27.927087866427343
+- `D:/coding/C/GMTracker/outputs/fgap_stage10_original_baseline_reproduction/stage10c_gap_analysis/scannet_reproduction_gap_report.md:13` [metric_or_eval_reference] - AUC@5/10/20: 0.0/0.0/0.0
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_dashboard.json:6` [metric_or_eval_reference] "AUC@5": 23.606352857116484,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_dashboard.json:16` [metric_or_eval_reference] "AUC@5": 23.606352857116484,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_report.md:5` [metric_or_eval_reference] - full_fapmatcher_sg_metrics: {'num_pairs': 6, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'Full FAPMatcher-SG', 'Cand.Red.': 0.9979756673177084}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_report.md:7` [metric_or_eval_reference] - confidence_top_p_metrics: {'num_pairs': 6, 'AUC@5': 9.371961503061485, 'AUC@10': 18.523883628768072, 'AUC@20': 37.65994197278385, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'confidence_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_report.md:8` [metric_or_eval_reference] - descriptor_top_p_metrics: {'num_pairs': 6, 'AUC@5': 17.733119379221744, 'AUC@10': 30.955338853991453, 'AUC@20': 44.87198496489413, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'descriptor_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_report.md:9` [metric_or_eval_reference] - spatial_uniform_pruning_metrics: {'num_pairs': 6, 'AUC@5': 8.792422980876747, 'AUC@10': 21.090041077540207, 'AUC@20': 35.41795793428387, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'spatial_uniform', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_report.md:10` [metric_or_eval_reference] - random_pruning_metrics_mean_std: {'method': 'random_pruning_mean_std', 'num_seeds': 5, 'AUC@5_mean': 0.0, 'AUC@5_std': 0.0, 'AUC@10_mean': 13.617009258471843, 'AUC@10_std': 3.1155155010619864, 'AUC@20_mean': 32.7395251529756, 'AUC@20_std': 5.606788366739966, 'P_mean': 98.70064967516242, 'P_std': 0.0, 'MS_mean': 25.65
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_a_sanity_baselines/sanity_baseline_summary.csv:1` [metric_or_eval_reference] num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.,mean_retained_matches,num_seeds,AUC@5_mean,AUC@5_std,AUC@10_mean,AUC@10_std,AUC@20_mean,AUC@20_std,P_mean,P_std,MS_mean,MS_std,Cand.Red._mean,Cand.Red._std
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_b_component_ablation/component_ablation_summary.csv:1` [metric_or_eval_reference] num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.
+- `D:/coding/C/GMTracker/outputs/fgap_stage11b_fapmatcher_sg_ablation/stage11b_d_all9_robustness/all9_summary.csv:1` [metric_or_eval_reference] num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_dashboard.json:11` [metric_or_eval_reference] "AUC@5": 23.606352857116484,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_dashboard.json:21` [metric_or_eval_reference] "AUC@5": 11.317391112823435,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_dashboard.json:35` [metric_or_eval_reference] "AUC@5": 23.606352857116484,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_report.md:10` [metric_or_eval_reference] - sg_matches_only_metrics: {'num_pairs': 6.0, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'Full FAPMatcher-SG', 'Cand.Red.': 0.9979756673177084}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_report.md:11` [metric_or_eval_reference] - expanded_fapmatcher_metrics: {'num_pairs': 6, 'AUC@5': 11.317391112823435, 'AUC@10': 13.99202888974505, 'AUC@20': 24.780790940885627, 'P': 40.31988549475962, 'MS': 29.427083333333332, 'method': 'FAPMatcher-SG-Expanded-AUC', 'Cand.Red.Full': 0.9753214518229166, 'Cand.Red.SGMatch': -11.986237086275915, 'Cand.Red.Expand
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_report.md:13` [metric_or_eval_reference] - confidence_top_p_metrics: {'num_pairs': 6.0, 'AUC@5': 9.371961503061485, 'AUC@10': 18.523883628768072, 'AUC@20': 37.65994197278385, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'confidence_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_report.md:14` [metric_or_eval_reference] - descriptor_top_p_metrics: {'num_pairs': 6.0, 'AUC@5': 17.733119379221744, 'AUC@10': 30.955338853991453, 'AUC@20': 44.87198496489413, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'descriptor_top_p', 'Cand.Red.': 0.9979756673177084, 'mean_retained_matches': 33.166666666666664}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_b_tune/expanded_tune_grid_results.csv:1` [metric_or_eval_reference] config_id,graph_type,expansion_k,candidate_reduction_target_expanded,min_candidates_per_source,minimum_preserved_sg_matches,sensitivity_keep_weight,edge_sensitivity_weight,patch_protect_weight,overlap_penalty,aggregation,num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.Full,Cand.Red.SGMatch,Cand.Red.Expanded,mean_ret
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_b_tune/selected_expanded_auc_config.json:14` [metric_or_eval_reference] "AUC@5": 21.675036192939164,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_b_tune/selected_expanded_balanced_config.json:14` [metric_or_eval_reference] "AUC@5": 21.675036192939164,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_b_tune/tune_report.md:15` [metric_or_eval_reference] "AUC@5": 21.675036192939164,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_b_tune/tune_report.md:42` [metric_or_eval_reference] "AUC@5": 21.675036192939164,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_c_eval/expanded_eval_report.md:2` [metric_or_eval_reference] {"num_pairs": 6.0, "AUC@5": 23.606352857116484, "AUC@10": 36.803176428558245, "AUC@20": 59.28133286394532, "P": 98.70064967516242, "MS": 25.651041666666668, "method": "Full FAPMatcher-SG", "Cand.Red.": 0.9979756673177084}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_c_eval/expanded_eval_report.md:3` [metric_or_eval_reference] {"num_pairs": 6.0, "AUC@5": 9.371961503061485, "AUC@10": 18.523883628768072, "AUC@20": 37.65994197278385, "P": 98.70064967516242, "MS": 25.651041666666668, "method": "confidence_top_p", "Cand.Red.": 0.9979756673177084, "mean_retained_matches": 33.166666666666664}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_c_eval/expanded_eval_report.md:4` [metric_or_eval_reference] {"num_pairs": 6.0, "AUC@5": 17.733119379221744, "AUC@10": 30.955338853991453, "AUC@20": 44.87198496489413, "P": 98.70064967516242, "MS": 25.651041666666668, "method": "descriptor_top_p", "Cand.Red.": 0.9979756673177084, "mean_retained_matches": 33.166666666666664}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_c_eval/expanded_eval_report.md:5` [metric_or_eval_reference] {"num_pairs": 6, "AUC@5": 11.317391112823435, "AUC@10": 13.99202888974505, "AUC@20": 24.780790940885627, "P": 40.31988549475962, "MS": 29.427083333333332, "method": "FAPMatcher-SG-Expanded-AUC", "Cand.Red.Full": 0.9753214518229166, "Cand.Red.SGMatch": -11.986237086275915, "Cand.Red.Expanded": 0.24682898134559292, "mean
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_c_eval/expanded_eval_report.md:6` [metric_or_eval_reference] {"num_pairs": 6, "AUC@5": 11.317391112823435, "AUC@10": 13.99202888974505, "AUC@20": 24.780790940885627, "P": 40.31988549475962, "MS": 29.427083333333332, "method": "FAPMatcher-SG-Expanded-Balanced", "Cand.Red.Full": 0.9753214518229166, "Cand.Red.SGMatch": -11.986237086275915, "Cand.Red.Expanded": 0.24682898134559292, 
+- `D:/coding/C/GMTracker/outputs/fgap_stage11c_fapmatcher_sg_expanded/stage11c_c_eval/expanded_eval_summary.csv:1` [metric_or_eval_reference] num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.,mean_retained_matches,Cand.Red.Full,Cand.Red.SGMatch,Cand.Red.Expanded,mean_expanded_candidates
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_dashboard.json:13` [metric_or_eval_reference] "AUC@5": 23.606352857116484,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_dashboard.json:22` [metric_or_eval_reference] "AUC@5": "11.317391112823435",
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_dashboard.json:37` [metric_or_eval_reference] "AUC@5": 23.606352857116484,
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_report.md:11` [metric_or_eval_reference] - sg_matches_only_metrics: {'method': 'Full FAPMatcher-SG', 'num_pairs': 6.0, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'Cand.Red.': 0.9979756673177084}
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_report.md:12` [metric_or_eval_reference] - stage11c_expanded_metrics: {'num_pairs': '6', 'AUC@5': '11.317391112823435', 'AUC@10': '13.99202888974505', 'AUC@20': '24.780790940885627', 'P': '40.31988549475962', 'MS': '29.427083333333332', 'method': 'FAPMatcher-SG-Expanded-AUC', 'Cand.Red.': '', 'mean_retained_matches': '92.0', 'Cand.Red.Full': '0.97532145182291
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_report.md:13` [metric_or_eval_reference] - anchor_auc_priority_metrics: {'num_pairs': 6, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'AnchorPreserving-FAPMatcher-SG-AUC', 'Cand.Red.Full': 0.991485595703125, 'Cand.Red.SGMatch': -3.5056119000949724, 'Cand.Red
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_report.md:14` [metric_or_eval_reference] - anchor_balanced_metrics: {'num_pairs': 6, 'AUC@5': 23.606352857116484, 'AUC@10': 36.803176428558245, 'AUC@20': 59.28133286394532, 'P': 98.70064967516242, 'MS': 25.651041666666668, 'method': 'AnchorPreserving-FAPMatcher-SG-Balanced', 'Cand.Red.Full': 0.991485595703125, 'Cand.Red.SGMatch': -3.5056119000949724, 'Cand.Re
+- `D:/coding/C/GMTracker/outputs/fgap_stage11d_anchor_preserving_sg/stage11d_report.md:15` [metric_or_eval_reference] - confidence_top_p_metrics: {'num_pairs': 6, 'AUC@5': 10.445780332838517, 'AUC@10': 28.610489206868507, 'AUC@20': 48.21168643816491, 'P': 59.245116291619446, 'MS': 28.515625, 'method': 'confidence_top_p_same_retained', 'Cand.Red.Full': 0.991485595703125, 'Cand.Red.SGMatch': -3.5056119000949724, 'Cand.Red.Expanded': 0.5
+
+## EXTERNAL_SUBSTITUTE
+
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/collect_paper_metric_tables.py:103` [code] "missing_entries": "Official ScanNet/SuperGlue benchmark protocol",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/collect_paper_metric_tables.py:104` [metric_or_eval_reference] "reason_for_missing": "Small SuperGlue ScanNet sample pairs only; pose AUC is best-effort from sample metadata and retained descriptor matches.",
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_scannet_paper_metrics.py:14` [code] from experiments.fgap_stage4.superglue_npz_adapter import feature_affinity, load_superglue_case
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/compute_scannet_paper_metrics.py:208` [code] case = load_superglue_case(npz_path, max_keypoints=max_keypoints)
+- `D:/coding/C/GMTracker/experiments/fgap_paper_metrics/README.md:12` [checkpoint_or_weight_reference] python experiments\fgap_paper_metrics\collect_paper_metric_tables.py --outputs_root outputs --superglue_root external\SuperGluePretrainedNetwork --output_dir outputs\fgap_paper_metric_aligned
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/fapmatcher_integration_plan.py:24` [code] ## Option 2: Only SuperGlue Available
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/fapmatcher_integration_plan.py:26` [code] Do not call a SuperGlue filter "FAPMatcher".
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/fapmatcher_integration_plan.py:30` [code] 1. Build a candidate graph over SuperPoint/SuperGlue candidates.
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/README.md:10` [metric_or_eval_reference] baseline, currently SuperGlue sanity on recovered valid ScanNet-mini pairs, and
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/run_stage10_original_baseline_reproduction.py:66` [checkpoint_or_weight_reference] p.add_argument("--superglue_root", default="external/SuperGluePretrainedNetwork")
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/run_stage10_original_baseline_reproduction.py:67` [checkpoint_or_weight_reference] p.add_argument("--pair_list", default="external/SuperGluePretrainedNetwork/assets/scannet_sample_pairs_with_gt.txt")
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/run_stage10_original_baseline_reproduction.py:68` [checkpoint_or_weight_reference] p.add_argument("--image_root", default="external/SuperGluePretrainedNetwork/assets/scannet_sample_images")
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/run_stage10_original_baseline_reproduction.py:69` [code] p.add_argument("--superglue_npz_dir", default="outputs/fgap_stage4c_scannet_mini/superglue_npz")
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_original_baseline_reproduction.py:5` [code] from experiments.fgap_stage8.scannet_superglue_eval_adapter import evaluate_existing_superglue_npz, summarize_metrics
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_original_baseline_reproduction.py:18` [code] all_rows, _ = evaluate_existing_superglue_npz(
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_original_baseline_reproduction.py:21` [code] args.superglue_root,
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_original_baseline_reproduction.py:22` [code] args.superglue_npz_dir,
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_original_baseline_reproduction.py:26` [code] rows = [dict(r, baseline="SuperGlue-Sanity-RecoveredConvention") for r in all_rows if r["pair_id"] in valid_ids]
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_original_baseline_reproduction.py:27` [code] summary = summarize_metrics(rows, args.superglue_root)
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_original_baseline_reproduction.py:28` [code] summary["baseline"] = "SuperGlue-Sanity-RecoveredConvention"
+- `D:/coding/C/GMTracker/experiments/fgap_stage10/scannet_reproduction_runner.py:67` [code] The available SuperGlue sanity baseline is much stronger than Stage 8L FAPMatcher on the same recovered metric protocol. This does not prove FAPMatcher is weak in the original paper setting; it shows that Stage 8 FAPMatcher was integrated into a frozen MOT-style GraphNet adapter rather than into a reproduced ScanNet im
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_ablation.py:9` [code] from experiments.fgap_stage11.superglue_candidate_graph import build_candidate_graph, to_student_graph
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_ablation.py:19` [code] cg = build_candidate_graph(pid, args.descriptor_npz_dir, args.superglue_npz_dir, cfg["graph_type"], int(cfg["expansion_k"]), max_keypoints=256)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_ablation.py:67` [code] metric = metric_for_assignment(cg, assignment, meta_by_pair[pid], args.image_root, args.superglue_root, convention)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_ablation.py:83` [code] summary = summarize(rows, args.superglue_root)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_anchor_eval.py:32` [code] def summarize_anchor(pair_rows: List[Dict[str, object]], superglue_root: str, method: str) -> Dict[str, object]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_anchor_eval.py:33` [code] out = summarize(pair_rows, superglue_root)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_anchor_preserving.py:12` [code] def sg_confidence_matrix_for_graph(cg, superglue_npz_dir: str) -> np.ndarray:
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_anchor_preserving.py:13` [code] return _sg_confidence_matrix(superglue_npz_dir, cg.pair_id, cg.keypoints0, cg.keypoints1)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_anchor_preserving.py:167` [code] def build_anchor_graph(pair_id: str, descriptor_npz_dir: str, superglue_npz_dir: str, cfg: Dict[str, object]):
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_anchor_preserving.py:174` [code] superglue_npz_dir,
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_eval.py:4` [code] from experiments.fgap_stage8.scannet_superglue_eval_adapter import (
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_eval.py:15` [code] def metric_for_assignment(cg, assignment, meta, image_root, superglue_root, convention):
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_eval.py:21` [code] K0, K1, T, *_ = official_scaled_pose(meta, image_root, superglue_root)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_eval.py:33` [code] superglue_root,
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_eval.py:39` [code] def summarize(rows, superglue_root):
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_eval.py:42` [code] def summarize_expanded(pair_rows: List[Dict[str, object]], superglue_root: str, method: str) -> Dict[str, object]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_eval.py:43` [code] summary = summarize(pair_rows, superglue_root)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_graph.py:7` [code] from experiments.fgap_stage11.superglue_candidate_graph import (
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_graph.py:16` [code] from experiments.fgap_stage8.scannet_superglue_eval_adapter import load_superglue_npz
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_graph.py:19` [code] def _sg_confidence_matrix(superglue_npz_dir: str, pair_id: str, k0: np.ndarray, k1: np.ndarray) -> np.ndarray:
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_graph.py:20` [code] sg = load_superglue_npz(superglue_npz_dir, pair_id)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_graph.py:100` [code] superglue_npz_dir: str,
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_expanded_graph.py:112` [code] sg_conf = _sg_confidence_matrix(superglue_npz_dir, pair_id, k0, k1)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_sanity_baselines.py:7` [code] from experiments.fgap_stage11.superglue_candidate_graph import build_candidate_graph
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_sanity_baselines.py:46` [code] if method == "superglue_all":
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_sanity_baselines.py:68` [code] cg = build_candidate_graph(pid, args.descriptor_npz_dir, args.superglue_npz_dir, "SG-matches-only", 0, max_keypoints=256)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_sanity_baselines.py:71` [code] metric = metric_for_assignment(cg, assignment, meta_by_pair[pid], args.image_root, args.superglue_root, convention)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_sanity_baselines.py:89` [code] summary = summarize(rows, args.superglue_root)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/fapmatcher_sg_sensitivity.py:7` [code] from experiments.fgap_stage11.superglue_candidate_graph import CandidateGraph, _coord_prior, _normalize01
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/README.md:3` [doc] Stage 11 integrates FAPMatcher with the validated SuperGlue ScanNet-mini
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/README.md:6` [doc] SuperGlue provides candidate confidence and a working ScanNet image-matching
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/run_stage11b_fapmatcher_sg_ablation.py:30` [code] from experiments.fgap_stage11.superglue_candidate_graph import build_candidate_graph, to_student_graph
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/run_stage11b_fapmatcher_sg_ablation.py:103` [code] tune_graphs = [to_student_graph(build_candidate_graph(pid, args.descriptor_npz_dir, args.superglue_npz_dir, "SG-hybrid", 4, 256)) for pid in tune_ids]
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/run_stage11c_fapmatcher_sg_expanded.py:35` [code] from experiments.fgap_stage11.superglue_candidate_graph import to_student_graph
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/run_stage11d_anchor_preserving_sg.py:33` [code] from experiments.fgap_stage11.superglue_candidate_graph import to_student_graph
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/run_stage11_fapmatcher_sg.py:20` [code] from experiments.fgap_stage8.scannet_superglue_eval_adapter import evaluate_existing_superglue_npz
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/run_stage11_fapmatcher_sg.py:25` [code] from experiments.fgap_stage11.superglue_candidate_graph import (
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/superglue_candidate_graph.py:0` [code] superglue_candidate_graph.py
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/superglue_candidate_graph.py:9` [code] from experiments.fgap_stage8.scannet_superglue_eval_adapter import load_superglue_npz
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/superglue_candidate_graph.py:96` [code] superglue_npz_dir: str,
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/superglue_candidate_graph.py:105` [code] sg = load_superglue_npz(superglue_npz_dir, pair_id)
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/superglue_candidate_graph.py:160` [code] def to_student_graph(cg: CandidateGraph) -> ScanNetGraph:
+- `D:/coding/C/GMTracker/experiments/fgap_stage11/superglue_candidate_graph.py:161` [code] g = ScanNetGraph(
+- `D:/coding/C/GMTracker/experiments/fgap_stage12/run_stage12_reproduction_first.py:28` [checkpoint_or_weight_reference] p.add_argument("--superglue_root", default="external/SuperGluePretrainedNetwork")
+- `D:/coding/C/GMTracker/experiments/fgap_stage12/run_stage12_reproduction_first.py:29` [checkpoint_or_weight_reference] p.add_argument("--scannet_pair_list", default="external/SuperGluePretrainedNetwork/assets/scannet_sample_pairs_with_gt.txt")
+- `D:/coding/C/GMTracker/experiments/fgap_stage12/run_stage12_reproduction_first.py:30` [checkpoint_or_weight_reference] p.add_argument("--scannet_image_root", default="external/SuperGluePretrainedNetwork/assets/scannet_sample_images")
+- `D:/coding/C/GMTracker/experiments/fgap_stage12/run_stage12_reproduction_first.py:31` [code] p.add_argument("--scannet_superglue_npz", default="outputs/fgap_stage4c_scannet_mini/superglue_npz")
+- `D:/coding/C/GMTracker/experiments/fgap_stage12/scannet_reproduction_and_fapmatcher.py:9` [code] "method": dash.get("strongest_available_scannet_baseline", "SuperGlue-Sanity-RecoveredConvention"),
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/run_stage13b_scannet_3dmatch_recovery.py:73` [checkpoint_or_weight_reference] p.add_argument("--scannet_roots", nargs="*", default=["external/SuperGluePretrainedNetwork", "data", "datasets", "D:/coding/C", "."])
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/scannet_baseline_recovery.py:10` [code] "LoFTR",
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/scannet_baseline_recovery.py:11` [code] "loftr",
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/run_stage14_asset_acquisition.py:39` [checkpoint_or_weight_reference] p.add_argument("--scannet_roots", nargs="*", default=["external/SuperGluePretrainedNetwork", "data", "datasets", "D:/coding/C", "."])
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/scannet_asset_acquisition.py:19` [code] "loftr",
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/scannet_asset_acquisition.py:20` [code] "LoFTR",
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/dependency_setup_check.py:25` [code] os.path.join(scannet_baseline_root, "LoFTR", "requirements.txt"),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/dependency_setup_check.py:26` [code] os.path.join(scannet_baseline_root, "LoFTR", "environment.yaml"),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/dependency_setup_check.py:27` [code] os.path.join(scannet_baseline_root, "LoFTR", "README.md"),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_baseline_smoke.py:0` [code] loftr_baseline_smoke.py
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_baseline_smoke.py:6` [code] LOFTR_REQUIRED_IMPORTS = ["torch", "cv2", "numpy", "einops", "yacs", "kornia", "pytorch_lightning"]
+
+## SUPPORTING_BASELINE
+
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/scannet_baseline_recovery.py:8` [code] "QuadTree",
+- `D:/coding/C/GMTracker/experiments/fgap_stage13b/scannet_baseline_recovery.py:9` [code] "quadtree",
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/scannet_asset_acquisition.py:17` [code] "quadtree",
+- `D:/coding/C/GMTracker/experiments/fgap_stage14/scannet_asset_acquisition.py:18` [code] "QuadTree",
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/dependency_setup_check.py:28` [code] os.path.join(scannet_baseline_root, "QuadTreeAttention", "FeatureMatching", "requirements.txt"),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/dependency_setup_check.py:29` [code] os.path.join(scannet_baseline_root, "QuadTreeAttention", "FeatureMatching", "environment.yaml"),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/dependency_setup_check.py:30` [code] os.path.join(scannet_baseline_root, "QuadTreeAttention", "FeatureMatching", "README.md"),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:0` [code] loftr_quadtree_smoke_adapter.py
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:24` [code] scripts = _find_files(repo_path, (".py",), ("eval", "test", "demo", "match"))
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:25` [code] configs = _find_files(repo_path, (".yaml", ".yml", ".py"), ("config", "scannet", "indoor"))
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:27` [checkpoint_or_weight_reference] ckpts = _find_files(repo_path, (".ckpt", ".pth", ".pt", ".bin"), ("loftr", "quadtree", "outdoor", "indoor", "scannet"))
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:43` [checkpoint_or_weight_reference] "checkpoint_paths": ";".join(os.path.relpath(p, repo_path) for p in ckpts[:20]),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:44` [checkpoint_or_weight_reference] "checkpoint_available": bool(ckpts),
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:48` [checkpoint_or_weight_reference] def expected_checkpoint_rows(repo_name: str, info: Dict[str, object]) -> List[Dict[str, object]]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:49` [checkpoint_or_weight_reference] if info.get("checkpoint_available"):
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/loftr_quadtree_smoke_adapter.py:51` [code] if repo_name.lower() == "loftr":
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:0` [code] quadtree_baseline_smoke.py
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:6` [code] QUADTREE_REQUIRED_IMPORTS = ["torch", "cv2", "numpy", "einops", "yacs", "kornia", "pytorch_lightning"]
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:9` [checkpoint_or_weight_reference] def check_quadtree_dependency(repo_path: str, checkpoint_path: str) -> Dict[str, object]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:11` [code] missing = [name for name in QUADTREE_REQUIRED_IMPORTS if importlib.util.find_spec(name) is None]
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:13` [code] config = os.path.join(feature_root, "configs", "loftr", "indoor", "scannet", "loftr_ds_quadtree_eval.py")
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:14` [checkpoint_or_weight_reference] checkpoint_ready = os.path.exists(checkpoint_path)
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:16` [code] "baseline": "QuadTree/LoFTR",
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:18` [checkpoint_or_weight_reference] "checkpoint_path": checkpoint_path,
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_baseline_smoke.py:19` [checkpoint_or_weight_reference] "checkpoint_ready": checkpoint_ready,
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:0` [code] quadtree_dependency_smoke.py
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:5` [code] from experiments.fgap_stage15.loftr_output_diagnostics import (
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:6` [code] infer_loftr_pair,
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:13` [code] from experiments.fgap_stage15.scannet_baseline_metric_adapter import metadata_map
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:63` [code] def run_quadtree_smoke(pair_ids: List[str], args) -> Tuple[List[Dict[str, object]], Dict[str, object]]:
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:68` [code] repo = os.path.abspath(os.path.join(args.scannet_baseline_root, "QuadTreeAttention", "FeatureMatching"))
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:69` [code] repo_parent = os.path.abspath(os.path.join(args.scannet_baseline_root, "QuadTreeAttention"))
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:70` [code] attention_pkg_root = os.path.join(repo_parent, "QuadTreeAttention")
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/quadtree_dependency_smoke.py:78` [code] from src.loftr import LoFTR
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/README.md:10` [checkpoint_or_weight_reference] LoFTR and QuadTree/LoFTR baselines are run only if their required checkpoints are
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15a_scannet_baseline_smoke.py:11` [checkpoint_or_weight_reference] from experiments.fgap_stage15.loftr_quadtree_smoke_adapter import expected_checkpoint_rows, help_check, inspect_repo
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15b_scannet_checkpoint_smoke.py:12` [checkpoint_or_weight_reference] from experiments.fgap_stage15.quadtree_baseline_smoke import check_quadtree_dependency, run_quadtree_smoke_if_ready
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15b_scannet_checkpoint_smoke.py:54` [checkpoint_or_weight_reference] "Do not install these into the base environment without approval. Use a dedicated LoFTR/QuadTree environment.",
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:0` [code] run_stage15d_quadtree_and_loftr_diagnostics.py
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:10` [code] from experiments.fgap_stage15.loftr_output_diagnostics import run_loftr_diagnostics
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:11` [code] from experiments.fgap_stage15.quadtree_dependency_smoke import install_timm, run_import_check, run_quadtree_smoke
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:12` [code] from experiments.fgap_stage15.scannet_baseline_metric_adapter import evaluate_superglue_selected, load_selected_pair_ids
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:13` [code] from experiments.fgap_stage15.scannet_baseline_smoke import ensure_dir, read_json, write_csv, write_json, write_text
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:27` [metric_or_eval_reference] return {"method": method, "status": status, "num_pairs": 0, "AUC@5": "NA", "AUC@10": "NA", "AUC@20": "NA", "P": "NA", "MS": "NA"}
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:54` [code] parser.add_argument("--scannet_baseline_root", required=True)
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:59` [checkpoint_or_weight_reference] parser.add_argument("--loftr_checkpoint", required=True)
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/run_stage15d_quadtree_and_loftr_diagnostics.py:60` [checkpoint_or_weight_reference] parser.add_argument("--quadtree_checkpoint", required=True)
+- `D:/coding/C/GMTracker/experiments/fgap_stage15/scannet_checkpoint_downloader.py:11` [checkpoint_or_weight_reference] QUADTREE_RELEASE_API = "https://api.github.com/repos/Tangshitao/QuadTreeAttention/releases/tags/QuadTreeAttention_feature_match"
+- `D:/coding/C/GMTracker/experiments/fgap_stage17/run_stage17_original_track_search.py:29` [code] "QuadTree",
+- `D:/coding/C/GMTracker/external/scannet_baselines/checkpoints/quadtree/indoor.ckpt:0` [checkpoint_or_weight_reference] indoor.ckpt
+- `D:/coding/C/GMTracker/external/scannet_baselines/LoFTR/README.md:25` [doc] - Check out [QuadTreeAttention](https://github.com/Tangshitao/QuadTreeAttention), a new attention machanism that improves the efficiency and performance of LoFTR with less demanding GPU requirements for training.
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:0` [doc] README.md
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:1` [doc] This repository contains codes for quadtree attention. This repo contains codes for feature matching, image classficiation, object detection and semantic segmentation.
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:9` [doc] 1. Compile the quadtree attention operation
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:10` [doc] ```cd QuadTreeAttention&&python setup.py install```
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:17` [checkpoint_or_weight_reference] #### News! QuadTree Attention achieves the best single model performance among all public available pretrained models in image matching chanllenge 2022. Please refer to this [[post]](https://www.kaggle.com/competitions/image-matching-challenge-2022/discussion/328805).
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:19` [doc] - Quadtree on Feature matching
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:21` [metric_or_eval_reference] | Method           | AUC@5 | AUC@10 | AUC@20 | Model |
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:23` [checkpoint_or_weight_reference] | ScanNet     | 24.9  |  44.7 |  61.8 |[[Google]](https://drive.google.com/file/d/1pSK_8GP1WkqKL5m7J4aHvhFixdLP6Yfa/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_feature_match/indoor.ckpt) |
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/README.md:24` [checkpoint_or_weight_reference] | Megadepth   | 53.5  |  70.2 |  82.2 |[[Google]](https://drive.google.com/file/d/1UOYdzbrXHU9kvVy9tscCCO7BB3G4rWK4/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_feature_match/outdoor.ckpt) |
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/teaser.png:0` [other] teaser.png
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/datasets.py:0` [code] datasets.py
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/dist_train.sh:0` [other] dist_train.sh
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/engine.py:0` [code] engine.py
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/engine.py:4` [code] Train and eval functions used in main.py
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/engine.py:71` [code] def evaluate(data_loader, model, device):
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/engine.py:77` [code] # switch to evaluation mode
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/engine.py:78` [code] model.eval()
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:0` [code] get_flops.py
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:6` [code] import quadtree
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:35` [code] def quadtree_flops(h, w, dim, scale=4, topk=8):
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:52` [code] if 'quadtree' in model.name:
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:53` [code] stage1 = quadtree_flops(H // 4, W // 4,
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:55` [code] stage2 = quadtree_flops(H // 8, W // 8,
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:57` [code] stage3 = quadtree_flops(H // 16, W // 16,
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:59` [code] stage4 = quadtree_flops(H // 32, W // 32,
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/get_flops.py:102` [checkpoint_or_weight_reference] pretrained=False,
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/hubconf.py:0` [code] hubconf.py
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/losses.py:0` [code] losses.py
+- `D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention/classification/main.py:0` [code] main.py
+

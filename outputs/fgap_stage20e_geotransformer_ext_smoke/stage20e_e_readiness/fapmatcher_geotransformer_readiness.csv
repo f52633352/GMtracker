@@ -1,0 +1,7 @@
+component,ready,notes
+clean_geotransformer_correspondences,False,Requires successful forward output.
+confidence_or_score_outputs,False,GeoTransformer exposes `corr_scores` after forward.
+node_descriptors_or_embeddings,False,Coarse/fine feature tensors are available after forward.
+local_geometric_graph,False,Stack-mode collate builds multi-stage neighbors after extension import succeeds.
+transform_estimation_output,False,GeoTransformer output should include `estimated_transform`.
+metric_adapter,False,IR/FMR/RR/RRE/RTE require forward outputs; exact PIR labels remain unavailable.

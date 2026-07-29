@@ -1,0 +1,20 @@
+claim,status
+FAPMatcher reduces candidate/correspondence search space.,SUPPORTED
+ScanNet LoFTR-backed metric-aligned improvement is supported.,SUPPORTED
+3DMatch CPU-smoke candidate reduction is supported.,SUPPORTED
+3DMatch CPU-smoke LLM/Student causal effect is supported.,SUPPORTED
+MOT17 controlled-core and MT/ML/HOTA evaluation is completed.,SUPPORTED
+MOT17 full-fidelity method-chain execution is supported.,SUPPORTED
+General quality preservation.,CAVEATED
+General quality improvement.,CAVEATED
+MOT17 full-fidelity tracking quality.,CAVEATED
+3DMatch CPU-smoke metric improvement.,CAVEATED
+Forgetting sensitivity usefulness.,CAVEATED
+PIR_proxy interpretation.,CAVEATED
+Official MOTChallenge benchmark.,FORBIDDEN
+Official 3DMatch reproduction.,FORBIDDEN
+Original GMatcher reproduction.,FORBIDDEN
+Official GeoTransformer reproduction.,FORBIDDEN
+SOTA.,FORBIDDEN
+Full benchmark completion.,FORBIDDEN
+Uniform MOT17 full-fidelity tracking improvement.,FORBIDDEN

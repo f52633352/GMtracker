@@ -1,0 +1,12 @@
+artifact,path,exists
+repo_root,D:\coding\C\GMTracker,True
+mot_root,D:\coding\C\MOT17\train,True
+npy_root,D:\coding\C\GMTracker\npytrain_gt,True
+stage33a_metrics,D:\coding\C\GMTracker\outputs\fgap_stage33a_mot17_metric_completion\stage33a_c_metrics\mot17_metric_summary.csv,True
+stage34a_dashboard,D:\coding\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_dashboard.json,True
+stage34a_llm_labels,D:\coding\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_c_llm_teacher\mot17_llm_parsed.jsonl,True
+stage34a_student_model,D:\coding\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_d_student\student_model.pkl,True
+stage34a_node_forgetting,D:\coding\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_e_forgetting\node_forgetting_audit.csv,True
+stage34a_edge_forgetting,D:\coding\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_e_forgetting\edge_forgetting_audit.csv,True
+stage34a_node_sensitivity,D:\coding\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_f_sensitivity\node_sensitivity.csv,True
+stage34a_partition_config,D:\coding\C\GMTracker\outputs\fgap_stage34a_mot17_full_fidelity\stage34a_g_partition\selected_config.json,True

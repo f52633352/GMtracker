@@ -1,0 +1,31 @@
+{
+  "source_stage31_manifest": "outputs\\fgap_stage31_end_to_end_integration\\reproducibility_manifest.json",
+  "tasks": {
+    "MOT17": {
+      "status_label": "MOT17_CONTROLLED_SUBSET",
+      "rerun_policy": "if concrete final command and inputs are available",
+      "official_benchmark": false
+    },
+    "ScanNet": {
+      "status_label": "SCANNET_LOFTR_METRIC_ALIGNED_EXTERNAL_BASELINE",
+      "rerun_policy": "if concrete final command and inputs are available",
+      "official_or_original_gmatcher": false
+    },
+    "3DMatch": {
+      "status_label": "THREEDMATCH_GEOTRANSFORMER_CPU_SMOKE",
+      "rerun_policy": "run Stage 29 locked equivalent",
+      "locked_config": {
+        "llm_prior_weight": 0.5,
+        "anchor": "top75",
+        "target": 0.6,
+        "sensitivity_keep_weight": 2.0,
+        "patch": 0.0,
+        "overlap": 0.1
+      },
+      "official_benchmark": false
+    }
+  },
+  "no_llm_api": true,
+  "skip_cuda": true,
+  "strict_no_tuning": true
+}

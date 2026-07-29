@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{ScanNet-mini descriptor matching controlled results.}
+\label{tab:scannet_mini}
+\begin{tabular}{lrrrr}
+\toprule
+Method / Setting & Pairs & Cand. Red. & Retention & Match Acc. \\
+\midrule
+random\_topk, Stage 4D & 15 & 0.9783 & 0.0122 & NA \\
+affinity\_topk, Stage 4D & 15 & 0.9754 & 0.2754 & 0.0823 \\
+sensitivity\_topk, Stage 4D & 15 & 0.9743 & 0.2472 & 0.1092 \\
+Stage 4E sensitivity best retention & 15 & 0.9278 & 0.4473 & 0.2224 \\
+Stage 4E reduction range & 15 & 0.9278--0.9882 & NA & NA \\
+\bottomrule
+\end{tabular}
+\end{table}

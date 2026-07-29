@@ -1,0 +1,37 @@
+{
+  "superglue_cli": {
+    "match_pairs_py": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\match_pairs.py",
+    "match_pairs_exists": true,
+    "weights": {
+      "superpoint": true,
+      "indoor": true,
+      "outdoor": true
+    },
+    "help_ok": true,
+    "help_error": ""
+  },
+  "assets": {
+    "source": "superglue_scannet_sample_assets",
+    "assets_dir": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets",
+    "image_dir": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images",
+    "sample_pairs_file": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_pairs_with_gt.txt",
+    "test_pairs_file": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_test_pairs_with_gt.txt",
+    "image_dir_exists": true,
+    "sample_pairs_exists": true,
+    "test_pairs_exists": true,
+    "image_count": 30,
+    "sample_pair_rows": 15,
+    "valid_sample_pair_rows": 15,
+    "test_pair_rows": 1500,
+    "geometry_columns_in_sample_pairs": true,
+    "usable": true
+  },
+  "local_scannet_roots": [
+    {
+      "scene_dir": "D:\\coding\\C\\ScanNetSubsetExtracted\\scene0001_00",
+      "color_count": 20,
+      "has_pose": true,
+      "has_intrinsic": true
+    }
+  ]
+}

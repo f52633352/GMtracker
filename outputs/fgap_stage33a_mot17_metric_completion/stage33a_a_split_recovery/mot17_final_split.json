@@ -1,0 +1,39 @@
+{
+  "status": "recovered",
+  "setting": "stage2h_motion_switch_control",
+  "sequences": [
+    "MOT17-02",
+    "MOT17-05",
+    "MOT17-09",
+    "MOT17-10"
+  ],
+  "frames_per_sequence": 50,
+  "total_frames": 200,
+  "baseline_method": "baseline_full_gm_adapter",
+  "fapmatcher_method": "FGAP_adaptive_k_affinity_motion_union",
+  "metric_source": "outputs\\fgap_paper_metric_aligned\\mot_paper_metrics.csv",
+  "candidate_reduction_source": "outputs\\fgap_stage3_tables\\table6_best_final_controlled_tracking.csv",
+  "available_mot17_train_dirs": [
+    "MOT17-02-DPM",
+    "MOT17-02-FRCNN",
+    "MOT17-02-SDP",
+    "MOT17-04-DPM",
+    "MOT17-04-FRCNN",
+    "MOT17-04-SDP",
+    "MOT17-05-DPM",
+    "MOT17-05-FRCNN",
+    "MOT17-05-SDP",
+    "MOT17-09-DPM",
+    "MOT17-09-FRCNN",
+    "MOT17-09-SDP",
+    "MOT17-10-DPM",
+    "MOT17-10-FRCNN",
+    "MOT17-10-SDP",
+    "MOT17-11-DPM",
+    "MOT17-11-FRCNN",
+    "MOT17-11-SDP",
+    "MOT17-13-DPM",
+    "MOT17-13-FRCNN",
+    "MOT17-13-SDP"
+  ]
+}

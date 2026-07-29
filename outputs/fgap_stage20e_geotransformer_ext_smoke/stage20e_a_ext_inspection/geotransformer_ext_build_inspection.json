@@ -1,0 +1,30 @@
+{
+  "setup_py": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\setup.py",
+  "setup_py_exists": true,
+  "expected_module_name": "geotransformer.ext",
+  "uses_cuda_extension": true,
+  "uses_cpp_extension": false,
+  "source_files": [
+    "geotransformer\\extensions\\pybind.cpp",
+    "geotransformer\\extensions\\common\\torch_helper.h",
+    "geotransformer\\extensions\\cpu\\grid_subsampling\\grid_subsampling.cpp",
+    "geotransformer\\extensions\\cpu\\grid_subsampling\\grid_subsampling.h",
+    "geotransformer\\extensions\\cpu\\grid_subsampling\\grid_subsampling_cpu.cpp",
+    "geotransformer\\extensions\\cpu\\grid_subsampling\\grid_subsampling_cpu.h",
+    "geotransformer\\extensions\\cpu\\radius_neighbors\\radius_neighbors.cpp",
+    "geotransformer\\extensions\\cpu\\radius_neighbors\\radius_neighbors.h",
+    "geotransformer\\extensions\\cpu\\radius_neighbors\\radius_neighbors_cpu.cpp",
+    "geotransformer\\extensions\\cpu\\radius_neighbors\\radius_neighbors_cpu.h",
+    "geotransformer\\extensions\\extra\\cloud\\cloud.cpp",
+    "geotransformer\\extensions\\extra\\cloud\\cloud.h",
+    "geotransformer\\extensions\\extra\\nanoflann\\nanoflann.hpp"
+  ],
+  "documented_build_command": "python setup.py build develop",
+  "cpu_sources_present": true,
+  "cuda_sources_present": false,
+  "compiler_cl": false,
+  "compiler_gcc": false,
+  "compiler_gxx": false,
+  "cuda_required_by_setup": true,
+  "cpu_build_possible_without_patch": false
+}

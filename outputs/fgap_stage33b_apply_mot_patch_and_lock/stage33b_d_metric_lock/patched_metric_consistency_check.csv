@@ -1,0 +1,32 @@
+task,method,metric,source,ledger,status
+MOT17,baseline_full_gm_adapter,MOTA,0.7330010478925109,0.7330010478925109,PASS
+MOT17,baseline_full_gm_adapter,IDF1,0.7796627106328159,0.7796627106328159,PASS
+MOT17,baseline_full_gm_adapter,FP,0.0,0.0,PASS
+MOT17,baseline_full_gm_adapter,FN,707.0,707.0,PASS
+MOT17,baseline_full_gm_adapter,IDs,15.0,15.0,PASS
+MOT17,baseline_full_gm_adapter,Precision,1.0,1.0,PASS
+MOT17,baseline_full_gm_adapter,Recall,0.7387319108726289,0.7387319108726289,PASS
+MOT17,baseline_full_gm_adapter,candidate_reduction,0.0,0.0,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,MOTA,0.7333430548852284,0.7333430548852284,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,IDF1,0.7786159089044318,0.7786159089044318,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,FP,0.0,0.0,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,FN,707.0,707.0,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,IDs,14.0,14.0,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,Precision,1.0,1.0,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,Recall,0.7387319108726289,0.7387319108726289,PASS
+MOT17,FGAP_adaptive_k_affinity_motion_union,candidate_reduction,0.33008025653508455,0.33008025653508455,PASS
+3DMatch,GeoTransformer CPU-smoke baseline,FMR,0.0875,0.0875,PASS
+3DMatch,GeoTransformer CPU-smoke baseline,IR,0.01723592887066461,0.01723592887066461,PASS
+3DMatch,GeoTransformer CPU-smoke baseline,RR,0.125,0.125,PASS
+3DMatch,GeoTransformer CPU-smoke baseline,RRE,36.12678312393387,36.12678312393387,PASS
+3DMatch,GeoTransformer CPU-smoke baseline,RTE,0.7538280309532174,0.7538280309532174,PASS
+3DMatch,GeoTransformer CPU-smoke baseline,candidate_reduction,0.0,0.0,PASS
+3DMatch,Locked Stage28 LLM/Student,FMR,0.0875,0.0875,PASS
+3DMatch,Locked Stage28 LLM/Student,IR,0.01798226546052337,0.01798226546052337,PASS
+3DMatch,Locked Stage28 LLM/Student,RR,0.125,0.125,PASS
+3DMatch,Locked Stage28 LLM/Student,RRE,40.176295778496694,40.176295778496694,PASS
+3DMatch,Locked Stage28 LLM/Student,RTE,0.787467209166634,0.787467209166634,PASS
+3DMatch,Locked Stage28 LLM/Student,candidate_reduction,0.5999977627442525,0.5999977627442525,PASS
+ScanNet,all,status_label,external_baseline_metric_aligned,True,PASS
+3DMatch,all,metric_source,fresh_from_actual_retained_raw_correspondence_ids,True,PASS
+3DMatch,Locked Stage28 LLM/Student,classification,MIXED_CPU_SMOKE,True,PASS

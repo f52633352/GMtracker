@@ -1,0 +1,17 @@
+sequence,component,path,exists
+MOT17-02,sequence_root,D:\coding\C\MOT17\train\MOT17-02-FRCNN,True
+MOT17-02,img1,D:\coding\C\MOT17\train\MOT17-02-FRCNN\img1,True
+MOT17-02,det,D:\coding\C\MOT17\train\MOT17-02-FRCNN\det,True
+MOT17-02,gt,D:\coding\C\MOT17\train\MOT17-02-FRCNN\gt,True
+MOT17-05,sequence_root,D:\coding\C\MOT17\train\MOT17-05-FRCNN,True
+MOT17-05,img1,D:\coding\C\MOT17\train\MOT17-05-FRCNN\img1,True
+MOT17-05,det,D:\coding\C\MOT17\train\MOT17-05-FRCNN\det,True
+MOT17-05,gt,D:\coding\C\MOT17\train\MOT17-05-FRCNN\gt,True
+MOT17-09,sequence_root,D:\coding\C\MOT17\train\MOT17-09-FRCNN,True
+MOT17-09,img1,D:\coding\C\MOT17\train\MOT17-09-FRCNN\img1,True
+MOT17-09,det,D:\coding\C\MOT17\train\MOT17-09-FRCNN\det,True
+MOT17-09,gt,D:\coding\C\MOT17\train\MOT17-09-FRCNN\gt,True
+MOT17-10,sequence_root,D:\coding\C\MOT17\train\MOT17-10-FRCNN,True
+MOT17-10,img1,D:\coding\C\MOT17\train\MOT17-10-FRCNN\img1,True
+MOT17-10,det,D:\coding\C\MOT17\train\MOT17-10-FRCNN\det,True
+MOT17-10,gt,D:\coding\C\MOT17\train\MOT17-10-FRCNN\gt,True

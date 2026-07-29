@@ -1,0 +1,30 @@
+{
+  "level": "LEVEL_2",
+  "sequences": [
+    "MOT17-02",
+    "MOT17-05",
+    "MOT17-09",
+    "MOT17-10"
+  ],
+  "frames_per_sequence": 20,
+  "total_frames": 80,
+  "frame_ranges": {
+    "MOT17-02": [
+      1,
+      20
+    ],
+    "MOT17-05": [
+      1,
+      20
+    ],
+    "MOT17-09": [
+      1,
+      20
+    ],
+    "MOT17-10": [
+      1,
+      20
+    ]
+  },
+  "selection_rule": "first_N_frames_from_stage33a_controlled_range_not_metric_based"
+}

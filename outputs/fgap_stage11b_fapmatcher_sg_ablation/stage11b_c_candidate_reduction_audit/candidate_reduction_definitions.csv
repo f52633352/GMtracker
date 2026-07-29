@@ -1,0 +1,7 @@
+pair_id,denominator_full_keypoint_pair_space,denominator_superglue_candidate_graph,denominator_superglue_match_list,retained_candidate_count,candidate_reduction_full_space,candidate_reduction_sg_candidate_space,candidate_reduction_sg_match_space
+scene0726_00_frame-000135_scene0726_00_frame-000210_matches,16384,49,49,49,0.99700927734375,0.0,0.0
+scene0738_00_frame-000885_scene0738_00_frame-001065_matches,16384,30,30,30,0.9981689453125,0.0,0.0
+scene0743_00_frame-000000_scene0743_00_frame-001275_matches,16384,29,29,29,0.99822998046875,0.0,0.0
+scene0752_00_frame-000075_scene0752_00_frame-001440_matches,16384,27,27,27,0.99835205078125,0.0,0.0
+scene0755_00_frame-000120_scene0755_00_frame-002055_matches,16384,23,23,23,0.99859619140625,0.0,0.0
+scene0758_00_frame-000165_scene0758_00_frame-000510_matches,16384,41,41,41,0.99749755859375,0.0,0.0

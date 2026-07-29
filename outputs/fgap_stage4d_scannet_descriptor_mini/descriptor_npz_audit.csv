@@ -1,0 +1,16 @@
+pair_id,image0,image1,n_keypoints0,n_keypoints1,descriptor_shape0,descriptor_shape1,has_matches,used_previous_matches,has_nan,has_inf,runtime_ms,status
+scene0711_00_frame-001680_scene0711_00_frame-001995,scene0711_00_frame-001680.jpg,scene0711_00_frame-001995.jpg,128,128,128x256,128x256,True,True,False,False,2592.1443999977782,ok
+scene0713_00_frame-001320_scene0713_00_frame-002025,scene0713_00_frame-001320.jpg,scene0713_00_frame-002025.jpg,128,128,128x256,128x256,True,True,False,False,2681.0057999100536,ok
+scene0721_00_frame-000375_scene0721_00_frame-002745,scene0721_00_frame-000375.jpg,scene0721_00_frame-002745.jpg,128,128,128x256,128x256,True,True,False,False,2624.99239994213,ok
+scene0722_00_frame-000045_scene0722_00_frame-000735,scene0722_00_frame-000045.jpg,scene0722_00_frame-000735.jpg,128,128,128x256,128x256,True,True,False,False,2549.391799955629,ok
+scene0726_00_frame-000135_scene0726_00_frame-000210,scene0726_00_frame-000135.jpg,scene0726_00_frame-000210.jpg,128,128,128x256,128x256,True,True,False,False,2395.7000999944285,ok
+scene0737_00_frame-000930_scene0737_00_frame-001095,scene0737_00_frame-000930.jpg,scene0737_00_frame-001095.jpg,117,128,117x256,128x256,True,True,False,False,2616.996500059031,ok
+scene0738_00_frame-000885_scene0738_00_frame-001065,scene0738_00_frame-000885.jpg,scene0738_00_frame-001065.jpg,128,128,128x256,128x256,True,True,False,False,2577.2146000526845,ok
+scene0743_00_frame-000000_scene0743_00_frame-001275,scene0743_00_frame-000000.jpg,scene0743_00_frame-001275.jpg,128,128,128x256,128x256,True,True,False,False,2506.0327999526635,ok
+scene0744_00_frame-000585_scene0744_00_frame-002310,scene0744_00_frame-000585.jpg,scene0744_00_frame-002310.jpg,128,128,128x256,128x256,True,True,False,False,2533.259400050156,ok
+scene0747_00_frame-000000_scene0747_00_frame-001530,scene0747_00_frame-000000.jpg,scene0747_00_frame-001530.jpg,128,128,128x256,128x256,True,True,False,False,2390.0578999891877,ok
+scene0752_00_frame-000075_scene0752_00_frame-001440,scene0752_00_frame-000075.jpg,scene0752_00_frame-001440.jpg,128,128,128x256,128x256,True,True,False,False,2632.054099929519,ok
+scene0755_00_frame-000120_scene0755_00_frame-002055,scene0755_00_frame-000120.jpg,scene0755_00_frame-002055.jpg,128,128,128x256,128x256,True,True,False,False,2403.4349999856204,ok
+scene0758_00_frame-000165_scene0758_00_frame-000510,scene0758_00_frame-000165.jpg,scene0758_00_frame-000510.jpg,128,128,128x256,128x256,True,True,False,False,2567.871200037189,ok
+scene0768_00_frame-001095_scene0768_00_frame-003435,scene0768_00_frame-001095.jpg,scene0768_00_frame-003435.jpg,103,128,103x256,128x256,False,True,False,False,2408.9547999901697,ok
+scene0806_00_frame-000225_scene0806_00_frame-001095,scene0806_00_frame-000225.jpg,scene0806_00_frame-001095.jpg,128,128,128x256,128x256,True,True,False,False,2497.4599999841303,ok

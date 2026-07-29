@@ -1,0 +1,6 @@
+component,ready,notes
+clean_correspondence_scores,False,Available from `corr_scores` if model forward succeeds.
+node_descriptors_or_embeddings,False,Available as coarse/fine features in GeoTransformer output only after forward.
+local_geometric_graph,False,GeoTransformer collate provides multi-stage points/neighbors when collate succeeds.
+candidate_correspondences,False,Available as ref/src correspondence points if model forward succeeds.
+metric_adapter,False,IR/FMR/RR/RRE/RTE can be computed from correspondences and transform; exact PIR remains unavailable.

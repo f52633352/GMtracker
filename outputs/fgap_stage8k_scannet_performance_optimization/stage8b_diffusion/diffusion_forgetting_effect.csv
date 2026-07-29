@@ -1,0 +1,10 @@
+pair_id,node_id,graph_side,relaxed_l1_shift,nontrivial_shift,diffusion_counterfactual_used
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,0,source,1.0174048838962335e-06,True,True
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,0,source,1.050102582667023e-07,True,True
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,0,source,1.0114440556208137e-06,True,True
+scene0726_00_frame-000135_scene0726_00_frame-000210_matches,0,source,7.275909865711583e-07,True,True
+scene0738_00_frame-000885_scene0738_00_frame-001065_matches,0,source,6.18176727584796e-07,True,True
+scene0743_00_frame-000000_scene0743_00_frame-001275_matches,0,source,7.998582987056579e-07,True,True
+scene0752_00_frame-000075_scene0752_00_frame-001440_matches,0,source,7.1971749093791e-07,True,True
+scene0755_00_frame-000120_scene0755_00_frame-002055_matches,0,source,1.0750081855803728e-06,True,True
+scene0758_00_frame-000165_scene0758_00_frame-000510_matches,0,source,9.195723578159232e-07,True,True

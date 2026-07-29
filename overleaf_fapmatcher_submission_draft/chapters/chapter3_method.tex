@@ -1,0 +1,415 @@
+\section{方法}
+
+本文提出 FAPMatcher，一种面向可扩展图匹配的遗忘引导自适应剪枝框架。FAPMatcher 的核心思想是将图匹配中的候选空间压缩问题转化为风险估计问题：若某个实体、结构边或候选匹配对对最终匹配具有较高敏感性，则应在剪枝与局部匹配中获得更高优先级；反之，则可被安全地降权或排除。该框架同时利用节点遗忘、边遗忘、LLM Teacher Prior、Student Distillation 与 Patch Overlap Correction，在不改变底层 Graph Matching 求解器定义的前提下，构造更紧凑的候选集合并诱导局部子图匹配。
+
+\subsection{问题定义}
+
+给定源图与目标图
+\[
+\mathcal{G}_s=(\mathcal{V}_s,\mathcal{E}_s),\quad
+\mathcal{G}_t=(\mathcal{V}_t,\mathcal{E}_t).
+\]
+其中 $|\mathcal{V}_s|=n_s$，$|\mathcal{V}_t|=n_t$。源节点与目标节点分别带有特征
+\[
+\mathbf{h}_i^s\in\mathbb{R}^d,\quad
+\mathbf{h}_j^t\in\mathbb{R}^d.
+\]
+图匹配目标是在 $\mathcal{V}_s$ 与 $\mathcal{V}_t$ 之间寻找满足一对一约束的对应关系。对于多目标跟踪，节点可表示历史轨迹与当前检测；对于图像匹配，节点可表示关键点描述子；对于点云配准，节点可表示局部几何特征。随着 $n_s$ 与 $n_t$ 增大，候选匹配对数量 $n_s n_t$ 以及边一致性带来的二次耦合项会迅速增大，成为可扩展图匹配的主要瓶颈。
+
+FAPMatcher 旨在学习或估计一个候选集合 $\Omega\subseteq\mathcal{V}_s\times\mathcal{V}_t$，使其在保持关键匹配可行性的同时减少候选数量和局部求解代价。该目标不是替代 Graph Matching，而是在 Graph Matching 前后加入风险估计、剪枝和严格约束机制。该设定与经典 QAP、二次分配和谱匹配问题密切相关 \cite{koopmans1957assignment,lawler1963qap,leordeanu2005spectral}。
+
+\subsection{总体框架}
+
+FAPMatcher 的推理流程由十个步骤组成。首先从输入数据构造图对，并计算节点 affinity 与可选的边 affinity；其次运行一次 clean graph matching 得到参考分数；随后从图中抽取 compact graph summary，用于 LLM Teacher 或 Student Risk Predictor 估计风险先验。节点遗忘和边遗忘分别估计实体级与关系级 sensitivity。之后，FAPMatcher 将 affinity、sensitivity、几何/运动一致性以及 LLM/student prior 融合为候选分数，并通过 Patch Overlap Correction 修正高置信保护和重叠冗余。最后，双向 top-$k$ 剪枝产生候选图，候选图的连通分量诱导局部子图匹配，严格掩码保证最终 assignment 不会越过候选集合。
+
+\begin{algorithm}[t]
+\caption{FAPMatcher Inference}
+\label{alg:fapmatcher}
+\begin{algorithmic}[1]
+\REQUIRE Graph pair $(\mathcal{G}_s,\mathcal{G}_t)$, pruning budget $k$, probe budgets $B_p,B_e$
+\ENSURE Final assignment $\pi_\Omega$
+\STATE Construct node and edge features for $(\mathcal{G}_s,\mathcal{G}_t)$.
+\STATE Compute vertex affinity $B$ and edge affinity $M$ when available.
+\STATE Run clean matching $X^0=\GM(\mathcal{G}_s,\mathcal{G}_t)$.
+\STATE Build compact graph summary from margins, candidate statistics, motion/geometry cues and component structure.
+\STATE Obtain risk prior $L_{ij}$ from LLM Teacher or Student Risk Predictor.
+\STATE Estimate node sensitivity with budget $B_p$ and edge sensitivity with budget $B_e$.
+\STATE Compute candidate score $C_{ij}$ by combining affinity, sensitivity, geometry/motion and prior.
+\STATE Apply Patch Overlap Correction to obtain $C'_{ij}$.
+\STATE Build bidirectional top-$k$ candidate set $\Omega_k$ and induced candidate graph $\mathcal{H}_{\Omega}$.
+\STATE Run strict masked matching, optionally component-wise, and return $\pi_\Omega$.
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{图匹配基础建模}
+
+节点相似度由余弦相似度定义：
+\[
+B_{ij}
+=
+\cos(\mathbf{h}_i^s,\mathbf{h}_j^t)
+=
+\frac{(\mathbf{h}_i^s)^\top \mathbf{h}_j^t}
+{\|\mathbf{h}_i^s\|_2\|\mathbf{h}_j^t\|_2}.
+\]
+为了刻画图结构关系，定义源图和目标图中的边特征：
+\[
+\mathbf{e}_{ii'}^s
+=
+\mathrm{norm}([\mathbf{h}_i^s,\mathbf{h}_{i'}^s]),
+\quad
+\mathbf{e}_{jj'}^t
+=
+\mathrm{norm}([\mathbf{h}_j^t,\mathbf{h}_{j'}^t]).
+\]
+候选匹配对之间的边一致性为
+\[
+M_{(i,j),(i',j')}
+=
+\cos(\mathbf{e}_{ii'}^s,\mathbf{e}_{jj'}^t).
+\]
+
+令 $X\in\mathbb{R}^{n_s\times n_t}$ 为 relaxed matching matrix，$x=\mathrm{vec}(X)$。标准二次图匹配可写为
+\[
+x^\star
+=
+\arg\min_{x\in\mathcal{D}}
+\frac{1}{2}x^\top Qx-b^\top x,
+\]
+其中 $b=\mathrm{vec}(B)$，$Q$ 由边 affinity 构造。一般部分匹配约束为
+\[
+X\mathbf{1}\leq \mathbf{1},\quad
+X^\top\mathbf{1}\leq \mathbf{1},\quad
+X_{ij}\geq0.
+\]
+对于等规模 complete matching，可进一步使用
+\[
+X\mathbf{1}=\mathbf{1},\quad
+X^\top\mathbf{1}=\mathbf{1}.
+\]
+FAPMatcher 不改变该匹配目标，而是通过候选集合 $\Omega_k$ 将后续求解限制在更小、更可靠的可行区域中。在可微优化和 learnable graph matching 中，该类约束匹配形式也常作为神经网络之后的结构化求解层使用 \cite{amos2017optnet,he2021gmtracker,sarlin2020superglue}。
+
+\subsection{遗忘敏感性估计}
+
+遗忘敏感性用于衡量某一元素被扰动后对匹配结果造成的影响。clean matching 记为
+\[
+X^0=\mathrm{GM}(\mathcal{G}_s,\mathcal{G}_t).
+\]
+对于节点 $v$，扰动后的匹配为
+\[
+X^{(v)}
+=
+\mathrm{GM}(\phi_v(\mathcal{G}_s,\mathcal{G}_t)).
+\]
+节点遗忘操作包括置零、均值替换和噪声归一化：
+\[
+\mathbf{h}_v\leftarrow \mathbf{0},
+\quad
+\mathbf{h}_v\leftarrow
+\frac{1}{|\mathcal{V}|-1}
+\sum_{u\neq v}\mathbf{h}_u,
+\quad
+\mathbf{h}_v\leftarrow \mathrm{norm}(\mathbf{h}_v+\epsilon).
+\]
+
+对于边 $e$，扰动后的匹配为
+\[
+X^{(e)}
+=
+\mathrm{GM}(\psi_e(\mathcal{G}_s,\mathcal{G}_t)).
+\]
+边扰动定义为
+\[
+\mathbf{e}_{uv}\leftarrow \mathbf{0},
+\quad
+\mathbf{e}_{uv}\leftarrow \bar{\mathbf{e}},
+\quad
+\mathbf{e}_{uv}\leftarrow \mathrm{norm}(\mathbf{e}_{uv}+\epsilon).
+\]
+
+为了比较 score map 的分布变化，使用温度 $\tau$ 的行归一化分布：
+\[
+P^0_{ij}
+=
+\frac{\exp(X^0_{ij}/\tau)}
+{\sum_{j'}\exp(X^0_{ij'}/\tau)}.
+\]
+节点扰动的 L1 差异为
+\[
+D_{\mathrm{L1}}(v)
+=
+\frac{1}{n_sn_t}\|X^0-X^{(v)}\|_1.
+\]
+分布差异为
+\[
+D_{\mathrm{JS}}(v)
+=
+\frac{1}{n_s}
+\sum_i
+\mathrm{JS}(P^0_{i,:}\|P^{(v)}_{i,:}).
+\]
+assignment 改变量为
+\[
+D_{\mathrm{assign}}(v)
+=
+\frac{1}{n_s}
+\sum_i
+\mathbb{I}[\pi_i^0\neq \pi_i^{(v)}].
+\]
+节点敏感度由归一化后的三类差异加权得到：
+\[
+S_{\mathrm{node}}(v)
+=
+\lambda_1\widehat{D}_{\mathrm{L1}}(v)
++
+\lambda_2\widehat{D}_{\mathrm{JS}}(v)
++
+\lambda_3\widehat{D}_{\mathrm{assign}}(v).
+\]
+边敏感度同理定义为
+\[
+S_{\mathrm{edge}}(e)
+=
+\mu_1\widehat{D}_{\mathrm{L1}}(e)
++
+\mu_2\widehat{D}_{\mathrm{JS}}(e)
++
+\mu_3\widehat{D}_{\mathrm{assign}}(e).
+\]
+
+\subsection{大模型教师先验}
+
+LLM Teacher 被用于图风险判断，而非直接求解匹配。输入为 compact graph summary，包括节点数量、affinity margin、候选图统计、运动或几何风险、score uncertainty 与 component structure。输出为
+\[
+\mathcal{T}_{\mathrm{LLM}}
+=
+(\mathcal{P}_s,\mathcal{P}_t,\mathcal{E}_{\mathrm{pri}},a),
+\]
+其中 $\mathcal{P}_s,\mathcal{P}_t$ 表示 high-risk nodes，$\mathcal{E}_{\mathrm{pri}}$ 表示 priority candidate edges，$a$ 表示 strategy recommendation。候选边先验定义为
+\[
+L_{ij}=\mathbb{I}[(i,j)\in\mathcal{E}_{\mathrm{pri}}].
+\]
+该设计将语言模型限制为 teacher prior，使最终 matching 仍由 FAPMatcher 的候选剪枝和严格匹配模块完成。
+
+\subsection{学生风险模型蒸馏}
+
+为避免在线推理阶段依赖 LLM，FAPMatcher 将 teacher risk judgment 蒸馏为轻量本地模型。节点、边和图级策略 student 分别为
+\[
+f_{\theta}^{n}(z_v)\rightarrow \hat{y}_v,
+\quad
+f_{\theta}^{e}(z_{ij})\rightarrow \hat{y}_{ij},
+\quad
+f_{\theta}^{g}(z_\mathcal{G})\rightarrow \hat{a}.
+\]
+节点软标签由 LLM 标签与非 GT proxy risk 组合：
+\[
+y_v
+=
+\rho y_v^{\mathrm{LLM}}
++
+(1-\rho)y_v^{\mathrm{proxy}}.
+\]
+蒸馏损失为
+\[
+\mathcal{L}_{\mathrm{distill}}
+=
+\lambda_n\mathrm{BCE}(\hat{y}_v,y_v)
++
+\lambda_e\mathrm{BCE}(\hat{y}_{ij},y_{ij})
++
+\lambda_g\mathrm{CE}(\hat{a},a).
+\]
+Student 的输出仅用于风险排序、候选边优先级和策略选择，不产生最终 assignment。
+
+\subsection{候选剪枝与子图诱导}
+
+端点敏感度写为
+\[
+S_{ij}^{\mathrm{end}}
+=
+\frac{1}{2}
+\left(
+\widehat{S}_s(i)+\widehat{S}_t(j)
+\right).
+\]
+进一步融合节点与边风险：
+\[
+S_{ij}^{\mathrm{pair}}
+=
+\beta_n S_{ij}^{\mathrm{node}}
++
+\beta_e S_{ij}^{\mathrm{edge}}.
+\]
+候选分数定义为
+\[
+C_{ij}
+=
+\alpha \widehat{B}_{ij}
++
+\beta S_{ij}^{\mathrm{pair}}
++
+\gamma G_{ij}
++
+\delta L_{ij}.
+\]
+其中 $G_{ij}$ 为 geometry/motion consistency，例如 MOT 中的 IoU 或运动门控，$L_{ij}$ 为 LLM 或 Student prior。
+
+双向 top-$k$ 候选集合为
+\[
+\Omega_k
+=
+\Omega_k^{s\rightarrow t}
+\cup
+\Omega_k^{t\rightarrow s}.
+\]
+源到目标方向为
+\[
+\Omega_k^{s\rightarrow t}
+=
+\{(i,j)\mid j\in \mathrm{TopK}(C_{i,:},k)\}.
+\]
+目标到源方向为
+\[
+\Omega_k^{t\rightarrow s}
+=
+\{(i,j)\mid i\in \mathrm{TopK}(C_{:,j},k)\}.
+\]
+候选压缩率为
+\[
+R_{\mathrm{cand}}
+=
+1-
+\frac{|\Omega_k|}{n_sn_t}.
+\]
+
+候选集合诱导二部图
+\[
+\mathcal{H}_{\Omega}
+=
+(\mathcal{V}_s\cup\mathcal{V}_t,\Omega_k),
+\]
+并可分解为连通分量：
+\[
+\mathcal{H}_{\Omega}
+=
+\bigcup_{c=1}^{C}
+\mathcal{H}_{\Omega}^{(c)}.
+\]
+由此可将大匹配问题拆分为多个局部匹配问题。
+
+\subsection{严格掩码匹配}
+
+候选剪枝后，严格掩码保证不可行候选不会被恢复：
+\[
+\widetilde{X}_{ij}
+=
+\begin{cases}
+X_{ij},&(i,j)\in\Omega_k,\\
+-\infty,&(i,j)\notin\Omega_k.
+\end{cases}
+\]
+因此局部或全局 masked matching 的支撑集满足
+\[
+\mathrm{supp}(X^\star_\Omega)\subseteq\Omega_k.
+\]
+该约束使候选剪枝成为严格可执行的搜索空间限制，而不是仅用于 soft reranking 的启发式权重。
+
+\subsection{Patch 重叠校正机制}
+
+Patch 在本文中表示 overlap-aware candidate-mask correction，而不是视觉 patch 生成。令 $p_{ij}$ 为 keep probability 或 normalized candidate score，$q_{ij}$ 为 clean confidence。高置信保护项为
+\[
+\mathcal{L}_{\mathrm{protect}}
+=
+\sum_{ij}q_{ij}(1-p_{ij}).
+\]
+重叠冗余项为
+\[
+\mathcal{L}_{\mathrm{overlap}}
+=
+\sum_i\sum_{j\neq j'}
+p_{ij}p_{ij'}O^t_{jj'}
++
+\sum_j\sum_{i\neq i'}
+p_{ij}p_{i'j}O^s_{ii'}.
+\]
+其中 $O^s$ 和 $O^t$ 可由 bounding-box IoU、描述子相似度或几何邻近关系得到。可训练形式的 patch objective 为
+\[
+\mathcal{L}_{\mathrm{patch}}
+=
+\mathcal{L}_{\mathrm{teacher}}
++
+\lambda_p\mathcal{L}_{\mathrm{protect}}
++
+\lambda_o\mathcal{L}_{\mathrm{overlap}}.
+\]
+在无需额外训练的场景中，采用 score correction：
+\[
+C'_{ij}
+=
+C_{ij}
++
+\rho q_{ij}
+-
+\eta \Delta^{\mathrm{overlap}}_{ij}.
+\]
+该项提升高置信候选的保护强度，同时抑制同一源节点或目标节点附近的冗余重叠候选。
+
+\subsection{预算化遗忘敏感性}
+
+精确遗忘需要对所有节点或边逐一扰动并重复匹配，难以直接扩展到拥挤图。FAPMatcher 使用非 GT 风险函数 $r(v)$ 选择预算探测集合：
+\[
+\mathcal{P}
+=
+\mathrm{TopK}(r(v),B_p).
+\]
+最终估计值为
+\[
+\widehat{S}(v)=
+\begin{cases}
+S(v),&v\in\mathcal{P},\\
+r(v),&v\notin\mathcal{P}.
+\end{cases}
+\]
+边遗忘同样使用预算 $B_e$，从低 margin、高 ambiguity、component boundary 或 Student edge priority 中选择探测边。
+
+\subsection{复杂度分析}
+
+记一次完整 Graph Matching 的开销为 $T_{\mathrm{GM}}$。完整匹配本身的复杂度由底层求解器决定。精确节点遗忘需要
+\[
+O((n_s+n_t)T_{\mathrm{GM}}),
+\]
+预算节点遗忘降低为
+\[
+O(B_pT_{\mathrm{GM}}),
+\]
+预算边遗忘为
+\[
+O(B_eT_{\mathrm{GM}}).
+\]
+候选图划分进一步降低局部匹配的 cost proxy。完整候选图的代理代价为
+\[
+\mathcal{C}_{\mathrm{full}}
+=
+n_s^3n_t^3,
+\]
+分量匹配代价为
+\[
+\mathcal{C}_{\mathrm{part}}
+=
+\sum_c
+|\mathcal{V}_s^{(c)}|^3
+|\mathcal{V}_t^{(c)}|^3.
+\]
+相应的代价压缩率为
+\[
+R_{\mathrm{cost}}
+=
+1-
+\frac{\mathcal{C}_{\mathrm{part}}}
+{\mathcal{C}_{\mathrm{full}}}.
+\]
+因此，FAPMatcher 的扩展性来自两个层面：预算化 sensitivity 减少重复求解次数，候选剪枝与子图诱导减少后续匹配空间。
+
+\subsection{方法小结}
+
+FAPMatcher 将遗忘敏感性、语言模型教师先验、学生风险蒸馏、边级风险建模与重叠校正统一到候选剪枝框架中。其关键特征包括：以 forgetting sensitivity 评估实体和结构边的重要性；以 compact graph summary 驱动 LLM Teacher 而非直接匹配；以 Student Distillation 替代在线 LLM 调用；以 Patch Overlap Correction 提升剪枝安全性；以严格掩码和候选图划分保证匹配约束可执行。该方法面向大图匹配中的搜索空间压缩问题，为 MOT、图像匹配和点云配准等任务提供统一的风险引导匹配框架。

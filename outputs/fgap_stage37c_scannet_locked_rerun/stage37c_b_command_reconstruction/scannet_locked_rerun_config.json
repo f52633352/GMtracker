@@ -1,0 +1,67 @@
+{
+  "baseline": "LoFTR corrected",
+  "method": "FAPMatcher-LoFTR",
+  "split": "held-out 6 valid ScanNet-mini pairs",
+  "benchmark_status": "SCANNET_LOFTR_METRIC_ALIGNED_EXTERNAL_BASELINE",
+  "selected_config": {
+    "graph_type": "LoFTR-expanded",
+    "expansion_k": 4,
+    "candidate_reduction_target": 0.25,
+    "anchor_policy": "top90",
+    "min_candidates_per_source": 1,
+    "sensitivity_keep_weight": 1.0,
+    "patch_protect_weight": 0.25,
+    "overlap_penalty": 0.1
+  },
+  "expected_config": {
+    "graph_type": "LoFTR-expanded",
+    "expansion_k": 4,
+    "candidate_reduction_target": 0.25,
+    "anchor_policy": "top90",
+    "min_candidates_per_source": 1,
+    "sensitivity_keep_weight": 1.0,
+    "patch_protect_weight": 0.25,
+    "overlap_penalty": 0.1
+  },
+  "config_mismatches": [],
+  "expected_metrics": {
+    "loftr_baseline": {
+      "AUC@5": 23.96804535100159,
+      "AUC@10": 49.96746382726304,
+      "AUC@20": 66.65039858029819,
+      "P": 61.50829576922657,
+      "MS": 61.50829576922657
+    },
+    "fapmatcher_loftr": {
+      "AUC@5": 38.11099442780858,
+      "AUC@10": 60.72216388057095,
+      "AUC@20": 72.02774860695216,
+      "P": 73.4875299265299,
+      "MS": 64.3006781693149,
+      "Cand.Red.LoFTRGraph": 0.24996957783372645,
+      "Cand.Red.Full": 0.9975733322844057
+    },
+    "eval_pair_count": 6
+  },
+  "paths": {
+    "stage19_dashboard": "outputs\\fgap_stage19_metric_aligned_external_baselines\\stage19_dashboard.json",
+    "stage19_report": "outputs\\fgap_stage19_metric_aligned_external_baselines\\stage19_report.md",
+    "stage19_scannet_dir": "outputs\\fgap_stage19_metric_aligned_external_baselines\\stage19b_scannet",
+    "stage19_comparison": "outputs\\fgap_stage19_metric_aligned_external_baselines\\stage19b_scannet\\scannet_metric_aligned_comparison.csv",
+    "stage19_split": "outputs\\fgap_stage19_metric_aligned_external_baselines\\stage19b_scannet\\scannet_valid_pair_split.csv",
+    "stage16_dir": "outputs/fgap_stage16_fapmatcher_loftr",
+    "stage16_config": "outputs/fgap_stage16_fapmatcher_loftr/stage16d_selected3_smoke/selected_fapmatcher_loftr_config.json",
+    "loftr_root": "external/scannet_baselines/LoFTR",
+    "loftr_checkpoint": "external/scannet_baselines/checkpoints/loftr/indoor_ds_new.ckpt",
+    "scannet_image_root": "external/SuperGluePretrainedNetwork/assets/scannet_sample_images",
+    "scannet_pair_list": "external/SuperGluePretrainedNetwork/assets/scannet_sample_pairs_with_gt.txt",
+    "scannet_metric_convention": "outputs/fgap_stage8ij_scannet_recovery/stage8i_c_convention_search/best_convention.json",
+    "scannet_valid_pairs_dir": "outputs/fgap_stage8ij_scannet_recovery/stage8i_d_valid_pairs",
+    "teacher_labels": "outputs/fgap_stage8ij_scannet_recovery/stage8j_valid_pair_strict_fapmatcher/combined_scannet_llm_parsed.jsonl",
+    "descriptor_npz_dir": "outputs/fgap_stage4d_scannet_descriptor_mini/descriptor_npz"
+  },
+  "blockers": [],
+  "locked_config_recovered": true,
+  "no_tuning": true,
+  "not_original_gmatcher_reproduction": true
+}

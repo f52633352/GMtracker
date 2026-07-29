@@ -1,0 +1,6 @@
+artifact,path,exists
+paper_metrics,outputs\fgap_paper_metric_aligned\mot_paper_metrics.csv,True
+paper_report,outputs\fgap_paper_metric_aligned\mot_paper_metrics_report.md,True
+stage2h_metrics,outputs\fgap_stage2h_motion_switch_control\strategy_metric_results.csv,True
+stage2h_pruning,outputs\fgap_stage2h_motion_switch_control\pruning_safety_summary.csv,True
+stage3_table,outputs\fgap_stage3_tables\table6_best_final_controlled_tracking.csv,True

@@ -1,0 +1,9 @@
+scope,limitation,severity,safe_handling
+MOT,Controlled internal MOT subset; not official MOTChallenge.,expected,State controlled/not official in reports.
+MOT,HOTA/MT/ML unavailable where evaluator did not emit them.,expected,Keep NA values with metric notes.
+ScanNet,ScanNet-mini descriptor experiment only.,expected,Do not claim full ScanNet benchmark.
+3DMatch,3DMatch-mini experiment only.,expected,Do not claim official 3DMatch benchmark.
+Stage 7A,LLM teacher sees compact graph summaries only; teacher labels are experimental.,expected,Do not claim direct matching by LLM.
+Stage 7B,Student trained on only 20 teacher cases; edge/strategy students are weak.,expected,Claim proof-of-concept/local approximation only.
+Stage 7C/D,Edge and patch experiments are calibrated on small controlled MOT cases.,expected,"Report component-level support, not official accuracy."
+Stage 7E,Final edge+patch calibrated method improves over frozen FGAP but not over student-only pruning.,expected,State honestly; no overclaim.

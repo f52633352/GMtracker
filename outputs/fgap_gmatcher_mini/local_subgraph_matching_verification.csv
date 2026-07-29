@@ -1,0 +1,4 @@
+pair_id,subgraph_id,subgraph_num_nodes0,subgraph_num_nodes1,original_solver_used,fallback_solver_used,local_assignment_available,local_score_map_available,local_distribution_available,local_output_finite,valid_local_result,invalid_reason
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,0,4,4,False,False,False,False,False,True,False,cannot import name '_scs_gpu' from 'scs' (C:\Users\fx\AppData\Roaming\Python\Python313\site-packages\scs\__init__.py)
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,0,4,4,False,False,False,False,False,True,False,cannot import name '_scs_gpu' from 'scs' (C:\Users\fx\AppData\Roaming\Python\Python313\site-packages\scs\__init__.py)
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,0,4,4,False,False,False,False,False,True,False,cannot import name '_scs_gpu' from 'scs' (C:\Users\fx\AppData\Roaming\Python\Python313\site-packages\scs\__init__.py)

@@ -1,0 +1,5 @@
+asset,path,exists,file_count
+fragments,D:/coding/C/3dmatch_registration/fragments,True,0
+descriptors,D:/coding/C/3dmatch_registration/descriptors,True,0
+keypoints,D:/coding/C/3dmatch_registration/keypoints,True,0
+gt_transforms,D:/coding/C/3dmatch_registration/gt_transforms,True,0

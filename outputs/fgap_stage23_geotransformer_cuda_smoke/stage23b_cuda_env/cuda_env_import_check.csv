@@ -1,0 +1,2 @@
+check,status,details
+cuda_env_ready,SKIP,BLOCKED_SYSTEM_COMPILER

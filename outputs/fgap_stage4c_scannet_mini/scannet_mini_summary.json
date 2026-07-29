@@ -1,0 +1,77 @@
+{
+  "command": "python experiments\\fgap_stage4\\run_stage4c_scannet_mini.py --superglue_root external\\SuperGluePretrainedNetwork --search_roots D:\\coding\\C . data datasets --max_pairs 20 --max_keypoints 128 --methods full_matching random_topk affinity_topk sensitivity_topk --k_values 2 --probe_budget_nodes 8 --require_actual_scannet --output_dir outputs\\fgap_stage4c_scannet_mini",
+  "data_source": "SuperGlue ScanNet sample assets",
+  "actual_scannet_used": true,
+  "image_dir": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_images",
+  "pair_list": "D:\\coding\\C\\GMTracker\\external\\SuperGluePretrainedNetwork\\assets\\scannet_sample_pairs_with_gt.txt",
+  "pairs_selected": 15,
+  "npz_files_generated": 15,
+  "pairs_evaluated": 15,
+  "superglue_matches_available": true,
+  "feature_modes": [
+    "coordinate_feature_fallback"
+  ],
+  "summary_rows": [
+    {
+      "method": "affinity_topk",
+      "k": 2,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "affinity_topk",
+      "pairs": 15,
+      "mean_candidate_reduction": 0.9714145278751288,
+      "mean_gt_retention": 0.18347866851297073,
+      "mean_match_accuracy": 0.014147688060731538,
+      "mean_precision_at_matched": 0.00552638850511191,
+      "mean_assignment_agreement_with_full": 0.050049980338796186,
+      "mean_runtime_ms": 3.416059996622304,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "method": "full_matching",
+      "k": 0,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "exact_full",
+      "pairs": 15,
+      "mean_candidate_reduction": 0.0,
+      "mean_gt_retention": 1.0,
+      "mean_match_accuracy": 0.014986505972720181,
+      "mean_precision_at_matched": 0.004464285714285714,
+      "mean_assignment_agreement_with_full": 1.0,
+      "mean_runtime_ms": 1.5535533428192139,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "method": "random_topk",
+      "k": 2,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "random_topk",
+      "pairs": 15,
+      "mean_candidate_reduction": 0.9782580128475247,
+      "mean_gt_retention": 0.01223527368159134,
+      "mean_match_accuracy": 0.004103228593024511,
+      "mean_precision_at_matched": 0.0011294642857142857,
+      "mean_assignment_agreement_with_full": 0.008068539816053384,
+      "mean_runtime_ms": 3.997873328626156,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "method": "sensitivity_topk",
+      "k": 2,
+      "feature_mode": "coordinate_feature_fallback",
+      "sensitivity_mode": "approx_budgeted_sensitivity",
+      "pairs": 15,
+      "mean_candidate_reduction": 0.9705894587758969,
+      "mean_gt_retention": 0.20090865148382936,
+      "mean_match_accuracy": 0.020383730424957943,
+      "mean_precision_at_matched": 0.008380724745856325,
+      "mean_assignment_agreement_with_full": 0.04460145877477864,
+      "mean_runtime_ms": 4.022980007963876,
+      "nan_count": 0,
+      "inf_count": 0
+    }
+  ],
+  "caveat": "small controlled ScanNet-mini image-pair experiment; not full ScanNet benchmark"
+}

@@ -1,0 +1,32 @@
+{
+  "protected_source_diff": "CLEAN",
+  "gate1_method_alignment_status": "PASS_WITH_CAVEATS",
+  "gate2_metric_alignment_status": "PASS_WITH_CAVEATS",
+  "gate3_data_quality_status": "PASS_WITH_CAVEATS",
+  "gate4_lota_status": "LoTA-B/C",
+  "mot_lota": "LoTA-B-",
+  "scannet_lota": "LoTA-B",
+  "threedmatch_lota": "LoTA-C",
+  "overall_lota": "LoTA-B/C",
+  "freeze_decision": "FREEZE_READY_WITH_CAVEATS",
+  "freeze_blockers": [],
+  "supported_claims": [
+    "candidate reduction",
+    "LLM/Student causal effect in 3DMatch CPU-smoke",
+    "ScanNet LoFTR-backed metric-aligned improvement",
+    "MOT17 controlled-core metric alignment"
+  ],
+  "caveated_claims": [
+    "general quality preservation",
+    "3DMatch CPU-smoke metric improvement",
+    "forgetting sensitivity usefulness"
+  ],
+  "not_allowed_claims": [
+    "official MOTChallenge",
+    "official 3DMatch reproduction",
+    "original GMatcher / official GeoTransformer reproduction",
+    "SOTA",
+    "full benchmark completion"
+  ],
+  "recommended_next_action": "Proceed to patched final freeze/four-gate package with explicit caveats; do not claim official benchmarks or SOTA."
+}

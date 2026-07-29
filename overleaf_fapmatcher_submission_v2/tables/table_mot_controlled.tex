@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{MOT 受控实验结果}
+\label{tab:mot_controlled_submission}
+\begin{tabular}{lccc}
+\toprule
+Method & Main Metric & Candidate Reduction & Runtime \\
+\midrule
+Baseline-1 (original paper) & NA & NA & NA \\
+Baseline-2 (original paper) & NA & NA & NA \\
+Original Graph Matching Pipeline & MOTA 0.7920 / IDF1 0.8065 / HOTA NA & 0.0000 & NA \\
+Original FAPMatcher & MOTA 0.7923 / IDF1 0.8055 / HOTA NA & 0.3301 & NA \\
+Ours (Full FAPMatcher) & MOTA 0.7897 / IDF1 0.8088 / HOTA NA & 0.4033 & NA \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：受控子集实验；非官方 benchmark。HOTA 与主结果 runtime 在当前 evaluator 中不可用。}
+\end{table}

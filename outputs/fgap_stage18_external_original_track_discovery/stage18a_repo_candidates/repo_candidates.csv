@@ -1,0 +1,1156 @@
+url,repo_name,owner,stars,last_update,default_branch,description,source,seed_evidence,readme_url,readme_evidence,readme_fetch_status,scannet_supported,threedmatch_supported,checkpoint_mentioned,eval_mentioned,local_clone_path,local_commit,likely_role,officialness,reason
+https://github.com/jiaweihe1996/GMTracker,GMTracker,jiaweihe1996,116,2026-05-13T03:49:25Z,main,"Official PyTorch implementation of ""Learnable Graph Matching: Incorporating Graph Partitioning with Deep Feature Learning for Multiple Object Tracking"" (CVPR 2021). ",arXiv:2303.15414 and repository page,"The TPAMI/practical-paradigm paper states code will be available at this repository, but the public README identifies the repo as the CVPR 2021 MOT implementation.",https://raw.githubusercontent.com/jiaweihe1996/GMTracker/master/README.md,"
+
+# GMTracker
+
+This repository is the official PyTorch implementation of the CVPR 2021 paper: *Learnable Graph Matching: Incorporating Graph Partitioning with Deep Feature Learning for Multiple Object Tracking*.   
+[[arXiv](https://arxiv.org/abs/2103.16178)] [[CVF open access](https://openaccess.thecvf.com/content/CVPR2021/html/He_Learnable_Graph_Matching_Incorporating_Graph_Partitioning_With_Deep_Feature_Learning_CVPR_2021_paper.html)]
+
+![Method Visualization](vis/pipeline.jpg)
+
+## Getting Started
+
+1. Clone this repository:
+```clone
+git clone --recursive https://github.com/jiaweihe1996/GMTracker
+```
+2. Install requirements:
+- Python == 3.6.X
+- PyTorch >= 1.4 with CUDA >=10.0 (tested on PyTorch 1.4.0)
+- torchvision 
+- torch_geometric
+
+```setup
+pip install -r requirements.txt
+# Install scs-gpu
+pip uninstall scs
+cd scs-python
+python setup.py install --scs --gpu
+```
+3. Download the [MOT17](https://motchallenge.net/data/MOT17.zip) data and unzip. The data files' structure is like
+```
+--- data  
+    --- MOT17 
+        --- train  
+            --- MOT17-02  
+            --- MOT17-04  
+            ...  
+        --- test  
+            --- MOT17-01  
+            --- MOT17-03  
+            ...  
+```
+4. Extract inital ReID features:
+
+- **(Preference)** For convenience, we provide the preprocessed detection appearance features, which are stored in `npy` files. You can download them from [GoogleDrive](https://drive.google.com/file/d/1POVU2mWBet6QVX-hOoexeecNU0KrNl6c/view?usp=sharing) or [BaiduPan](https://pan.baidu.com/s/1SOL1hAIrSzYBRsyMYKyOIw) (code: dyvk) and unzip it.
+- Or get refined detections and extract inital ReID features from the ReID model.
+
+
+5. Run GMTracker on a sequence:
+```demo
+python gmtracker_app.py --sequence_dir /path/to/MOT/sequence --detection_file /path/to/detection.npy  --checkpoint_dir /path/to/checkpoint_dir --max_age 100 --reid_thr 0.6 --output_file /path/to/output.txt
+```
+For example, on MOT17-01 sequence (static camera) with DPM detector:
+```
+python gmtracker_app.py --sequence_dir data/MOT17/test/MOT17-01 --detection_file npy/npytest_tracktor/MOT17-01-DPM.npy  --checkpoint_dir experiments/static/params/0001 --max_age 100 --reid_thr 0.6 --output_file results/test/MOT17-01-DPM.txt
+```
+or cross validation on MOT17-05-DPM (moving camera, fold2 in val set):
+```
+python gmtracker_app.py --sequence_dir data/MOT17/train/MOT17-05 --detection_file npy/npyval_tracktor/MOT17-05-DPM.npy  --checkpoint_dir experiments/moving/params/0001/fold2 --max_age 100 --reid_thr 0.6 --output_file results/crossval/MOT17-05-DPM.txt
+```
+ - attributes of each sequences:
+ ```
+FOLD0_VAL = ['MOT17-02', 'MOT17-10', 'MOT17-13']
+FOLD1_VAL = ['MOT17-04', 'MOT17-11']
+FOLD2_VAL = ['MOT17-05', 'MOT17-09']
+
+STATIC = ['MOT17-01', 'MOT17-03', 'MOT17-08', 'MOT17-02', 'MOT17-04', 'MOT17-09']
+MOVING = ['MOT17-06', 'MOT17-07', 'MOT17-12', 'MOT17-14', 'MOT17-05', 'MOT17-10', 'MOT17-11', 'MOT17-13']
+ ```
+6. Track on all sequences on MOT17 test set:
+```all
+python motchallenge_tracking.py
+```
+7. Visualize tracking results:
+```demo
+python show_results.py --sequence_dir /path/to/MOT/sequence --result_file /path/to/result.txt --output_file /path/to/output.avi
+```
+8. Cross validation for all sequences on MOT17:
+```val
+python cross_validation.py
+```
+9. Evaluate cross validation results:
+- You should first organize the validation data folder and put the groundtruth file at `MOT17/val/sequense-det/gt/gt.txt` like
+```
+--- val
+    --- MOT17-02-DPM
+        --- gt
+            ---gt.txt
+    --- MOT17-02-FRCNN
+        ...
+    --- MOT17-02-SDP
+        ...
+    --- MOT17-04-DPM
+    ...
+```
+- and run:
+```
+python -m motmetrics.apps.eval_motchallenge ./MOT17/val ./result/val
+```
+10. Training:
+
+    Please download gt.npy from [GoogleDrive](https://drive.google.com/file/d/18T-qNvR_YGuHtk4L3xQDg4bTOTIkBGwz/view?usp=sharing) or [Baidu](https://pan.baidu.com/s/1P-w_NnwQJCffbr06mdvNFg)(code: v277), and unzip them in `./npy/` folder, and run
+```
+python trainGMMOT.py
+```
+11. Tracklet linear interpolation:
+```
+python linear_interpolation.py [--input_dir /path/to/onlinetrackeroutput] --output_dir /path/to/outputdir
+```
+## Acknowledgement
+
+This implementation is mainly based on [deep_sort](https://github.com/nwojke/deep_sort) repo under GPL-3.0 License. Our ReID model is trained via [deep-person-reid](https://github.com/KaiyangZhou/deep-person-reid) repo. The codes in qpth folder are mainly from [qpth](https://github.com/locuslab/qpth).
+## Citing GMTracker
+
+If you find this repo useful in your research, please consider citing the following paper:
+
+```
+@InProceedings{he2021gmtracker,
+    author    = {He, Jiawei and Huang, Zehao and Wang, Naiyan and Zhang, Zhaoxiang},
+    title     = {Learnable Graph Matching: Incorporating Graph Partitioning With Deep Feature Learning for Multiple Object Tracking},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month     = {June},
+    year      = {2021},
+    pages     = {5299-5309}
+}
+```
+",OK,False,False,True,True,.,2a6cc6343b6f99bfae4edde4d0f58e6c9ca14cdf,LIKELY_TARGET_REPO_INCOMPLETE,LIKELY_TARGET_REPO,"Official/likely target repository for the graph-matching papers, but public README and file tree expose MOT code; ScanNet and 3DMatch experiment tracks/checkpoints are not identified."
+https://github.com/Tangshitao/QuadtreeAttention,QuadTreeAttention,Tangshitao,368,2026-06-24T13:35:48Z,master,QuadTree Attention for Vision Transformers (ICLR2022),arXiv:2201.02767 and local Stage 14/15 clone,QuadTree Attention reports ScanNet feature-matching results and has LoFTR-family code/checkpoints.,https://raw.githubusercontent.com/Tangshitao/QuadTreeAttention/master/README.md,"This repository contains codes for quadtree attention. This repo contains codes for feature matching, image classficiation, object detection and semantic segmentation.
+
+<div align=""center"">
+  <img width=""800"", src=""./teaser.png"">
+</div>
+
+
+# Installation
+1. Compile the quadtree attention operation
+```cd QuadTreeAttention&&python setup.py install```
+2. Install the package for each task according to each README.md in the separate directory. 
+
+# Model Zoo and Baselines
+We provide baselines results and model zoo in the following.
+
+### Feature matching
+#### News! QuadTree Attention achieves the best single model performance among all public available pretrained models in image matching chanllenge 2022. Please refer to this [[post]](https://www.kaggle.com/competitions/image-matching-challenge-2022/discussion/328805).
+
+- Quadtree on Feature matching
+
+| Method           | AUC@5 | AUC@10 | AUC@20 | Model |
+|------------------|:----:|:-----:|:------:|:-------:|
+| ScanNet     | 24.9  |  44.7 |  61.8 |[[Google]](https://drive.google.com/file/d/1pSK_8GP1WkqKL5m7J4aHvhFixdLP6Yfa/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_feature_match/indoor.ckpt) |
+| Megadepth   | 53.5  |  70.2 |  82.2 |[[Google]](https://drive.google.com/file/d/1UOYdzbrXHU9kvVy9tscCCO7BB3G4rWK4/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_feature_match/outdoor.ckpt) |
+
+### Image classification
+
+- Quadtree on ImageNet-1K
+
+| Method           | Flops | Acc@1 | Model |
+|------------------|:----:|:-----:|:-----:|
+| Quadtree-B-b0        |  0.6 |  72.0 |  [[Google]](https://drive.google.com/file/d/13hBEBXXmTc3NI0WOqNE89Yd5GZf7wCJN/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_cls/b0.pth) |
+| Quadtree-B-b1        |  2.3 |  80.0 |  [[Google]](https://drive.google.com/file/d/1NB1Yu0R7QQPmo2pgQGxDbcElRx2Nc5xj/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_cls/b2.pth) |
+| Quadtree-B-b2        |  4.5 |  82.7 |  [[Google]](https://drive.google.com/file/d/1MTexxhDpRE9idpxwswZOGsqAlt9q2L2h/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_cls/b2.pth) |
+| Quadtree-B-b3        | 7.8  |  83.8 |  [[Google]](https://drive.google.com/file/d/1Rx_JhGDKXKfOakY8n5HQgxuAyrjBA7jA/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_cls/b3.pth) |
+| Quadtree-B-b4        | 11.5 |  84.0 |  [[Google]](https://drive.google.com/file/d/1AiPWGJYZdqz09PZER3JpZuMJYBR___MG/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_cls/b4.pth) |
+
+### Object detection and instance segmentation
+
+- Quadtree on COCO
+
+#### Baseline Detectors
+
+
+|   Method   | Backbone | Pretrain    | Lr schd | Aug | Box AP | Mask AP | Model    |
+|------------|----------|-------------|:-------:|:---:|:------:|:-------:|:-------:|
+|  RetinaNet | Quadtree-B-b0 | ImageNet-1K |    1x   |  No |  38.4  |    -    | [[Google]](https://drive.google.com/file/d/1EkzDVRqz6L_2ZzVkAj-byQIB4CCr3gNp/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_detection/b0.pth) |
+|  RetinaNet | Quadtree-B-b1 | ImageNet-1K |    1x   |  No |  42.6  |    -    | [[Google]](https://drive.google.com/file/d/1xqZoptlHj1nWEVvUBqSOiIlEiy1Y5gws/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_detection/b1.pth) |
+|  RetinaNet | Quadtree-B-b2 | ImageNet-1K |    1x   |  No |  46.2  |    -    | [[Google]](https://drive.google.com/file/d/1n6Zyvgdf4slhKMsG4CpckGDCNbB_48oi/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_detection/b2.pth) |
+|  RetinaNet | Quadtree-B-b3 | ImageNet-1K |    1x   |  No |  47.3  |    -    | [[Google]](https://drive.google.com/file/d/1SVIWM9JFfW9a1jIjB8gdkpOaccSgKUGc/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_detection/b3.pth) |
+|  RetinaNet | Quadtree-B-b4 | ImageNet-1K |    1x   |  No |  47.9  |    -    | [[Google]](https://drive.google.com/file/d/1nMUhg2N59FWqbIAbZcLwSe07L1OjPHiY/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_detection/b4.pth) |
+| Mask R-CNN | Quadtree-B-b0 | ImageNet-1K |    1x   |  No |  38.8  |   36.5  | [[Google]](https://drive.google.com/file/d/1f_NGHygQC8Y-EVLeHE5T7UjZU5n6WJJs/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_maskrcnn/b0_1x.pth) |
+| Mask R-CNN | Quadtree-B-b1 | ImageNet-1K |    1x   |  No |  43.5  |   40.1  | [[Google]](https://drive.google.com/file/d/1916HZGGzdfHVL2osTUHOlKKH-88NkbhE/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_maskrcnn/b1_1x.pth) |
+| Mask R-CNN | Quadtree-B-b2 | ImageNet-1K |    1x   |  No |  46.7  |   42.4  | [[Google]](https://drive.google.com/file/d/1KhKVbslAUw6tbSHDxb6vZXLGsY__gcQ_/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_maskrcnn/b2_1x.pth) |
+| Mask R-CNN | Quadtree-B-b3 | ImageNet-1K |    1x   |  No |  48.3  |   43.3  | [[Google]](https://drive.google.com/file/d/1_STW0pE1Gt-JrLdd-G1-skheb7XTHD3y/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_maskrcnn/b3_1x.pth) |
+| Mask R-CNN | Quadtree-B-b4 | ImageNet-1K |    1x   |  No |  48.6  |   43.6 | [[Google]](https://drive.google.com/file/d/1jebBbBhtCHw3rmHM32Kf4Z8sDlCpaGr4/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_maskrcnn/b4_1x.pth) |
+
+### Semantic Segmentation
+
+- Quadtree on ADE20K
+
+| Method       | Backbone   | Pretrain    | Iters | mIoU | Model |
+|--------------|------------|-------------|-------|------|------|
+| Semantic FPN | Quadtree-b0   | ImageNet-1K | 160K   | 39.9 |[[Google]](https://drive.google.com/file/d/1qTman3_vAnEJs8g_5CeOr8wtcCK2gvJM/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_seg/b0.pth) |
+| Semantic FPN | Quadtree-b1  | ImageNet-1K | 160K   | 44.7 |[[Google]](https://drive.google.com/file/d/1SQKe9FmpmR__Fq0bNYEvO0T_5B--zs7b/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_seg/b1.pth) |
+| Semantic FPN | Quadtree-b2 | ImageNet-1K | 160K   | 48.7 |[[Google]](https://drive.google.com/file/d/1pyyJWvXPRxApNiCRaR4c73nVQf-yCKQ2/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_seg/b2.pth) |
+| Semantic FPN | Quadtree-b3  | ImageNet-1K | 160K   | 50.0 | [[Google]](https://drive.google.com/file/d/1odZkr2c0Oa8jJxr3TUsgKrHaLwuMInfp/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_seg/b3.pth) |
+| Semantic FPN | Quadtree-b4  | ImageNet-1K | 160K   | 50.6 | [[Google]](https://drive.google.com/file/d/16ZBvzR51XUk3cpnJ6D1BgIvFS9oSzzh8/view?usp=sharing)/[[GitHub]](https://github.com/Tangshitao/QuadTreeAttention/releases/download/QuadTreeAttention_seg/b4.pth) |
+
+## Citation
+
+```
+@article{tang2022quadtree,
+  title={QuadTree Attention for Vision Transformers},
+  author={Tang, Shitao and Zhang, Jiahui and Zhu, Siyu and Tan, Ping},
+  journal={ICLR},
+  year={2022}
+}
+```
+## License
+
+The MIT License (MIT)
+
+Copyright (c) 2022 Shitao Tang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the ""Software""), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED ""AS IS"", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+",OK,True,False,True,False,D:/coding/C/GMTracker/external/scannet_baselines/QuadTreeAttention,549a1efa167308bf444472032d7a90837ea73f69,SUPPORTING_BASELINE_REPO,SUPPORTING_BASELINE_REPO,"Useful external/supporting baseline, not the original GMatcher ScanNet/3DMatch track."
+https://github.com/zju3dv/LoFTR,LoFTR,zju3dv,2922,2026-06-28T08:26:52Z,master,"Code for ""LoFTR: Detector-Free Local Feature Matching with Transformers"", CVPR 2021, T-PAMI 2022",LoFTR paper/repo and local Stage 15 corrected smoke,"LoFTR is a strong ScanNet image-matching baseline, not the target GMatcher track.",https://raw.githubusercontent.com/zju3dv/LoFTR/master/README.md,"# LoFTR: Detector-Free Local Feature Matching with Transformers
+### [Project Page](https://zju3dv.github.io/loftr) | [Paper](https://arxiv.org/pdf/2104.00680.pdf)
+<br/>
+
+> LoFTR: Detector-Free Local Feature Matching with Transformers  
+> [Jiaming Sun](https://jiamingsun.ml)<sup>\*</sup>, [Zehong Shen](https://zehongs.github.io/)<sup>\*</sup>, [Yu'ang Wang](https://github.com/angshine)<sup>\*</sup>, [Hujun Bao](http://www.cad.zju.edu.cn/home/bao/), [Xiaowei Zhou](http://www.cad.zju.edu.cn/home/xzhou/)  
+> CVPR 2021
+
+![demo_vid](assets/loftr-github-demo.gif)
+
+## TODO List and ETA
+- [x] Inference code and pretrained models (DS and OT) (2021-4-7)
+- [x] Code for reproducing the test-set results (2021-4-7)
+- [x] Webcam demo to reproduce the result shown in the GIF above (2021-4-13)
+- [x] Training code and training data preparation (expected 2021-6-10)
+
+Discussions about the paper are welcomed in the [discussion panel](https://github.com/zju3dv/LoFTR/discussions).
+
+:thinking: **FAQ**
+
+1. Undistorted images from D2Net are not available anymore.  
+   For a temporal alternative, please use the undistorted images provided by the MegaDepth_v1 (should be downloaded along with the required depth files). We numerically compared these images and only found very subtle difference.
+
+:triangular_flag_on_post: **Updates**
+- Check out [QuadTreeAttention](https://github.com/Tangshitao/QuadTreeAttention), a new attention machanism that improves the efficiency and performance of LoFTR with less demanding GPU requirements for training.
+- :white_check_mark: Integrated to [Huggingface Spaces](https://huggingface.co/spaces) with [Gradio](https://github.com/gradio-app/gradio). See [Gradio Web Demo](https://huggingface.co/spaces/akhaliq/Kornia-LoFTR)
+## Colab demo
+Want to run LoFTR with custom image pairs without configuring your own GPU environment? Try the Colab demo:
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1BgNIOjFHauFoNB95LGesHBIjioX74USW?usp=sharing)
+
+## Using from kornia
+
+LoFTR is integrated into [kornia](https://github.com/kornia/kornia) library since version 0.5.11.
+
+```
+pip install kornia
+```
+
+Then you can import it as 
+```python3
+from kornia.feature import LoFTR
+```
+
+See tutorial on using LoFTR from kornia [here](https://kornia-tutorials.readthedocs.io/en/latest/image_matching.html).
+
+
+## Installation
+```shell
+# For full pytorch-lightning trainer features (recommended)
+conda env create -f environment.yaml
+conda activate loftr
+
+# For the LoFTR matcher only
+pip install torch einops yacs kornia
+```
+
+We provide the [download link](https://drive.google.com/drive/folders/1DOcOPZb3-5cWxLqn256AhwUVjBPifhuf?usp=sharing) to 
+  - the scannet-1500-testset (~1GB).
+  - the megadepth-1500-testset (~600MB).
+  - 4 pretrained models of indoor-ds, indoor-ot, outdoor-ds and outdoor-ot (each ~45MB).
+
+By now, the environment is all set and the LoFTR-DS model is ready to go! 
+If you want to run LoFTR-OT, some extra steps are needed:
+
+<details>
+  <summary>[Requirements for LoFTR-OT]</summary>
+
+  We use the code from [SuperGluePretrainedNetwork](https://github.com/magicleap/SuperGluePretrainedNetwork) for optimal transport. However, we can't provide the code directly due its strict LICENSE requirements. We recommend downloading it with the following command instead. 
+
+  ```shell
+  cd src/loftr/utils  
+  wget https://raw.githubusercontent.com/magicleap/SuperGluePretrainedNetwork/master/models/superglue.py 
+  ```
+</details>
+
+
+## Run LoFTR demos
+
+### Match image pairs with LoFTR
+
+<details>
+  <summary>[code snippets]</summary>
+
+  ```python
+  from src.loftr import LoFTR, default_cfg
+
+  # Initialize LoFTR
+  matcher = LoFTR(config=default_cfg)
+  matcher.load_state_dict(torch.load(""weights/indoor_ds.ckpt"")['state_dict'])
+  matcher = matcher.eval().cuda()
+
+  # Inference
+  with torch.no_grad():
+      matcher(batch)    # batch = {'image0': img0, 'image1': img1}
+      mkpts0 = batch['mkpts0_f'].cpu().numpy()
+      mkpts1 = batch['mkpts1_f'].cpu().numpy()
+  ```
+
+</details>
+
+An example is given in `notebooks/demo_single_pair.ipynb`.
+
+### Online demo
+Run the online demo with a webcam or video to reproduce the result shown in the GIF above.
+```bash
+cd demo
+./run_demo.sh
+```
+<details>
+  <summary>[run_demo.sh]</summary>
+
+  ```bash
+  #!/bin/bash
+  set -e
+  # set -x
+
+  if [ ! -f utils.py ]; then
+      echo ""Downloading utils.py from the SuperGlue repo.""
+      echo ""We cannot provide this file directly due to its strict licence.""
+      wget https://raw.githubusercontent.com/magicleap/SuperGluePretrainedNetwork/master/models/utils.py
+  fi
+
+  # Use webcam 0 as input source. 
+  input=0
+  # or use a pre-recorded video given the path.
+  # input=/home/sunjiaming/Downloads/scannet_test/$scene_name.mp4
+
+  # Toggle indoor/outdoor model here.
+  model_ckpt=../weights/indoor_ds.ckpt
+  # model_ckpt=../weights/outdoor_ds.ckpt
+
+  # Optionally assign the GPU ID.
+  # export CUDA_VISIBLE_DEVICES=0
+
+  echo ""Running LoFTR demo..""
+  eval ""$(conda shell.bash hook)""
+  conda activate loftr
+  python demo_loftr.py --weight $model_ckpt --input $input
+  # To save the input video and output match visualizations.
+  # python demo_loftr.py --weight $model_ckpt --input $input --save_video --save_input
+
+  # Running on remote GPU servers with no GUI.
+  # Save images first.
+  # python demo_loftr.py --weight $model_ckpt --input $input --no_display --output_dir=""./demo_images/""
+  # Then convert them to a video.
+  # ffmpeg -framerate 15 -pattern_type glob -i '*.png' -c:v libx264 -r 30 -pix_fmt yuv420p out.mp4
+
+  ```
+</details>
+
+### Reproduce the testing results with pytorch-lightning
+You need to setup the testing subsets of ScanNet and MegaDepth first. We create symlinks from the previously downloaded datasets to `data/{{dataset}}/test`.
+
+```shell
+# set up symlinks
+ln -s /path/to/scannet-1500-testset/* /path/to/LoFTR/data/scannet/test
+ln -s /path/to/megadepth-1500-testset/* /path/to/LoFTR/data/megadepth/test
+```
+
+```shell
+conda activate loftr
+# with shell script
+bash ./scripts/reproduce_test/indoor_ds.sh
+
+# or
+python test.py configs/data/scannet_test_1500.py configs/loftr/loftr_ds.py --ckpt_path weights/indoor_ds.ckpt --profiler_name inference --gpus=1 --accelerator=""ddp""
+```
+
+For visualizing the results, please refer to `notebooks/visualize_dump_results.ipynb`.
+
+<br/>
+
+
+<!-- ### Image pair info for training on ScanNet
+You can download the data at [here](https://drive.google.com/file/d/1fC2BezUSsSQy7_H65A0ZfrYK0RB3TXXj/view?usp=sharing).
+
+<details>
+  <summary>[data format]</summary>
+
+```python
+In [14]: npz_path = './cfg_1513_-1_0.2_0.8_0.15/scene_data/train/scene0000_01.npz'
+
+In [15]: data = np.load(npz_path)
+
+In [16]: data['name']
+Out[16]:
+array([[   0,    1,  276,  567],
+       [   0,    1, 1147, 1170],
+       [   0,    1,  541, 5757],
+       ...,
+       [   0,    1, 5366, 5393],
+       [   0,    1, 2607, 5278],
+       [   0,    1,  736, 5844]], dtype=uint16)
+
+In [17]: data['score']
+Out[17]: array([0.2903, 0.7715, 0.5986, ..., 0.7227, 0.5527, 0.4148], dtype=float16)
+
+In [18]: len(data['name'])
+Out[18]: 1684276
+
+In [19]: len(data['score'])
+Out[19]: 1684276
+```
+`data['name']` is the image pair info, organized as [`scene_id`, `seq_id`, `image0_id`, `image1_id`].
+
+`data['score']` is the overlapping score defined in [SuperGlue](https://arxiv.org/pdf/1911.11763) (Page 12).
+</details> -->
+
+
+## Training
+See [Training LoFTR](./docs/TRAINING.md) for more details.
+
+## Citation
+
+If you find this code useful for your research, please use the following BibTeX entry.
+
+```bibtex
+@article{sun2021loftr,
+  title={{LoFTR}: Detector-Free Local Feature Matching with Transformers},
+  author={Sun, Jiaming and Shen, Zehong and Wang, Yuang and Bao, Hujun and Zhou, Xiaowei},
+  journal={{CVPR}},
+  year={2021}
+}
+```
+
+## Copyright
+This work is affiliated with ZJU-SenseTime Joint Lab of 3D Vision, and its intellectual property belongs to SenseTime Group Ltd.
+
+```
+Copyright SenseTime. All Rights Reserved.
+
+Licensed under the Apache License, Version 2.0 (the ""License"");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an ""AS IS"" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
+
+
+",OK,True,False,True,True,D:/coding/C/GMTracker/external/scannet_baselines/LoFTR,df7ca80f917334b94cfbe32cc2901e09a80e70a8,SUPPORTING_BASELINE_REPO,SUPPORTING_BASELINE_REPO,"Useful external/supporting baseline, not the original GMatcher ScanNet/3DMatch track."
+https://github.com/magicleap/SuperGluePretrainedNetwork,SuperGluePretrainedNetwork,magicleap,4038,2026-06-29T11:50:27Z,master,"SuperGlue: Learning Feature Matching with Graph Neural Networks (CVPR 2020, Oral)",SuperGlue official repository and local Stage 8/11 metrics,SuperGlue provides ScanNet sample-pair evaluation utilities and baseline matches.,https://raw.githubusercontent.com/magicleap/SuperGluePretrainedNetwork/master/README.md,"<img src=""assets/magicleap.png"" width=""240"">
+
+### Research @ Magic Leap (CVPR 2020, Oral)
+
+# SuperGlue Inference and Evaluation Demo Script
+
+## Introduction
+SuperGlue is a CVPR 2020 research project done at Magic Leap. The SuperGlue network is a Graph Neural Network combined with an Optimal Matching layer that is trained to perform matching on two sets of sparse image features. This repo includes PyTorch code and pretrained weights for running the SuperGlue matching network on top of [SuperPoint](https://arxiv.org/abs/1712.07629) keypoints and descriptors. Given a pair of images, you can use this repo to extract matching features across the image pair.
+
+<p align=""center"">
+  <img src=""assets/teaser.png"" width=""500"">
+</p>
+
+SuperGlue operates as a ""middle-end,"" performing context aggregation, matching, and filtering in a single end-to-end architecture. For more details, please see:
+
+* Full paper PDF: [SuperGlue: Learning Feature Matching with Graph Neural Networks](https://arxiv.org/abs/1911.11763).
+
+* Authors: *Paul-Edouard Sarlin, Daniel DeTone, Tomasz Malisiewicz, Andrew Rabinovich*
+
+* Website: [psarlin.com/superglue](https://psarlin.com/superglue) for videos, slides, recent updates, and more visualizations.
+
+* `hloc`: a new toolbox for visual localization and SfM with SuperGlue, available at [cvg/Hierarchical-Localization](https://github.com/cvg/Hierarchical-Localization/). Winner of 3 CVPR 2020 competitions on localization and image matching!
+
+We provide two pre-trained weights files: an indoor model trained on ScanNet data, and an outdoor model trained on MegaDepth data. Both models are inside the [weights directory](./models/weights). By default, the demo will run the **indoor** model.
+
+## Dependencies
+* Python 3 >= 3.5
+* PyTorch >= 1.1
+* OpenCV >= 3.4 (4.1.2.30 recommended for best GUI keyboard interaction, see this [note](#additional-notes))
+* Matplotlib >= 3.1
+* NumPy >= 1.18
+
+Simply run the following command: `pip3 install numpy opencv-python torch matplotlib`
+
+## Contents
+There are two main top-level scripts in this repo:
+
+1. `demo_superglue.py` : runs a live demo on a webcam, IP camera, image directory or movie file
+2. `match_pairs.py`: reads image pairs from files and dumps matches to disk (also runs evaluation if ground truth relative poses are provided)
+
+## Live Matching Demo Script (`demo_superglue.py`)
+This demo runs SuperPoint + SuperGlue feature matching on an anchor image and live image. You can update the anchor image by pressing the `n` key. The demo can read image streams from a USB or IP camera, a directory containing images, or a video file. You can pass all of these inputs using the `--input` flag.
+
+### Run the demo on a live webcam
+
+Run the demo on the default USB webcam (ID #0), running on a CUDA GPU if one is found:
+
+```sh
+./demo_superglue.py
+```
+
+Keyboard control:
+
+* `n`: select the current frame as the anchor
+* `e`/`r`: increase/decrease the keypoint confidence threshold
+* `d`/`f`: increase/decrease the match filtering threshold
+* `k`: toggle the visualization of keypoints
+* `q`: quit
+
+Run the demo on 320x240 images running on the CPU:
+
+```sh
+./demo_superglue.py --resize 320 240 --force_cpu
+```
+
+The `--resize` flag can be used to resize the input image in three ways:
+
+1. `--resize` `width` `height` : will resize to exact `width` x `height` dimensions
+2. `--resize` `max_dimension` : will resize largest input image dimension to `max_dimension`
+3. `--resize` `-1` : will not resize (i.e. use original image dimensions)
+
+The default will resize images to `640x480`.
+
+### Run the demo on a directory of images
+
+The `--input` flag also accepts a path to a directory. We provide a directory of sample images from a sequence. To run the demo on the directory of images in `freiburg_sequence/` on a headless server (will not display to the screen) and write the output visualization images to `dump_demo_sequence/`:
+
+```sh
+./demo_superglue.py --input assets/freiburg_sequence/ --output_dir dump_demo_sequence --resize 320 240 --no_display
+```
+
+You should see this output on the sample Freiburg-TUM RGBD sequence:
+
+<img src=""assets/freiburg_matches.gif"" width=""560"">
+
+The matches are colored by their predicted confidence in a jet colormap (Red: more confident, Blue: less confident).
+
+### Additional useful command line parameters
+* Use `--image_glob` to change the image file extension (default: `*.png`, `*.jpg`, `*.jpeg`).
+* Use `--skip` to skip intermediate frames (default: `1`).
+* Use `--max_length` to cap the total number of frames processed (default: `1000000`).
+* Use `--show_keypoints` to visualize the detected keypoints (default: `False`).
+
+## Run Matching+Evaluation (`match_pairs.py`)
+
+This repo also contains a script `match_pairs.py` that runs the matching from a list of image pairs. With this script, you can:
+
+* Run the matcher on a set of image pairs (no ground truth needed)
+* Visualize the keypoints and matches, based on their confidence
+* Evaluate and visualize the match correctness, if the ground truth relative poses and intrinsics are provided
+* Save the keypoints, matches, and evaluation results for further processing
+* Collate evaluation results over many pairs and generate result tables
+
+### Matches only mode
+
+The simplest usage of this script will process the image pairs listed in a given text file and dump the keypoints and matches to compressed numpy `npz` files. We provide the challenging ScanNet pairs from the main paper in `assets/example_indoor_pairs/`. Running the following will run SuperPoint + SuperGlue on each image pair, and dump the results to `dump_match_pairs/`:
+
+```sh
+./match_pairs.py
+```
+
+The resulting `.npz` files can be read from Python as follows:
+
+```python
+>>> import numpy as np
+>>> path = 'dump_match_pairs/scene0711_00_frame-001680_scene0711_00_frame-001995_matches.npz'
+>>> npz = np.load(path)
+>>> npz.files
+['keypoints0', 'keypoints1', 'matches', 'match_confidence']
+>>> npz['keypoints0'].shape
+(382, 2)
+>>> npz['keypoints1'].shape
+(391, 2)
+>>> npz['matches'].shape
+(382,)
+>>> np.sum(npz['matches']>-1)
+115
+>>> npz['match_confidence'].shape
+(382,)
+```
+
+For each keypoint in `keypoints0`, the `matches` array indicates the index of the matching keypoint in `keypoints1`, or `-1` if the keypoint is unmatched.
+
+### Visualization mode
+
+You can add the flag `--viz` to dump image outputs which visualize the matches:
+
+```sh
+./match_pairs.py --viz
+```
+
+You should see images like this inside of `dump_match_pairs/` (or something very close to it, see this [note](#a-note-on-reproducibility)):
+
+<img src=""assets/indoor_matches.png"" width=""560"">
+
+The matches are colored by their predicted confidence in a jet colormap (Red: more confident, Blue: less confident).
+
+### Evaluation mode
+
+You can also estimate the pose using RANSAC + Essential Matrix decomposition and evaluate it if the ground truth relative poses and intrinsics are provided in the input `.txt` files. Each `.txt` file contains three key ground truth matrices: a 3x3 intrinsics matrix of image0: `K0`, a 3x3 intrinsics matrix of image1: `K1` , and a 4x4 matrix of the relative pose extrinsics `T_0to1`.
+
+To run the evaluation on the sample set of images (by default reading `assets/scannet_sample_pairs_with_gt.txt`), you can run:
+
+```sh
+./match_pairs.py --eval
+```
+
+
+Since you enabled `--eval`, you should see collated results printed to the terminal. For the example images provided, you should get the following numbers (or something very close to it, see this [note](#a-note-on-reproducibility)):
+
+```txt
+Evaluation Results (mean over 15 pairs):
+AUC@5    AUC@10  AUC@20  Prec    MScore
+26.99    48.40   64.47   73.52   19.60
+```
+
+The resulting `.npz` files in `dump_match_pairs/` will now contain scalar values related to the evaluation, computed on the sample images provided. Here is what you should find in one of the generated evaluation files:
+
+```python
+>>> import numpy as np
+>>> path = 'dump_match_pairs/scene0711_00_frame-001680_scene0711_00_frame-001995_evaluation.npz'
+>>> npz = np.load(path)
+>>> print(npz.files)
+['error_t', 'error_R', 'precision', 'matching_score', 'num_correct', 'epipolar_errors']
+```
+
+You can also visualize the evaluation metrics by running the following command:
+
+```sh
+./match_pairs.py --eval --viz
+```
+
+You should also now see additional images in `dump_match_pairs/` which visualize the evaluation numbers (or something very close to it, see this [note](#a-note-on-reproducibility)):
+
+<img src=""assets/indoor_evaluation.png"" width=""560"">
+
+The top left corner of the image shows the pose error and number of inliers, while the lines are colored by their epipolar error computed with the ground truth relative pose (red: higher error, green: lower error).
+
+### Running on sample outdoor pairs
+
+<details>
+  <summary>[Click to expand]</summary>
+
+In this repo, we also provide a few challenging Phototourism pairs, so that you can re-create some of the figures from the paper. Run this script to run matching and visualization (no ground truth is provided, see this [note](#reproducing-outdoor-evaluation-final-table)) on the provided pairs:
+
+```sh
+./match_pairs.py --resize 1600 --superglue outdoor --max_keypoints 2048 --nms_radius 3  --resize_float --input_dir assets/phototourism_sample_images/ --input_pairs assets/phototourism_sample_pairs.txt --output_dir dump_match_pairs_outdoor --viz
+```
+
+You should now image pairs such as these in `dump_match_pairs_outdoor/` (or something very close to it, see this [note](#a-note-on-reproducibility)):
+
+<img src=""assets/outdoor_matches.png"" width=""560"">
+
+</details>
+
+### Recommended settings for indoor / outdoor
+
+<details>
+  <summary>[Click to expand]</summary>
+
+For **indoor** images, we recommend the following settings (these are the defaults):
+
+```sh
+./match_pairs.py --resize 640 --superglue indoor --max_keypoints 1024 --nms_radius 4
+```
+
+For **outdoor** images, we recommend the following settings:
+
+```sh
+./match_pairs.py --resize 1600 --superglue outdoor --max_keypoints 2048 --nms_radius 3 --resize_float
+```
+
+You can provide your own list of pairs `--input_pairs` for images contained in `--input_dir`. Images can be resized before network inference with `--resize`. If you are re-running the same evaluation many times, you can use the `--cache` flag to reuse old computation.
+</details>
+
+### Test set pair file format explained
+
+<details>
+  <summary>[Click to expand]</summary>
+
+We provide the list of ScanNet test pairs in `assets/scannet_test_pairs_with_gt.txt` (with ground truth) and Phototourism test pairs `assets/phototourism_test_pairs.txt` (without ground truth) used to evaluate the matching from the paper. Each line corresponds to one pair and is structured as follows:
+
+```
+path_image_A path_image_B exif_rotationA exif_rotationB [KA_0 ... KA_8] [KB_0 ... KB_8] [T_AB_0 ... T_AB_15]
+```
+
+The `path_image_A` and `path_image_B` entries are paths to image A and B, respectively. The `exif_rotation` is an integer in the range [0, 3] that comes from the original EXIF metadata associated with the image, where, 0: no rotation, 1: 90 degree clockwise, 2: 180 degree clockwise, 3: 270 degree clockwise. If the EXIF data is not known, you can just provide a zero here and no rotation will be performed. `KA` and `KB` are the flattened `3x3` matrices of image A and image B intrinsics. `T_AB` is a flattened `4x4` matrix of the extrinsics between the pair.
+</details>
+
+### Reproducing the indoor evaluation on ScanNet
+
+<details>
+  <summary>[Click to expand]</summary>
+
+We provide the groundtruth for ScanNet in our format in the file `assets/scannet_test_pairs_with_gt.txt` for convenience. In order to reproduce similar tables to what was in the paper, you will need to download the dataset (we do not provide the raw test images). To download the ScanNet dataset, do the following:
+
+1. Head to the [ScanNet](https://github.com/ScanNet/ScanNet) github repo to download the ScanNet test set (100 scenes).
+2. You will need to extract the raw sensor data from the 100 `.sens` files in e",OK,True,False,True,True,D:/coding/C/GMTracker/external/SuperGluePretrainedNetwork,ddcf11f42e7e0732a0c4607648f9448ea8d73590,SUPPORTING_BASELINE_REPO,SUPPORTING_BASELINE_REPO,"Useful external/supporting baseline, not the original GMatcher ScanNet/3DMatch track."
+https://github.com/qinzheng93/GeoTransformer,GeoTransformer,qinzheng93,961,2026-06-26T14:49:46Z,main,[CVPR2022] Geometric Transformer for Fast and Robust Point Cloud Registration,arXiv:2308.03768 and local Stage 14 clone,"GeoTransformer is an official 3DMatch registration baseline, not the target GMatcher code path.",https://raw.githubusercontent.com/qinzheng93/GeoTransformer/master/README.md,"# Geometric Transformer for Fast and Robust Point Cloud Registration
+
+PyTorch implementation of the paper:
+
+[Geometric Transformer for Fast and Robust Point Cloud Registration](https://arxiv.org/abs/2202.06688).
+
+[Zheng Qin](https://scholar.google.com/citations?user=DnHBAN0AAAAJ), [Hao Yu](https://scholar.google.com/citations?user=g7JfRn4AAAAJ), Changjian Wang, [Yulan Guo](https://scholar.google.com/citations?user=WQRNvdsAAAAJ), Yuxing Peng, and [Kai Xu](https://scholar.google.com/citations?user=GuVkg-8AAAAJ).
+
+## Introduction
+
+We study the problem of extracting accurate correspondences for point cloud registration. Recent keypoint-free methods bypass the detection of repeatable keypoints which is difficult in low-overlap scenarios, showing great potential in registration. They seek correspondences over downsampled superpoints, which are then propagated to dense points. Superpoints are matched based on whether their neighboring patches overlap. Such sparse and loose matching requires contextual features capturing the geometric structure of the point clouds. We propose Geometric Transformer to learn geometric feature for robust superpoint matching. It encodes pair-wise distances and triplet-wise angles, making it robust in low-overlap cases and invariant to rigid transformation. The simplistic design attains surprisingly high matching accuracy such that no RANSAC is required in the estimation of alignment transformation, leading to $100$ times acceleration. Our method improves the inlier ratio by $17\% \sim 30\%$ and the registration recall by over $7\%$ on the challenging 3DLoMatch benchmark.
+
+![](assets/teaser.png)
+
+## News
+
+2022.03.30: Code and pretrained models on KITTI and ModelNet40 release.
+
+2022.03.29: This work is selected for an **ORAL** presentation at CVPR 2022.
+
+2022.03.02: This work is accepted by CVPR 2022. Code and Models on ModelNet40 and KITTI will be released soon.
+
+2022.02.15: Paper is available at [arXiv](https://arxiv.org/abs/2202.06688).
+
+2022.02.14: Code and pretrained model on 3DMatch/3DLoMatch release.
+
+## Installation
+
+Please use the following command for installation.
+
+```bash
+# It is recommended to create a new environment
+conda create -n geotransformer python==3.8
+conda activate geotransformer
+
+# [Optional] If you are using CUDA 11.0 or newer, please install `torch==1.7.1+cu110`
+pip install torch==1.7.1+cu110 -f https://download.pytorch.org/whl/torch_stable.html
+
+# Install packages and other dependencies
+pip install -r requirements.txt
+python setup.py build develop
+```
+
+Code has been tested with Ubuntu 20.04, GCC 9.3.0, Python 3.8, PyTorch 1.7.1, CUDA 11.1 and cuDNN 8.1.0.
+
+## Pre-trained Weights
+
+We provide pre-trained weights in the [release](https://github.com/qinzheng93/GeoTransformer/releases) page. Please download the latest weights and put them in `weights` directory.
+
+## 3DMatch
+
+### Data preparation
+
+The dataset can be downloaded from [PREDATOR](https://github.com/prs-eth/OverlapPredator). The data should be organized as follows:
+
+```text
+--data--3DMatch--metadata
+              |--data--train--7-scenes-chess--cloud_bin_0.pth
+                    |      |               |--...
+                    |      |--...
+                    |--test--7-scenes-redkitchen--cloud_bin_0.pth
+                          |                    |--...
+                          |--...
+```
+
+### Training
+
+The code for 3DMatch is in `experiments/geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn`. Use the following command for training.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python trainval.py
+```
+
+### Testing
+
+Use the following command for testing.
+
+```bash
+# 3DMatch
+CUDA_VISIBLE_DEVICES=0 ./eval.sh EPOCH 3DMatch
+# 3DLoMatch
+CUDA_VISIBLE_DEVICES=0 ./eval.sh EPOCH 3DLoMatch
+```
+
+`EPOCH` is the epoch id.
+
+We also provide pretrained weights in `weights`, use the following command to test the pretrained weights.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python test.py --snapshot=../../weights/geotransformer-3dmatch.pth.tar --benchmark=3DMatch
+CUDA_VISIBLE_DEVICES=0 python eval.py --benchmark=3DMatch --method=lgr
+```
+
+Replace `3DMatch` with `3DLoMatch` to evaluate on 3DLoMatch.
+
+## Kitti odometry
+
+### Data preparation
+
+Download the data from the [Kitti official website](http://www.cvlibs.net/datasets/kitti/eval_odometry.php) into `data/Kitti` and run `data/Kitti/downsample_pcd.py` to generate the data. The data should be organized as follows:
+
+```text
+--data--Kitti--metadata
+            |--sequences--00--velodyne--000000.bin
+            |              |         |--...
+            |              |...
+            |--downsampled--00--000000.npy
+                         |   |--...
+                         |--...
+```
+
+### Training
+
+The code for Kitti is in `experiments/geotransformer.kitti.stage5.gse.k3.max.oacl.stage2.sinkhorn`. Use the following command for training.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python trainval.py
+```
+
+### Testing
+
+Use the following command for testing.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 ./eval.sh EPOCH
+```
+
+`EPOCH` is the epoch id.
+
+We also provide pretrained weights in `weights`, use the following command to test the pretrained weights.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python test.py --snapshot=../../weights/geotransformer-kitti.pth.tar
+CUDA_VISIBLE_DEVICES=0 python eval.py --method=lgr
+```
+
+## ModelNet
+
+### Data preparation
+
+Download the [data](https://shapenet.cs.stanford.edu/media/modelnet40_ply_hdf5_2048.zip) and run `data/ModelNet/split_data.py` to generate the data. The data should be organized as follows:
+
+```text
+--data--ModelNet--modelnet_ply_hdf5_2048--...
+               |--train.pkl
+               |--val.pkl
+               |--test.pkl
+```
+
+### Training
+
+The code for ModelNet is in `experiments/geotransformer.modelnet.rpmnet.stage4.gse.k3.max.oacl.stage2.sinkhorn`. Use the following command for training.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python trainval.py
+```
+
+### Testing
+
+Use the following command for testing.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python test.py --test_iter=ITER
+```
+
+`ITER` is the iteration id.
+
+We also provide pretrained weights in `weights`, use the following command to test the pretrained weights.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python test.py --snapshot=../../weights/geotransformer-modelnet.pth.tar
+```
+
+## Multi-GPU Training
+
+As the point clouds usually have different sizes, we organize them in the *pack* mode. This causes difficulty for batch training as we need to convert the data between *batch* mode and *pack* mode frequently. For this reason, we limit the batch size to 1 per GPU at this time and support batch training via `DistributedDataParallel`. Use `torch.distributed.launch` for multi-gpu training:
+
+```bash
+CUDA_VISIBLE_DEVICES=GPUS python -m torch.distributed.launch --nproc_per_node=NGPUS trainval.py
+```
+
+Note that the learning rate is multiplied by the number of GPUs by default as the batch size increased. In our experiments, multi-gpu training slightly improves the performance.
+
+## Results
+
+### 3DMatch
+
+We evaluate GeoTransformer on the standard 3DMatch/3DLoMatch benchmarks as in [PREDATOR](https://arxiv.org/abs/2011.13005).
+
+| Benchmark |  FMR  |  IR   |  RR   |
+| :-------- | :---: | :---: | :---: |
+| 3DMatch   | 98.2  | 70.9  | 92.5  |
+| 3DLoMatch | 87.1  | 43.5  | 74.2  |
+
+### Kitti odometry
+
+We evaluate GeoTransformer on the standard Kitti benchmark as in [PREDATOR](https://arxiv.org/abs/2011.13005).
+
+| Benchmark |  RRE  |  RTE  |  RR   |
+| :-------- | :---: | :---: | :---: |
+| Kitti     | 0.230 |  6.2  | 99.8  |
+
+### ModelNet
+
+We evaluate GeoTransformer on ModelNet with two settings:
+
+1. Standard setting: [0, 45] rotation, [-0.5, 0.5] translation, gaussian noise clipped to 0.05.
+2. Full-range setting: [0, 180] rotation, [-0.5, 0.5] translation, gaussian noise clipped to 0.05.
+
+We remove symmetric classes and use the data augmentation in [RPMNet](https://arxiv.org/abs/2003.13479) which is more difficult than [PRNet](https://arxiv.org/abs/1910.12240).
+
+| Benchmark      |  RRE  |  RTE  | RMSE  |
+| :------------- | :---: | :---: | :---: |
+| seen (45-deg)  | 1.577 | 0.018 | 0.017 |
+| seen (180-deg) | 6.830 | 0.044 | 0.042 |
+
+## Testing on your own data
+
+To test on your own data, the recommended way is to implement a `Dataset` as in `geotransformer.dataset.registration.threedmatch.dataset.py`. Each item in the dataset is a `dict` contains at least 5 keys: `ref_points`, `src_points`, `ref_feats`, `src_feats` and `transform`.
+
+We also provide a demo script to quickly test our pre-trained model on your own data in `experiments/geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn/demo.py`. Use the following command to run the demo:
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python demo.py --src_file=../../data/demo/src.npy --ref_file=../../data/demo/ref.npy --gt_file=../../data/demo/gt.npy --weights=../../weights/geotransformer-3dmatch.pth.tar
+```
+
+Change the arguments `src_file`, `ref_file` and `gt` to your own data, where `src_file` and `ref_file` are numpy files containing a `np.ndarray` in shape of Nx3, and `gt_file` is a numpy file containing a 4x4 transformation matrix. Note that you should scale your data to match the voxel size in 3DMatch (2.5cm).
+
+## Citation
+
+```bibtex
+@inproceedings{qin2022geometric,
+    title={Geometric Transformer for Fast and Robust Point Cloud Registration},
+    author={Zheng Qin and Hao Yu and Changjian Wang and Yulan Guo and Yuxing Peng and Kai Xu},
+    booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month={June},
+    year={2022},
+    pages={11143-11152}
+}
+```
+
+## Acknowledgements
+
+- [D3Feat](https://github.com/XuyangBai/D3Feat.pytorch)
+- [PREDATOR](https://github.com/prs-eth/OverlapPredator)
+- [RPMNet](https://github.com/yewzijian/RPMNet)
+- [CoFiNet](https://github.com/haoyu94/Coarse-to-fine-correspondences)
+- [huggingface-transformer](https://github.com/huggingface/transformers)
+- [SuperGlue](https://github.com/magicleap/SuperGluePretrainedNetwork)
+",OK,False,True,True,True,D:/coding/C/GMTracker/external/threedmatch_baselines/GeoTransformer,e7a135af4c318ff3b8d7f6c963df094d7e4ea540,SUPPORTING_BASELINE_REPO,SUPPORTING_BASELINE_REPO,"Useful external/supporting baseline, not the original GMatcher ScanNet/3DMatch track."
+https://github.com/chrischoy/FCGF,FCGF,chrischoy,731,2026-06-22T08:07:05Z,master,Fully Convolutional Geometric Features: Fast and accurate 3D features for registration and correspondence.,local Stage 14 clone and common 3DMatch baseline,FCGF includes 3DMatch benchmark utilities but is not the target graph-matching track.,https://raw.githubusercontent.com/chrischoy/FCGF/master/README.md,"# Fully Convolutional Geometric Features, ICCV, 2019
+
+Extracting geometric features from 3D scans or point clouds is the first step in applications such as registration, reconstruction, and tracking. State-of-the-art methods require computing low-level features as input or extracting patch-based features with limited receptive field. In this work, we present fully-convolutional geometric features, computed in a single pass by a 3D fully-convolutional network. We also present new metric learning losses that dramatically improve performance. Fully-convolutional geometric features are compact, capture broad spatial context, and scale to large scenes. We experimentally validate our approach on both indoor and outdoor datasets. Fully-convolutional geometric features achieve state-of-the-art accuracy without requiring prepossessing, are compact (32 dimensions), and are 600 times faster than the most accurate prior method.
+
+[ICCV'19 Paper](https://node1.chrischoy.org/data/publications/fcgf/fcgf.pdf)
+
+## News
+
+- 2020-10-02 Measure the FCGF speedup on v0.5 on [MinkowskiEngineBenchmark](https://github.com/chrischoy/MinkowskiEngineBenchmark). The speedup ranges from 2.7x to 7.7x depending on the batch size.
+- 2020-09-04 Updates on ME v0.5 further speed up the inference time from 13.2ms to 11.8ms. As a reference, ME v0.4 takes 37ms.
+- 2020-08-18 Merged the v0.5 to the master with v0.5 installation. You can now use the full GPU support for sparse tensor hi-COO representation for faster training and inference.
+- 2020-08-07 [MinkowskiEngine](https://github.com/NVIDIA/MinkowskiEngine) v0.5 improves the **FCGF inference speed by x2.8** (280% speed-up, feed forward time for ResUNetBN2C on the 3DMatch kitchen point cloud ID-20: 37ms (ME v0.4.3) down to 13.2ms (ME v0.5.0). Measured on TitanXP, Ryzen-3700X).
+- 2020-06-15 [Source code](https://github.com/chrischoy/DeepGlobalRegistration) for **Deep Global Registration, CVPR'20 Oral** has been released. Please refer to the repository and the paper for using FCGF for registration.
+
+## 3D Feature Accuracy vs. Speed
+
+|   Comparison Table           | Speed vs. Accuracy |
+|:----------------------------:|:------------------:|
+| ![Table](assets/table.png)   | ![Accuracy vs. Speed](assets/fps_acc.png) |
+
+*Feature-match recall and speed in log scale on the 3DMatch benchmark. Our approach is the most accurate and the fastest. The gray region shows the Pareto frontier of the prior methods.*
+
+
+### Related Works
+
+3DMatch by Zeng et al. uses a Siamese convolutional network to learn 3D patch descriptors.
+CGF by Khoury et al. maps 3D oriented histograms to a low-dimensional feature space using multi-layer perceptrons. PPFNet and PPF FoldNet by Deng et al. adapts the PointNet architecture for geometric feature description. 3DFeat by Yew and Lee uses a PointNet to extract features in outdoor scenes.
+
+Our work addressed a number of limitations in the prior work. First, all prior approaches extract a small 3D patch or a set of points and map it to a low-dimensional space. This not only limits the receptive field of the network but is also computationally inefficient since all intermediate representations are computed separately even for overlapping 3D regions. Second, using expensive low-level geometric signatures as input can slow down feature computation. Lastly, limiting feature extraction to a subset of interest points results in lower spatial resolution for subsequent matching stages and can thus reduce registration accuracy.
+
+
+### Fully Convolutional Metric Learning, Hardest Contrastive, and Hardest Triplet Loss
+
+Traditional metric learning assumes that the features are independent and identically distributed (i.i.d.) since a batch is constructed by random sampling. However, in fully-convolutional metric learning first proposed in [Universal Correspondence Network, Choy 2016](https://github.com/chrischoy/open-ucn), adjacent features are locally correlated and hard-negative mining could find features adjacent to anchors, which are false negatives. Thus, filtering out these false negatives is a crucial step similar to how Universal Correspondence Network used a distance threshold to filter out the false negatives.
+
+Also, the number of features used in the fully-convolutional setting is orders of magnitude larger than that in standard metric learning algorithms. For instance, FCGF generates ~40k features for a pair of scans (this increases proportionally with the batch size) while a minibatch in traditional metric learning has around 1k features. Thus, it is not feasible to use all pairwise distances within a batch in the standard metric learning.
+
+Instead, we propose the hardest-contrastive loss and the hardest-triplet loss. Visually, these are simple variants that use the hardest negatives for both features within a positive pair.
+One of the key advantages of the hardest-contrastive loss is that you do not need to save the temporary variables used to find the hardest negatives. This small change allows us to reconstruct the loss from the hardest negatives indices and throw away the intermediate results among a large number of feature. [Here](https://github.com/chrischoy/open-ucn/blob/master/lib/ucn_trainer.py#L435), we used almost 40k features to mine the hardest negative and destroy all intermediate variables once the indices of the hardest negatives are found for each positive feature.
+
+| Contrastive Loss   | Triplet Loss       | Hardest Contrastive | Hardest Triplet    |
+|:------------------:|:------------------:|:-------------------:|:------------------:|
+| ![1](assets/1.png) | ![2](assets/2.png) | ![3](assets/3.png)  | ![4](assets/4.png) |
+
+*Sampling and negative-mining strategy for each method. Blue: positives, Red: Negatives. Traditional contrastive and triplet losses use random sampling. Our hardest-contrastive and hardest-triplet losses use the hardest negatives.*
+
+Please refer to our [ICCV'19 paper](https://node1.chrischoy.org/data/publications/fcgf/fcgf.pdf) for more details.
+
+
+### Visualization of FCGF
+
+We color-coded FCGF features for pairs of 3D scans that are 10m apart for KITTI and a 3DMatch benchmark pair for indoor scans. FCGF features are mapped to a scalar space using t-SNE and colorized with the Spectral color map.
+
+| KITTI LIDAR Scan 1   | KITTI LIDAR Scan 2   |
+|:--------------------:|:--------------------:|
+| ![0](assets/3_1.png) | ![1](assets/3_2.png) |
+
+| Indoor Scan 1              | Indoor Scan 2              |
+|:--------------------------:|:--------------------------:|
+| ![0](assets/kitchen_0.png) | ![1](assets/kitchen_1.png) |
+
+#### FCGF Correspondence Visualizations
+
+Please follow the link [Youtube Video](https://www.youtube.com/watch?v=d0p0eTaB50k) or click the image to view the YouTube video of FCGF visualizations.
+[![](assets/text_scene000.gif)](https://www.youtube.com/watch?v=d0p0eTaB50k)
+
+## Requirements
+
+- Ubuntu 14.04 or higher
+- CUDA 11.1 or higher
+- Python v3.7 or higher
+- Pytorch v1.6 or higher
+- [MinkowskiEngine](https://github.com/stanfordvl/MinkowskiEngine) v0.5 or higher
+
+
+## Installation & Dataset Download
+
+
+We recommend conda for installation. First, create a conda environment with pytorch 1.5 or higher with
+
+```
+conda create -n py3-fcgf python=3.7
+conda activate py3-fcgf
+conda install pytorch -c pytorch
+pip install git+https://github.com/NVIDIA/MinkowskiEngine.git
+```
+
+Next, download FCGF git repository and install the requirement from the FCGF root directory..
+
+```
+git clone https://github.com/chrischoy/FCGF.git
+cd FCGF
+# Do the following inside the conda environment
+pip install -r requirements.txt
+```
+
+For training, download the preprocessed 3DMatch benchmark dataset.
+
+```
+./scripts/download_datasets.sh /path/to/dataset/download/dir
+```
+
+For KITTI training, follow the instruction on [KITTI Odometry website](http://www.cvlibs.net/datasets/kitti/eval_odometry.php) to download the KITTI odometry training set.
+
+
+## Demo: Extracting and color coding FCGF
+
+After installation, you can run the demo script by
+
+```
+python demo.py
+```
+
+The demo script will first extract FCGF features from a mesh file generated from a kitchen scene. Next, it will color code the features independent of their spatial location.
+After the color mapping using TSNE, the demo script will visualize the color coded features by coloring the input point cloud.
+
+![demo](./assets/demo.png)
+
+*You may have to rotate the scene to get the above visualization.*
+
+
+## Training and running 3DMatch benchmark
+
+```
+python train.py --threed_match_dir /path/to/threedmatch/
+```
+
+For benchmarking the trained weights on 3DMatch, download the 3DMatch Geometric Registration Benchmark dataset from [here](http://3dmatch.cs.princeton.edu/) or run
+
+```
+bash ./scripts/download_3dmatch_test.sh /path/to/threedmatch_test/
+```
+
+and follow:
+
+```
+python -m scripts.benchmark_3dmatch.py \
+    --source /path/to/threedmatch \
+    --target ./features_tmp/ \
+    --voxel_size 0.025 \
+    --model ~/outputs/checkpoint.pth \
+    --extract_features --evaluate_feature_match_recall --with_cuda
+```
+
+
+## Training and testing on KITTI Odometry custom split
+
+For KITTI training, follow the instruction on [KITTI Odometry website](http://www.cvlibs.net/datasets/kitti/eval_odometry.php) to download the KITTI odometry training set.
+
+```
+export KITTI_PATH=/path/to/kitti/; ./scripts/train_fcgf_kitti.sh
+```
+
+## Registration Test on 3DMatch
+
+
+
+## Model Zoo
+
+| Model       | Normalized Feature  | Dataset | Voxel Size    | Feature Dimension | Performance                | Link   |
+|:-----------:|:-------------------:|:-------:|:-------------:|:-----------------:|:--------------------------:|:------:|
+| ResUNetBN2C | True                | 3DMatch | 2.5cm (0.025) | 32                | FMR: 0.9578 +- 0.0272      | [download](https://node1.chrischoy.org/data/publications/fcgf/2019-08-19_06-17-41.pth) |
+| ResUNetBN2C | True                | 3DMatch | 2.5cm (0.025) | 16                | FMR: 0.9442 +- 0.0345      | [download](https://node1.chrischoy.org/data/publications/fcgf/2019-09-18_14-15-59.pth) |
+| ResUNetBN2C | True                | 3DMatch | 5cm   (0.05)  | 32                | FMR: 0.9372 +- 0.0332      | [download](https://node1.chrischoy.org/data/publications/fcgf/2019-08-16_19-21-47.pth) |
+| ResUNetBN2C | False               | KITTI   | 20cm  (0.2)   | 32                | RTE: 0.0534m, RRE: 0.1704° | [download](https://node1.chrischoy.org/data/publications/fcgf/2019-07-31_19-30-19.pth) |
+| ResUNetBN2C | False               | KITTI   | 30cm  (0.3)   | 32                | RTE: 0.0607m, RRE: 0.2280° | [download](https://node1.chrischoy.org/data/publications/fcgf/2019-07-31_19-37-00.pth) |
+| ResUNetBN2C | True                | KITTI   | 30cm  (0.3)   | 16                | RTE: 0.0670m, RRE: 0.2295° | [download](https://node1.chrischoy.org/data/publications/fcgf/KITTI-v0.3-ResUNetBN2C-conv1-5-nout16.pth) |
+| ResUNetBN2C | True                | KITTI   | 30cm  (0.3)   | 32                | RTE: 0.0639m, RRE: 0.2253° | [download](https://node1.chrischoy.org/data/publications/fcgf/KITTI-v0.3-ResUNetBN2C-conv1-5-nout32.pth) |
+
+
+## Raw Data for FCGF Figure 4
+
+- [Distance threshold data](https://raw.githubusercontent.com/chrischoy/FCGF/master/assets/fig4_dist_thresh.txt)
+- [Inlier threshold data](https://raw.githubusercontent.com/chrischoy/FCGF/master/assets/fig4_inlier_thresh.txt)
+
+
+## Citing FCGF
+
+FCGF will be presented at ICCV'19: Friday, November 1, 2019, 1030–1300 Poster 4.1 (Hall B)
+
+```
+@inproceedings{FCGF2019,
+    author = {Christopher Choy and Jaesik Park and Vladlen Koltun},
+    title = {Fully Convolutional Geometric Features},
+    booktitle = {ICCV},
+    year = {2019},
+}
+```
+
+## Related Projects
+
+- A neural network library for high-dimensional sparse tensors: [Minkowski Engine, CVPR'19](https://github.com/StanfordVL/MinkowskiEngine)
+- Semantic segmentation on a high-dimensional sparse tensor: [4D Spatio Temporal ConvNets, CVPR'19](https://github.com/chrischoy/SpatioTemporalSegmentation)
+- The first full",OK,False,True,True,True,D:/coding/C/GMTracker/external/threedmatch_baselines/FCGF,0612340ead256adb5449da8088f506e947e44b4c,SUPPORTING_BASELINE_REPO,SUPPORTING_BASELINE_REPO,"Useful external/supporting baseline, not the original GMatcher ScanNet/3DMatch track."

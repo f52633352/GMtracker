@@ -1,0 +1,510 @@
+\section{方法}
+本文提出 Forgetting-guided Adaptive Pruning Matcher（FAPMatcher），用于在不修改基础图匹配器训练目标的前提下，对候选空间进行风险感知压缩。这里的 ``forgetting'' 仅沿用方法名称；正文中的实际操作是扰动匹配敏感性分析，而不是机器遗忘。为使训练与部署的数据流保持一致，FAPMatcher 统一划分为四个阶段：离线风险先验构建、在线轻量风险估计、风险感知候选压缩，以及严格受限图匹配求解。预算控制是在线风险估计的执行策略，复杂度分析和算法描述不作为独立方法模块。
+
+完整数据流为：由任务适配器构造部署摘要；离线 LLM Teacher 生成风险先验标签；冻结 Student 和非 GT proxy 在在线阶段给出探测优先级与候选先验；可选扰动探测产生节点风险和候选关联风险；这些信息在候选对层面汇合；Patch 校正在剪枝前调整候选排序；任务相关 adaptive-$k$ 产生候选集合；最后执行严格掩码求解，并仅在二次目标满足解耦条件时进行分量化求解。
+
+\subsection{问题定义与基础图匹配}
+给定源图与目标图
+\[
+\mathcal{G}_s=(\mathcal{V}_s,\mathcal{E}_s),\qquad
+\mathcal{G}_t=(\mathcal{V}_t,\mathcal{E}_t),
+\]
+其中 \(n_s=|\mathcal{V}_s|\)、\(n_t=|\mathcal{V}_t|\)。节点可表示轨迹、检测、图像关键点或点云局部片段，图内边描述运动或几何结构。初始候选集合 \(\mathcal{C}\subseteq\mathcal{V}_s\times\mathcal{V}_t\) 由任务适配器和不使用 GT 的基础门控构造；未启用门控时取完整笛卡尔积。源、目标节点特征分别记为
+\(\mathbf{h}_i^s\in\mathbb{R}^d\) 和
+\(\mathbf{h}_j^t\in\mathbb{R}^d\)，其中 \(d\) 是特征维数。顶点亲和度为
+\[
+B_{ij}
+=
+\cos(\mathbf{h}_i^s,\mathbf{h}_j^t)
+=
+\frac{(\mathbf{h}_i^s)^\top\mathbf{h}_j^t}
+{\|\mathbf{h}_i^s\|_2\|\mathbf{h}_j^t\|_2}.
+\]
+对于图内边 \((i,i')\in\mathcal{E}_s\) 与
+\((j,j')\in\mathcal{E}_t\)，其二阶兼容度可记为
+\[
+K_{(i,j),(i',j')}
+=
+\cos(\mathbf{e}_{ii'}^s,\mathbf{e}_{jj'}^t).
+\]
+这里 \(\mathbf{e}_{ii'}^s\) 与 \(\mathbf{e}_{jj'}^t\) 表示 backbone 由两个端点嵌入构造的结构描述；当前实现采用端点嵌入拼接后的内积兼容度，并通过非自环 mask 排除退化端点对。
+
+令 \(X\in\mathbb{R}^{n_s\times n_t}\) 为松弛匹配矩阵，
+\(x=\mathrm{vec}(X)\)，\(b=\mathrm{vec}(B)\)。先定义允许双侧未匹配的通用松弛域
+\[
+\mathcal{D}_{\mathrm{partial}}
+=
+\left\{
+X\mid
+X\mathbf{1}_{n_t}\leq\mathbf{1}_{n_s},\;
+X^\top\mathbf{1}_{n_s}\leq\mathbf{1}_{n_t},\;
+X_{ij}\geq0
+\right\}.
+\]
+当前 GraphNet/CVXPY 求解器进一步覆盖较小一侧，其实际松弛域为
+\[
+\mathcal{D}_{\mathrm{GM}}
+=
+\begin{cases}
+\mathcal{D}_{\mathrm{partial}}\cap
+\{X\mid X^\top\mathbf{1}_{n_s}=\mathbf{1}_{n_t}\},
+& n_s>n_t,\\
+\mathcal{D}_{\mathrm{partial}}\cap
+\{X\mid X\mathbf{1}_{n_t}=\mathbf{1}_{n_s}\},
+& n_s<n_t,\\
+\{X\geq0\mid
+X\mathbf{1}_{n_t}=\mathbf{1}_{n_s},\;
+X^\top\mathbf{1}_{n_s}=\mathbf{1}_{n_t}\},
+& n_s=n_t.
+\end{cases}
+\]
+矩形输入在调用路径中可通过交换源、目标图归入相应分支。记 \(\mathrm{mat}(x)\) 为将向量恢复成 \(n_s\times n_t\) 匹配矩阵的操作。当前实现并未直接最大化 \(K\)，而是从移位后的二阶兼容矩阵构造因子 \(L_Q\)，并在该可行域上求解
+\[
+x^\star
+=
+\arg\min_{\mathrm{mat}(x)\in\mathcal{D}_{\mathrm{GM}}}
+\left(
+\frac{1}{2}\|L_Qx\|_2^2-b^\top x
+\right)
+=
+\arg\min_{\mathrm{mat}(x)\in\mathcal{D}_{\mathrm{GM}}}
+\left(
+\frac{1}{2}x^\top Qx-b^\top x
+\right),
+\qquad
+Q=L_Q^\top L_Q.
+\]
+因此，\(K\) 表示边兼容性，\(Q\) 表示由兼容性构造的二次代价，二者不能混称为同一个正亲和度矩阵。上述 \(\mathcal{D}_{\mathrm{GM}}\) 是当前 backbone 的约束；后续 adaptive-\(k\) 的任务可行性不能据此推断为所有任务均须完全覆盖较小侧。
+
+\subsection{扰动匹配敏感性定义}
+本文中的 forgetting 不等于 machine unlearning（机器遗忘），不涉及训练样本删除、知识擦除、模型参数更新或反训练。它专指 perturbation-based matching sensitivity（基于扰动的匹配敏感性）：暂时屏蔽、替换或扰动节点或候选关联信息，重新运行既有匹配流程，并用输出变化衡量该输入对匹配结果的影响。
+
+干净匹配输出为
+\[
+X^0=\mathrm{GM}(\mathcal{G}_s,\mathcal{G}_t).
+\]
+对源侧或目标侧节点 \(v\) 应用扰动算子 \(\phi_v\)，得到
+\[
+X^{(v)}=\mathrm{GM}(\phi_v(\mathcal{G}_s,\mathcal{G}_t)).
+\]
+当前代码支持 zero mask、同侧其他节点均值替换、Gaussian noise 和 feature swap；扰动后的特征按实现执行安全的 $\ell_2$ 归一化。为比较扰动前后的匹配分布，将分数按行转换为
+\[
+P^0_{ij}
+=
+\frac{\exp(X^0_{ij})}
+{\sum_{j'}\exp(X^0_{ij'})}.
+\]
+其中当前实现的 softmax 温度固定为 1，\(P^{(v)}\) 由 \(X^{(v)}\) 按相同方式得到；\(\pi_i=\arg\max_j X_{ij}\) 表示源节点 \(i\) 的离散 assignment。若任务允许 unmatched，则将 unmatched 记为 \(-1\) 状态参与 \(D_{\mathrm{assign}}\) 的比较。
+节点扰动响应包括
+\[
+D_{\mathrm{L1}}(v)
+=
+\frac{1}{n_sn_t}\|X^0-X^{(v)}\|_1,
+\]
+\[
+D_{\mathrm{JS,row}}(v)
+=
+\frac{1}{n_s}\sum_i
+\mathrm{JS}(P^0_{i,:}\|P^{(v)}_{i,:}),
+\]
+\[
+D_{\mathrm{JS,global}}(v)
+=
+\mathrm{JS}
+\left(
+\mathrm{softmax}(\mathrm{vec}(X^0))
+\,\|\,
+\mathrm{softmax}(\mathrm{vec}(X^{(v)}))
+\right),
+\]
+\[
+D_{\mathrm{assign}}(v)
+=
+\frac{1}{n_s}\sum_i
+\I[\pi_i^0\neq\pi_i^{(v)}].
+\]
+单个 graph case 内归一化后，节点敏感性为
+\[
+S_{\mathrm{node}}(v)
+=
+0.40\,\widehat D_{\mathrm{L1}}(v)
++
+0.30\,\widehat D_{\mathrm{JS,row}}(v)
++
+0.10\,\widehat D_{\mathrm{JS,global}}(v)
++
+0.20\,\widehat D_{\mathrm{assign}}(v).
+\]
+带帽响应表示在同一 source/target side、同一扰动算子的 graph-case 分组内进行 min--max 归一化；上述权重与当前 \texttt{add\_composite\_sensitivity} 实现一致。
+
+当前边级代码扰动的是跨图候选关联 \((i,j)\) 在 clean score map 中的单个分数，而不是 \(\mathcal{E}_s\) 或 \(\mathcal{E}_t\) 中的图内结构边。记 drop、mean-mask 或 Gaussian noise 后的分数图为 \(X^{(i,j)}\)，则候选关联敏感性记为
+\[
+D_{\mathrm{L1}}(i,j)
+=
+\frac{1}{n_sn_t}\|X^0-X^{(i,j)}\|_1,
+\]
+\[
+D_{\mathrm{JS}}(i,j)
+=
+\mathrm{JS}
+\left(
+\mathrm{softmax}(\mathrm{vec}(X^0))
+\,\|\,
+\mathrm{softmax}(\mathrm{vec}(X^{(i,j)}))
+\right),
+\]
+\[
+D_{\mathrm{assign}}(i,j)
+=
+1-
+\frac{|\mathcal{A}^0\cap\mathcal{A}^{(i,j)}|}
+{|\mathcal{A}^0\cup\mathcal{A}^{(i,j)}|},
+\]
+其中 \(\mathcal{A}^0\) 和 \(\mathcal{A}^{(i,j)}\) 是扰动前后的离散 assignment 集合；并集为空时按实现将分母下界设为 1。三项之和为
+\[
+S_{\mathrm{assoc}}(i,j)
+=
+D_{\mathrm{L1}}(i,j)
++
+D_{\mathrm{JS}}(i,j)
++
+D_{\mathrm{assign}}(i,j),
+\]
+随后按 graph case 归一化。该量描述候选关联分数扰动，不应称为图内结构边敏感性。
+
+本文评估的 FAPMatcher 实例使用候选关联扰动响应 \(S_{\mathrm{assoc}}(i,j)\) 表征二阶关联风险。为避免与该项重复计数，独立的图内结构风险通道定义为
+\[
+S_{\mathrm{struct}}(i,j)=0.
+\]
+% TODO(author): 若后续扩展图内结构边扰动分支，应同时补充真实聚合规则、代码入口和对应消融；本文评估版本保持 S_struct=0。
+
+\subsection{离线 Teacher-guided Prior Localization}
+本文将大语言模型产生的离散风险标签本地化为轻量模型，称为 Teacher-guided Prior Localization（教师引导先验本地化）。该过程使用硬二分类或多分类标签，不使用 teacher logits 或 soft targets，因此不称为通常意义上的 knowledge distillation（知识蒸馏）。
+
+当前 Teacher 接收的紧凑摘要包括节点规模、affinity margin、候选图分量统计、motion/IoU 统计、逐节点风险统计，以及由 clean score map \(X^0\) 计算的 score uncertainty。将在线可部署部分记为 \(\mathbf{s}_{\mathcal{G}}^{\mathrm{deploy}}\)，将 \(X^0\) 派生的附加统计记为 \(u(X^0)\)，则 Teacher 实际使用
+\[
+\mathbf{y}^{T}
+=
+g_{\mathrm{teacher}}
+\left(
+\mathbf{s}_{\mathcal{G}}^{\mathrm{deploy}},u(X^0)
+\right).
+\]
+因此它属于 privileged-information teacher（使用特权信息的教师）：\(X^0\) 不是 GT、不是最终评价指标，Teacher 也不接收 GT identity 或 baseline assignment，但 \(u(X^0)\) 只在离线标签构建阶段可用。在线轻量模型学习的是
+\[
+\widehat{\mathbf{y}}
+=
+f_\theta(\mathbf{s}_{\mathcal{G}}^{\mathrm{deploy}}),
+\]
+即从可部署统计到 Teacher 标签的近似映射，而不是复现 Teacher 的完整输入。
+上述 Student 输入字段本身不包含 \(X^0\)。本文评估流程先执行基础匹配并封装 \texttt{BaseCase}，再从中构造 Student 输入；因此，本节中的“可部署”特指在线阶段不依赖 LLM 和 Teacher 特权字段，不将其扩展解释为基础求解之前即可独立提取。
+
+Teacher 输出为
+\[
+\mathcal{T}_{\mathrm{LLM}}
+=
+(\mathcal{P}_s,\mathcal{P}_t,\mathcal{E}_{\mathrm{pri}},a),
+\]
+其中 \(\mathcal{P}_s,\mathcal{P}_t\) 是建议优先探测的源、目标节点，\(\mathcal{E}_{\mathrm{pri}}\) 是候选优先边，\(a\) 是图级策略。为避免源、目标索引空间混淆，硬标签分别定义为
+\[
+y_i^{T,s}=\I[i\in\mathcal{P}_s],\qquad
+y_j^{T,t}=\I[j\in\mathcal{P}_t],\qquad
+y_{ij}^{T,e}=\I[(i,j)\in\mathcal{E}_{\mathrm{pri}}].
+\]
+当前实现训练节点二分类、候选优先边二分类和图级策略多分类随机森林；每个模型使用 100 棵树、最大深度 4，并按 graph case 划分训练与验证数据。候选边模型的正类概率记为
+\[
+L^S_{ij}=f_\theta^e(z_{ij})\in[0,1],
+\]
+其中 \(z_{ij}\) 是当前 Student 为候选对构造的可部署统计特征向量。\(L^S_{ij}\) 表示 Teacher-guided candidate priority（教师引导候选优先先验）；它不是结构边敏感性，也不直接表示最终匹配概率。
+
+% TODO(author): 若后续改用 Teacher/Student 同输入方案，应重新生成 Teacher 标签并验证结果；本文按 privileged-information teacher 路径定义。
+% TODO(author): 若后续引入 pre-solver 摘要提取路径，应补充对应代码位置与数据流；本文评估流程从 BaseCase 构造摘要。
+
+\subsection{在线 Student/proxy 风险估计与预算控制}
+在线阶段使用冻结的节点模型、候选优先边模型和策略模型，不调用 LLM API。当前 proxy risk 用 affinity margin、候选度数、motion/IoU 风险和图级统计对探测对象排序。设节点、候选关联的预算探测集合分别为 \(\mathcal{P}\) 和 \(\mathcal{P}_a\)。为忠实反映当前代码，三种运行模式定义如下。
+
+记节点和候选关联的 proxy 排序值分别为 \(r_{\mathrm{node}}(v)\) 与 \(r_{\mathrm{assoc}}(i,j)\)，预算上限分别为 \(B_p\) 与 \(B_a\)，则预算模式中的集合选择写为
+\[
+\mathcal{P}=\operatorname{TopK}\!\left(r_{\mathrm{node}},B_p\right),\qquad
+\mathcal{P}_a=\operatorname{TopK}\!\left(r_{\mathrm{assoc}},B_a\right).
+\]
+该式只定义探测顺序和数量，不把 proxy 排序值本身解释为真实扰动敏感性。
+
+\paragraph{精确模式}
+所有节点和候选关联均执行扰动：
+\[
+\widehat S_{\mathrm{node}}(v)=S_{\mathrm{node}}(v),\qquad
+\widehat S_{\mathrm{assoc}}(i,j)=S_{\mathrm{assoc}}(i,j).
+\]
+
+\paragraph{预算模式}
+proxy 只用于选择探测项；当前数组初始化为零，因此未探测项并不会自动回填 proxy：
+\[
+\widehat S_{\mathrm{node}}(v)
+=
+\begin{cases}
+S_{\mathrm{node}}(v),&v\in\mathcal{P},\\
+0,&v\notin\mathcal{P},
+\end{cases}
+\]
+\[
+\widehat S_{\mathrm{assoc}}(i,j)
+=
+\begin{cases}
+S_{\mathrm{assoc}}(i,j),&(i,j)\in\mathcal{P}_a,\\
+0,&(i,j)\notin\mathcal{P}_a.
+\end{cases}
+\]
+
+\paragraph{Student-only 低延迟模式}
+令 \(B_p=B_a=0\) 时不执行在线扰动。本文评估的 Student-only 配置不设置独立的结构敏感性 Student，也不把节点 Student 概率直接写入 \(\widehat S_{\mathrm{node}}\)，因此其闭合定义为
+\[
+\widehat S_{\mathrm{node}}(v)=0,\qquad
+\widehat S_{\mathrm{assoc}}(i,j)=0,
+\]
+而候选优先信息仅通过 \(L^S_{ij}\) 进入候选评分。节点 Student 在现有代码中用于选择可选探测节点；当预算为零时，其输出不重复计入敏感性项。
+
+% TODO(author): 若后续使用 r(v)、r_a(i,j) 或 Student 概率回填未探测敏感性，应补充对应公式、代码与实验；本文评估配置将未探测项置零。
+
+\subsection{候选对风险聚合}
+节点端点敏感性通过当前代码中的等权均值映射到候选对：
+\[
+S^{\mathrm{node}}_{ij}
+=
+\frac{1}{2}
+\left(
+\widehat S^s_{\mathrm{node}}(i)
++
+\widehat S^t_{\mathrm{node}}(j)
+\right).
+\]
+候选关联敏感性首先保留直接响应，再根据配置使用 mean、max 或 top-$k$ mean 聚合同行和同列的 incident responses。记该聚合算子为 \(\mathrm{Agg}\)，则
+\[
+A_i^s=\mathrm{Agg}_j\,\widehat S_{\mathrm{assoc}}(i,j),\qquad
+A_j^t=\mathrm{Agg}_i\,\widehat S_{\mathrm{assoc}}(i,j),
+\]
+\[
+S^{\mathrm{assoc}}_{ij}
+=
+\mathrm{Norm}
+\left(
+\frac{1}{2}\widehat S_{\mathrm{assoc}}(i,j)
++
+\frac{1}{4}A_i^s
++
+\frac{1}{4}A_j^t
+\right).
+\]
+这里的 \(\mathrm{Norm}\) 是单个 graph case 内的 min--max 或 rank-percentile 归一化，与当前校准代码一致。当前候选对扰动风险为
+\[
+S^{\mathrm{pair}}_{ij}
+=
+\beta_n S^{\mathrm{node}}_{ij}
++
+\beta_a S^{\mathrm{assoc}}_{ij}
++
+\beta_s S_{\mathrm{struct}}(i,j),
+\qquad
+S_{\mathrm{struct}}(i,j)=0.
+\]
+其中 \(\beta_n,\beta_a,\beta_s\geq0\) 分别控制节点端点、候选关联和图内结构项；当前实现中 \(\beta_s S_{\mathrm{struct}}(i,j)\) 恒为零。
+
+候选综合分数统一写为
+\[
+C_{ij}
+=
+\alpha\widehat B_{ij}
++
+S^{\mathrm{pair}}_{ij}
++
+\gamma G_{ij}
++
+\delta L_{ij},
+\]
+其中 \(\alpha,\gamma,\delta\geq0\) 为固定权重，\(\widehat B_{ij}\) 是 graph case 内归一化的顶点亲和度，\(G_{ij}\) 是任务适配器给出的归一化 motion、IoU 或几何一致性；若任务没有可靠的 \(G_{ij}\)，则该项置零。离线 Teacher 分析使用 \(L_{ij}=L^T_{ij}=y_{ij}^{T,e}\)，在线先验本地化路径使用 \(L_{ij}=L^S_{ij}\)。\(S^{\mathrm{assoc}}_{ij}\) 来源于实际分数扰动，\(L^S_{ij}\) 来源于 Teacher 硬标签学习，二者语义不同，不相互替代。
+
+本文将 sensitivity-fusion 与 Student-prior 作为可独立选择的配置分支。式中的 \(S^{\mathrm{assoc}}_{ij}\) 与 \(L^S_{ij}\) 用于给出统一接口；具体实验配置只激活其实际启用项，未启用项的权重取零，因而不把通用公式解释为所有分支在同一次实验中同时融合。
+% TODO(author): 若后续报告 measured association sensitivity 与 L^S 的联合配置，应补充配置文件和对应消融；本文只解释各实验实际激活的分支。
+
+\subsection{Patch 重叠校正}
+Patch 校正发生在 adaptive-$k$ 剪枝之前，只修改候选排序分数，不产生标签，也不直接输出 assignment。统一约定
+\[
+p_{ij},q_{ij},O^s_{ii'},O^t_{jj'}\in[0,1],
+\]
+且有效重叠矩阵在单个 graph case 内归一化、保持对称并令对角线为零。候选保留倾向 \(p\) 由候选分数归一化得到。当前 MOT 代码使用 clean score map 的归一化结果作为 \(q\)，并用同帧检测框 IoU 构造 \(O^s,O^t\)。冗余量为
+\[
+\Delta^{\mathrm{overlap}}_{ij}
+=
+\mathrm{Norm}
+\left(
+\sum_{j'\neq j}p_{ij'}O^t_{jj'}
++
+\sum_{i'\neq i}p_{i'j}O^s_{ii'}
+\right)
+\]
+其中 \(\mathrm{Norm}\) 是当前实现对整张 graph-case penalty matrix 执行的 min--max 归一化。
+校正分数为
+\[
+C'_{ij}
+=
+C_{ij}
++
+\rho q_{ij}
+-
+\eta\Delta^{\mathrm{overlap}}_{ij}.
+\]
+其中 \(\rho,\eta\geq0\) 为固定校正权重。
+
+Patch 校正仅在重叠量可在当前流程中可靠获得、已归一化且语义确实对应局部冗余时启用，否则令
+\[
+\Delta^{\mathrm{overlap}}_{ij}=0.
+\]
+MOT 配置使用检测框 IoU；ScanNet-mini 配置使用候选列密度 penalty；3DMatch-mini 配置关闭 overlap 分支。三种配置共享 Patch 校正接口，但重叠语义由任务适配器决定，本文不将 ScanNet-mini 的密度 proxy 或关闭状态解释为 MOT IoU 的等价形式。
+
+本文评估的 MOT Patch 配置中，\(q\) 来源于 clean score map，因而属于基础分数生成后的候选校准。该配置不归类为纯 pre-solver Patch；式中的启用判据用于约束不同任务适配器的输入语义。
+% TODO(author): 若后续启用 pre-solver q、ScanNet patch overlap 或 3DMatch superpoint overlap，应补充其定义、归一化规则和对应实验；本文按上述任务配置解释。
+
+\subsection{任务感知 adaptive-$k$ 候选剪枝}
+使用 Patch 校正后的 \(C'\) 构造双向 top-$k$ 候选：
+\[
+\Omega_k
+=
+\Omega_k^{s\rightarrow t}
+\cup
+\Omega_k^{t\rightarrow s},
+\]
+\[
+\Omega_k^{s\rightarrow t}
+=
+\{(i,j)\mid j\in\mathrm{TopK}_{j'}(C'_{ij'},k)\},
+\]
+\[
+\Omega_k^{t\rightarrow s}
+=
+\{(i,j)\mid i\in\mathrm{TopK}_{i'}(C'_{i'j},k)\}.
+\]
+任务感知可行性统一记为
+\[
+\mathrm{Feasible}_{\mathrm{task}}(\Omega_k)=1.
+\]
+完全匹配任务可检查较小侧覆盖；部分匹配任务应检查最低匹配基数或最小支持数量；允许 unmatched 的任务应显式引入 dummy 节点或 unmatched 状态。MOT 允许轨迹和检测未匹配，图像和点云匹配允许外点与无对应节点，因此不能统一要求覆盖较小侧全部节点。
+
+本文实验使用的 \texttt{strategy\_mask} 从初始候选数 \(k_0\) 增大到允许的最大候选数 \(k_{\max}\)，并采用 covering-matching 检查。下式中的任务感知形式用于定义统一适配器接口；本章实验结果只归因于各表实际采用的可行性规则：
+\[
+k^\star
+=
+\min\left\{
+k\in[k_0,k_{\max}]
+\mid
+\mathrm{Feasible}_{\mathrm{task}}(\Omega_k)=1
+\right\}.
+\]
+若集合为空，则使用预定义 fallback；可行性检查和 fallback 均不得访问 GT 或测试指标。
+% TODO(author): 为 MOT、ScanNet 和 3DMatch 分别确认 minimum cardinality、dummy/unmatched 规则及其代码入口。
+
+候选压缩率为
+\[
+R_{\mathrm{cand}}
+=
+1-\frac{|\Omega_k|}{n_sn_t},
+\]
+它只描述候选变量数量变化，不代表准确率或运行加速。
+
+\subsection{严格掩码二次求解与条件性分量分解}
+严格掩码要求候选集合在优化前进入求解器。令 \(m=|\Omega_k|\)，选择矩阵
+\[
+R_{\Omega}\in\{0,1\}^{m\times n_sn_t}
+\]
+从完整变量中选取保留候选。对于前述实际二次代价形式，定义
+\[
+Q_{\Omega}=R_{\Omega}QR_{\Omega}^\top,
+\qquad
+b_{\Omega}=R_{\Omega}b,
+\]
+\[
+\mathcal{D}^{\mathrm{red}}_{\Omega}
+=
+\{z\mid \mathrm{mat}(R_{\Omega}^\top z)\in\mathcal{D}_{\mathrm{GM}}\}.
+\]
+受限目标为
+\[
+z^\star_{\Omega}
+=
+\arg\min_{z\in\mathcal{D}^{\mathrm{red}}_{\Omega}}
+\left(
+\frac{1}{2}z^\top Q_{\Omega}z-b_{\Omega}^\top z
+\right),
+\qquad
+x^\star_{\Omega}=R_{\Omega}^\top z^\star_{\Omega}.
+\]
+
+conditional component-wise decomposition（条件性分量分解）不是默认成立的加速步骤。即使候选二部图
+\[
+\mathcal{H}_{\Omega}
+=
+(\mathcal{V}_s\cup\mathcal{V}_t,\Omega_k)
+\]
+分成多个连通分量，二次目标也只有在任意两个不同分量 \(c\neq d\) 间满足
+\[
+(Q_{\Omega})_{pq}=0,
+\qquad
+p\in\Omega^{(c)},\ q\in\Omega^{(d)}
+\]
+时才能严格独立求解。若存在跨分量非零交互，则必须在全部保留候选上求解全局 \(Q_{\Omega}\)。
+
+本文实验中的 FAP 适配器在完整 GraphNet score map 之后执行 masked linear assignment，以实现候选集合对最终 assignment 的严格约束。前述 reduced quadratic objective 给出同一候选掩码在二次目标中的统一表达，两条求解路径共享 \(\Omega_k\)、任务可行性检查和候选约束语义。实验章节据此评价候选压缩率、assignment 一致性与求解规模变化。
+% TODO(author): 若后续单独报告 QP 变量裁剪、Q_Omega 构造和条件性分量求解的 wall-clock 结果，应给出对应代码入口与运行日志。
+
+\subsection{变量规模与复杂度 proxy}
+令第 \(c\) 个可分解分量保留变量数为 \(m_c=|\Omega^{(c)}|\)。在稠密三次求解假设下，可定义 variable-scale proxy（变量规模代理）
+\[
+R_{\mathrm{cost}}^{\mathrm{proxy}}
+=
+1-
+\frac{\sum_c m_c^3}{(n_sn_t)^3}.
+\]
+相应的
+\[
+O(|\Omega_k|^3),
+\qquad
+O\left(\sum_c m_c^3\right)
+\]
+构成本文的 complexity proxy（复杂度代理），用于定量描述候选压缩向求解变量规模和潜在计算成本的传递关系。在相同稠密求解假设下，\(R_{\mathrm{cost}}^{\mathrm{proxy}}\) 越大，表示受限问题具有越小的变量规模。实际运行表现还同时受到矩阵稀疏性、求解器实现、数据搬运和停止条件影响。
+
+记 \(T_{\mathrm{clean}}\) 为一次干净基础匹配成本，\(T_{\mathrm{probe}}\) 为一次扰动重算的近似成本。离线 Teacher 标签与扰动探测成本可概括为
+\[
+T_{\mathrm{offline}}
+\approx
+T_{\mathrm{clean}}
++
+B_pT_{\mathrm{probe}}
++
+B_aT_{\mathrm{probe}}.
+\]
+Student-only 路径消除了在线扰动探测调用；完整计算成本可分解为 backbone 分数生成、候选风险排序和掩码 assignment 三部分。本文分别使用实测探测时间、GraphNet/SCS 调用次数、候选压缩率和 \(R_{\mathrm{cost}}^{\mathrm{proxy}}\) 评价各部分的计算特性，从而形成运行成本与变量规模相结合的效率分析。
+
+\subsection{在线算法与方法总结}
+算法~\ref{alg:fapmatcher} 给出统一目标数据流。任务相关分支按照适配器配置启用；关闭的结构风险或 overlap 分支分别按前文定义置零，不改变其余步骤的数据流。
+
+\begin{algorithm}[t]
+\caption{FAPMatcher Online Inference}
+\label{alg:fapmatcher}
+\begin{algorithmic}[1]
+\STATE Construct \((\mathcal{G}_s,\mathcal{G}_t)\) and initial candidates \(\mathcal{C}\).
+\STATE Compute online-available affinity, structure information, and \(\mathbf{s}_{\mathcal{G}}^{\mathrm{deploy}}\).
+\STATE Use frozen Student/proxy modules to rank node/candidate probes and obtain \(L^S_{ij}\); set inactive \(S_{\mathrm{struct}}\) to zero.
+\STATE Optionally run budgeted node and candidate-association perturbation probes.
+\STATE Aggregate \(S^{\mathrm{node}}_{ij}\), \(S^{\mathrm{assoc}}_{ij}\), and \(S_{\mathrm{struct}}(i,j)\).
+\STATE Compute candidate score \(C_{ij}\).
+\STATE Apply Patch correction before pruning when its enable conditions hold; otherwise set \(\Delta^{\mathrm{overlap}}_{ij}=0\).
+\STATE Build \(\Omega_k\) using task-aware adaptive-$k$ feasibility.
+\STATE Construct \(R_{\Omega}\), \(Q_{\Omega}\), and \(b_{\Omega}\).
+\STATE Check conditional component-wise decomposition by cross-component entries of \(Q_{\Omega}\).
+\STATE Solve the reduced objective globally or by valid independent components.
+\STATE Return the final assignment.
+\end{algorithmic}
+\end{algorithm}
+
+FAPMatcher 的方法贡献收敛为三点。第一，通过节点和候选关联的扰动响应估计匹配风险，并明确将该操作限定为 perturbation-based matching sensitivity。第二，通过 Teacher-guided Prior Localization 将离线 LLM 风险标签转化为在线轻量随机森林预测，使在线流程不调用 LLM；Teacher 使用的 \(X^0\) 派生统计属于离线特权信息。第三，将候选风险、Patch 安全校正、任务感知 adaptive-$k$ 和严格掩码优化组织为可行性保持的候选压缩流程。
+
+conditional component-wise decomposition 在二次目标满足跨分量解耦条件时使用，计算规模通过 variable-scale proxy 定量评价。FAPMatcher 不修改基础 graph-matching backbone 的训练目标；不同任务共享的是“摘要--风险--候选掩码--受限求解”接口，节点特征、几何信息、重叠定义和可行性条件由任务适配器提供。本文完成了节点与候选关联敏感性估计、Teacher-guided Prior Localization、任务配置化候选压缩以及 post-score masked assignment，并通过匹配指标、候选压缩率、调用次数和运行时间验证整体流程。

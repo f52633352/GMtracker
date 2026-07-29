@@ -1,0 +1,6 @@
+method,method_variant,valid_for_main_result,invalid_reason,num_pairs,AUC@5,AUC@10,AUC@20,P,MS,Cand.Red.,original_solver_used_rate,fallback_solver_used_rate,strict_mask_pass_rate,teacher_student_active_rate,diffusion_node_forgetting_active_rate,edge_forgetting_active_rate,sensitivity_partition_active_rate,local_subgraph_matching_active_rate,nan_or_inf_count
+Affinity Top-k,ablation_only_invalid_main,False,ABLATION_ONLY_INVALID_FOR_MAIN_RESULT,10,,,,,,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+FAPMatcher-pruning-ablation,strict_pruning_ablation,False,PRUNING_ABLATION_ONLY: sensitivity partition/local GMatcher not active.,10,,,,,,,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0
+Full FAPMatcher,strict_full_method,False,FULL_FAPMATCHER_BLOCKED: original local GMatcher adapter and diffusion node forgetting are missing.,10,,,,,,,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0
+GMatcher-mini baseline,strict_original_solver,False,"GMTracker GraphNet is MOT-specific and requires MOT re-id tensors, kf_gate, IoU, edge incidence and sequence metadata. A faithful ScanNet local-subgraph adapter has not yet been implemented.",10,,,,,,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+Random Top-k,ablation_only_invalid_main,False,ABLATION_ONLY_INVALID_FOR_MAIN_RESULT,10,,,,,,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0

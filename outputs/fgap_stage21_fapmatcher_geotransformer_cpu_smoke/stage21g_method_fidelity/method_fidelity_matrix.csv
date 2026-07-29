@@ -1,0 +1,8 @@
+component,active,status
+LLM Teacher,False,NOT_ACTIVE_NO_APPROVAL
+Student importance estimator,False,NOT_SCHEMA_COMPATIBLE
+local geometric importance proxy,True,PROBE_SELECTION_ONLY
+diffusion node forgetting,True,CPU_SMOKE_SURROGATE
+edge forgetting,True,ACTIVE
+measured sensitivity,True,ACTIVE
+sensitivity partition,True,ACTIVE

@@ -1,0 +1,4 @@
+artifact,classification,exists,path
+pair_metrics.csv,,True,D:\coding\C\GMTracker\outputs\fgap_stage24_3dmatch_llm_student_cpu_smoke\stage24d_fapmatcher_eval\pair_metrics.csv
+node_forgetting_audit.csv,,True,D:\coding\C\GMTracker\outputs\fgap_stage21_fapmatcher_geotransformer_cpu_smoke\stage21c_forgetting\node_forgetting_audit.csv
+stage24_probe_nodes,PROBE_SELECTION_NOT_CONNECTED_TO_STUDENT,False,

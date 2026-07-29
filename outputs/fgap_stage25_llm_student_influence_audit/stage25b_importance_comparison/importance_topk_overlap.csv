@@ -1,0 +1,21 @@
+k_fraction,pair_id,reason,topk_overlap_available
+0.05,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,pair-level node ranks not saved,False
+0.1,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,pair-level node ranks not saved,False
+0.2,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,pair-level node ranks not saved,False
+0.5,7-scenes-redkitchen__cloud_bin_51_cloud_bin_52,pair-level node ranks not saved,False
+0.05,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,pair-level node ranks not saved,False
+0.1,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,pair-level node ranks not saved,False
+0.2,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,pair-level node ranks not saved,False
+0.5,7-scenes-redkitchen__cloud_bin_48_cloud_bin_49,pair-level node ranks not saved,False
+0.05,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,pair-level node ranks not saved,False
+0.1,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,pair-level node ranks not saved,False
+0.2,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,pair-level node ranks not saved,False
+0.5,7-scenes-redkitchen__cloud_bin_6_cloud_bin_7,pair-level node ranks not saved,False
+0.05,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,pair-level node ranks not saved,False
+0.1,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,pair-level node ranks not saved,False
+0.2,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,pair-level node ranks not saved,False
+0.5,7-scenes-redkitchen__cloud_bin_47_cloud_bin_48,pair-level node ranks not saved,False
+0.05,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,pair-level node ranks not saved,False
+0.1,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,pair-level node ranks not saved,False
+0.2,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,pair-level node ranks not saved,False
+0.5,7-scenes-redkitchen__cloud_bin_46_cloud_bin_47,pair-level node ranks not saved,False

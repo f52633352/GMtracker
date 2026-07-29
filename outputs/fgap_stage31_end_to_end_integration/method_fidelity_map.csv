@@ -1,0 +1,11 @@
+task,method,LLM_teacher_used,Student_used,diffusion_forgetting_used,edge_forgetting_used,measured_sensitivity_used,sensitivity_partition_used,claim_strength,caveat
+MOT17,baseline_full_gm_adapter,,,,,,,WEAK_SUPPORTED,"controlled internal MOT-style evaluation, not official MOTChallenge result; HOTA unavailable in current controlled evaluator; motmetrics-style result only; MT/ML unavailable because controlled evaluator did not emit mostly-tracked/lost trajectory counts"
+MOT17,FGAP_adaptive_k_affinity_motion_union,,,,,,,WEAK_SUPPORTED,"controlled internal MOT-style evaluation, not official MOTChallenge result; HOTA unavailable in current controlled evaluator; motmetrics-style result only; MT/ML unavailable because controlled evaluator did not emit mostly-tracked/lost trajectory counts"
+ScanNet,LoFTR corrected baseline,,,,,,,SUPPORTED_EXTERNAL_BASELINE,LoFTR-backed external baseline; not original GMatcher reproduction or full ScanNet benchmark.
+ScanNet,FAPMatcher-LoFTR,adapter/no new API in Stage 19,True,True,True,True,True,SUPPORTED_EXTERNAL_BASELINE,Metric-aligned LoFTR external-baseline integration only.
+3DMatch,GeoTransformer CPU-smoke baseline,False,False,False,False,False,False,CPU_SMOKE_REFERENCE,CPU-smoke adapter only; not official GeoTransformer or full 3DMatch benchmark.
+3DMatch,LOCAL_PROXY_ONLY,False,False,True,True,True,True,CPU_SMOKE_REFERENCE,CPU-smoke adapter only; not official GeoTransformer or full 3DMatch benchmark.
+3DMatch,Locked Stage28 LLM/Student,True,True,True,True,True,True,MIXED_CPU_SMOKE,CPU-smoke adapter only; not official GeoTransformer or full 3DMatch benchmark.
+3DMatch,Stage27 fixed LLM/Student diagnostic,True,True,True,True,True,True,CPU_SMOKE_REFERENCE,CPU-smoke adapter only; not official GeoTransformer or full 3DMatch benchmark.
+3DMatch,confidence top-p,False,False,False,False,False,False,CPU_SMOKE_REFERENCE,CPU-smoke adapter only; not official GeoTransformer or full 3DMatch benchmark.
+3DMatch,random pruning,False,False,False,False,False,False,CPU_SMOKE_REFERENCE,CPU-smoke adapter only; not official GeoTransformer or full 3DMatch benchmark.

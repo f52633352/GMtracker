@@ -1,0 +1,27 @@
+{
+  "source_files": [
+    "external\\scannet_baselines\\LoFTR\\requirements.txt",
+    "external\\scannet_baselines\\LoFTR\\environment.yaml",
+    "external\\scannet_baselines\\LoFTR\\README.md",
+    "external\\scannet_baselines\\QuadTreeAttention\\FeatureMatching\\requirements.txt",
+    "external\\scannet_baselines\\QuadTreeAttention\\FeatureMatching\\environment.yaml",
+    "external\\scannet_baselines\\QuadTreeAttention\\FeatureMatching\\README.md"
+  ],
+  "resolved_packages": {
+    "einops": "einops==0.3.0",
+    "yacs": "yacs>=0.1.8",
+    "kornia": "kornia==0.4.1",
+    "pytorch-lightning": "pytorch-lightning==1.3.5"
+  },
+  "install_command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "einops==0.3.0",
+    "yacs>=0.1.8",
+    "kornia==0.4.1",
+    "pytorch-lightning==1.3.5"
+  ],
+  "notes": "Versions are taken from LoFTR/QuadTree FeatureMatching requirements where present."
+}

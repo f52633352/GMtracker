@@ -1,0 +1,4 @@
+pair_id,method,sensitivity_source,partition_score_source,num_subgraphs,num_valid_local_subgraphs,global_assignment_available,num_global_matches,protected_forward_called_rate,backend_shim_used_rate,fallback_solver_used_rate,partition_valid,local_matching_valid,aggregation_valid,output_finite,valid_for_full_method,valid_for_proxy_partition_method,invalid_reason
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,SensitivityPartition-Proxy,hard_assignment_one_hot_proxy,measured_node_edge_sensitivity,8,8,True,64,1.0,1.0,0.0,True,True,True,True,False,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,SensitivityPartition-Proxy,hard_assignment_one_hot_proxy,measured_node_edge_sensitivity,8,8,True,64,1.0,1.0,0.0,True,True,True,True,False,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,SensitivityPartition-Proxy,hard_assignment_one_hot_proxy,measured_node_edge_sensitivity,8,8,True,64,1.0,1.0,0.0,True,True,True,True,False,True,

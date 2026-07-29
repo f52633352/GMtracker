@@ -1,0 +1,21 @@
+{
+  "protected_source_diff": "CLEAN",
+  "scannet_assets_status": "ORIGINAL_SCANNET_CODE_FOUND_NO_CHECKPOINT",
+  "scannet_candidate_repo_count": 3,
+  "scannet_cloned_repo_count": 3,
+  "scannet_checkpoint_needed": true,
+  "scannet_checkpoint_approval_needed": true,
+  "scannet_dataset_approval_needed": false,
+  "scannet_minimal_smoke_ready": true,
+  "threedmatch_assets_status": "GEOTRANSFORMER_CODE_FOUND_NO_CHECKPOINT",
+  "threedmatch_candidate_repo_count": 2,
+  "threedmatch_cloned_repo_count": 2,
+  "threedmatch_checkpoint_needed": true,
+  "threedmatch_checkpoint_approval_needed": true,
+  "threedmatch_dataset_approval_needed": true,
+  "threedmatch_minimal_smoke_ready": false,
+  "next_recommended_stage": "Stage 14B minimal baseline smoke after user approves required checkpoints/data/dependencies.",
+  "user_approval_needed": "outputs\\fgap_stage14_asset_acquisition\\stage14d_smoke_plan\\user_approval_needed.md",
+  "scannet_next_command": "python experiments\\fgap_stage14\\run_scannet_baseline_smoke.py --pairs outputs\\fgap_stage8ij_scannet_recovery\\stage8i_d_valid_pairs\\selected_3pair_ids.txt --metric_convention outputs\\fgap_stage8ij_scannet_recovery\\stage8i_c_convention_search\\best_convention.json",
+  "threedmatch_next_command": "python experiments\\fgap_stage14\\run_3dmatch_baseline_smoke.py --max_pairs 10 --metric_set PIR_proxy,FMR,IR,RR,RRE,RTE"
+}

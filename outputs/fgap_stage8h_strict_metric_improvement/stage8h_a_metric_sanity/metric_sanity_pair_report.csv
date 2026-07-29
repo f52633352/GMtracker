@@ -1,0 +1,10 @@
+pair_id,method,num_keypoints0,num_keypoints1,num_matches,num_valid_correspondences,num_inliers,precision,matching_score,pose_error_R,pose_error_t,pose_error_max,auc5_contribution,auc10_contribution,auc20_contribution,ransac_status,candidate_reduction,failure_reason_if_auc_zero,metric_notes
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,SuperGlueMetricSanity,128,128,41,41,0,0.0,0.0,37.72265829176088,89.08128300381752,89.08128300381752,0.0,0.0,0.0,ok,0.0,no_epipolar_inliers,
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,UnpartitionedGraphNet,64,64,64,64,3,0.046875,0.046875,147.36982401534215,81.13229445992492,147.36982401534215,0.0,0.0,0.0,ok,0.0,pose_error_above_auc20,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,SuperGlueMetricSanity,128,128,46,46,0,0.0,0.0,107.14356260047897,18.595358121272312,107.14356260047897,0.0,0.0,0.0,ok,0.0,no_epipolar_inliers,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,UnpartitionedGraphNet,64,64,64,64,0,0.0,0.0,70.27077098646795,71.30646335777506,71.30646335777506,0.0,0.0,0.0,ok,0.0,no_epipolar_inliers,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,SuperGlueMetricSanity,128,128,1,1,0,0.0,0.0,inf,inf,inf,0.0,0.0,0.0,pose_failed,0.0,too_few_matches_for_pose,Essential matrix pose estimation failed or had fewer than five correspondences.
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,UnpartitionedGraphNet,64,64,64,64,0,0.0,0.0,50.199216332402855,49.83961322137938,50.199216332402855,0.0,0.0,0.0,ok,0.0,no_epipolar_inliers,
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,Stage8StrictFAPMatcher,64,64,64,64,4,0.0625,0.0625,166.64085050223204,80.0102189875986,166.64085050223204,0.0,0.0,0.0,ok,0.875,pose_error_above_auc20,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,Stage8StrictFAPMatcher,64,64,64,64,0,0.0,0.0,101.94360154479743,86.70841323471562,101.94360154479743,0.0,0.0,0.0,ok,0.875,no_epipolar_inliers,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,Stage8StrictFAPMatcher,64,64,64,64,0,0.0,0.0,101.97307721759536,50.664138492446455,101.97307721759536,0.0,0.0,0.0,ok,0.875,no_epipolar_inliers,

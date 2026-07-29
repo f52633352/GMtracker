@@ -1,0 +1,15 @@
+{
+  "device": "cpu",
+  "model_load_sec": 0.32865049992688,
+  "total_runtime_sec": 37.97782470006496,
+  "pairs_requested": 15,
+  "pairs_written": 15,
+  "max_keypoints": 128,
+  "resize": [
+    640,
+    480
+  ],
+  "keypoint_threshold": 0.005,
+  "nms_radius": 4,
+  "match_threshold": 0.2
+}

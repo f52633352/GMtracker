@@ -1,0 +1,8 @@
+{
+  "relaxed_available": true,
+  "finite_rate": 1.0,
+  "not_one_hot_proxy": true,
+  "protected_source_modified": false,
+  "num_pairs": 3,
+  "blockers": []
+}

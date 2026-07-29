@@ -1,0 +1,44 @@
+{
+  "protected_source_diff": "CLEAN",
+  "discovered_stage_count": 44,
+  "final_ledger_created": true,
+  "claim_audit_created": true,
+  "paper_safe_tables_created": true,
+  "official_benchmark_claims_supported": false,
+  "cpu_smoke_claims_supported": "3DMatch CPU-smoke candidate reduction and mixed metric evidence supported",
+  "scannet_metric_aligned_claims_supported": "ScanNet LoFTR-backed external-baseline improvement supported",
+  "mot_controlled_claims_supported": "MOT17 controlled-subset reduction/metrics available; not official",
+  "remaining_blockers": [
+    "official 3DMatch GeoTransformer CUDA extension",
+    "exact PIR labels unavailable",
+    "original ScanNet/GMatcher assets unavailable",
+    "MOT official benchmark not run",
+    "3DMatch remains CPU-smoke"
+  ],
+  "recommended_next_action": [
+    "Start paper/table revision using conservative claims.",
+    "If stronger 3DMatch claims are needed, separately plan WSL/Linux CUDA official GeoTransformer route and exact PIR labels.",
+    "Freeze current evidence if CPU-smoke and external-baseline claims are sufficient."
+  ],
+  "claim_groups": {
+    "SUPPORTED": [
+      "FAPMatcher reduces candidate space",
+      "LLM/Student has causal effect",
+      "ScanNet metric-aligned improvement is supported",
+      "3DMatch CPU-smoke candidate reduction is supported"
+    ],
+    "WEAK_SUPPORTED": [
+      "FAPMatcher preserves matching/tracking quality",
+      "FAPMatcher improves matching quality",
+      "LLM/Student improves metrics",
+      "Forgetting sensitivity is useful"
+    ],
+    "BLOCKED": [],
+    "NOT_ALLOWED": [
+      "3DMatch official benchmark is reproduced",
+      "Original GMatcher / GeoTransformer official reproduction is achieved",
+      "SOTA is achieved",
+      "Full benchmark evaluation is complete"
+    ]
+  }
+}

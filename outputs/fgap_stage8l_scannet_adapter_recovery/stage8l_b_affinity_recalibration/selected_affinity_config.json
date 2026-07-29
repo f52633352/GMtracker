@@ -1,0 +1,21 @@
+{
+  "affinity_id": "B2_desc_mutual_margin",
+  "desc_w": 0.8,
+  "mutual_w": 0.7,
+  "sg_w": 0.0,
+  "coord_w": 0.0,
+  "floor": 0.05,
+  "scale": 1.2,
+  "num_pairs": 3,
+  "AUC@5": 0.0,
+  "AUC@10": 0.0,
+  "AUC@20": 0.0,
+  "P": 24.479166666666664,
+  "MS": 24.479166666666664,
+  "method": "affinity_B2_desc_mutual_margin",
+  "Cand.Red.": 0.5,
+  "local_graphnet_success_rate": 1.0,
+  "aggregation_success_rate": 1.0,
+  "low_minus_high_cut_rate": 0.0,
+  "valid_config": true
+}

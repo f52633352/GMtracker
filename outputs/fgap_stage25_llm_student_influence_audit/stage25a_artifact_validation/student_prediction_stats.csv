@@ -1,0 +1,2 @@
+mean_label_score,num_label_values,student_prediction_nonconstant,unique_label_scores,variance_label_score
+0.6539999999999999,25,True,2,0.03018399999999999

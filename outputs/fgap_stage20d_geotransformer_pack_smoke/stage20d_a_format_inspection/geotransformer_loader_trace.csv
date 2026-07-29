@@ -1,0 +1,5 @@
+stage,source,evidence
+dataset_item,D:\coding\C\GMTracker\external\threedmatch_baselines\GeoTransformer\geotransformer\datasets\registration\threedmatch\dataset.py,ThreeDMatchPairDataset.__getitem__ returns ref_points/src_points/ref_feats/src_feats/transform.
+demo_item,D:\coding\C\GMTracker\external\threedmatch_baselines\GeoTransformer\experiments\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn\demo.py,demo.py builds ref/src arrays from npy files and one-valued features before stack collate.
+collate,D:\coding\C\GMTracker\external\threedmatch_baselines\GeoTransformer\geotransformer\utils\data.py,registration_collate_fn_stack_mode concatenates ref/src features and builds points/lengths/neighbors.
+model_forward,D:\coding\C\GMTracker\external\threedmatch_baselines\GeoTransformer\experiments\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn\model.py,"GeoTransformer.forward consumes features, transform, points, lengths, neighbors/subsampling/upsampling."

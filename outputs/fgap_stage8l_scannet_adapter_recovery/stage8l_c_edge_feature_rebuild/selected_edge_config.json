@@ -1,0 +1,17 @@
+{
+  "edge_id": "E2_coord_knn8",
+  "mode": "coord_knn",
+  "k": 8,
+  "num_pairs": 3,
+  "AUC@5": 0.0,
+  "AUC@10": 0.0,
+  "AUC@20": 0.0,
+  "P": 25.520833333333332,
+  "MS": 25.520833333333332,
+  "method": "edge_E2_coord_knn8",
+  "Cand.Red.": 0.5,
+  "local_graphnet_success_rate": 1.0,
+  "aggregation_success_rate": 1.0,
+  "low_minus_high_cut_rate": 0.0,
+  "valid_config": true
+}

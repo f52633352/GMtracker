@@ -1,0 +1,11 @@
+case_id,method,k,component_id,n_src_component,n_tgt_component,num_candidate_edges_component,local_solver,local_accuracy_if_computable,local_assignment_count
+seed0_easy_n4_rerank0,full_gm,2,0,4,4,16,full_graphnet,1.0,4
+seed0_easy_n4_rerank0,random_topk,2,0,4,4,11,local_graphnet,1.0,4
+seed0_easy_n4_rerank0,affinity_topk,2,0,4,4,10,local_graphnet,1.0,4
+seed0_easy_n4_rerank0,sensitivity_topk,2,0,4,4,10,local_graphnet,1.0,4
+seed0_ambiguous_n4_rerank0,full_gm,2,0,4,4,16,full_graphnet,1.0,4
+seed0_ambiguous_n4_rerank0,random_topk,2,0,4,4,11,local_graphnet,1.0,4
+seed0_ambiguous_n4_rerank0,affinity_topk,2,0,2,2,4,local_graphnet,1.0,2
+seed0_ambiguous_n4_rerank0,affinity_topk,2,1,2,2,4,local_graphnet,1.0,2
+seed0_ambiguous_n4_rerank0,sensitivity_topk,2,0,2,2,4,local_graphnet,1.0,2
+seed0_ambiguous_n4_rerank0,sensitivity_topk,2,1,2,2,4,local_graphnet,1.0,2

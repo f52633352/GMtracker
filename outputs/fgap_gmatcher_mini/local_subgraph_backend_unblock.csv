@@ -1,0 +1,4 @@
+pair_id,subgraph_id,subgraph_num_nodes0,subgraph_num_nodes1,protected_forward_called,external_faithful_wrapper_used,original_solver_used,fallback_solver_used,solver_backend_requested,solver_backend_actual,backend_override_used,local_solve_success,local_assignment_available,local_score_map_available,local_distribution_available,local_output_finite,valid_local_backend_result,invalid_reason
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,0,4,4,True,False,True,False,SCS_GPU,SCS_CPU,True,True,True,False,True,True,True,
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,0,4,4,True,False,True,False,SCS_GPU,SCS_CPU,True,True,True,False,True,True,True,
+scene0721_00_frame-000375_scene0721_00_frame-002745_matches,0,4,4,True,False,True,False,SCS_GPU,SCS_CPU,True,True,True,False,True,True,True,

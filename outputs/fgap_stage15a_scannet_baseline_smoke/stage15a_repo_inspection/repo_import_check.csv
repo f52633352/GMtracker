@@ -1,0 +1,18 @@
+repo,script,help_works,notes
+SuperGluePretrainedNetwork,demo_superglue.py,True,"usage: demo_superglue.py [-h] [--input INPUT] [--output_dir OUTPUT_DIR]
+                         [--image_glob IMAGE_GLOB [IMAGE_GLOB ...]]
+                         [--skip SKIP] [--max_length MAX_LENGTH]
+                         [--resize RESIZE [RESIZE ...]]
+                         [--superglue {outdoor,indoor}]
+                         [--max_keypoints MAX_KEYPOINTS]
+                         [--keypoint_threshold KEYPOINT_THRESHOLD]
+                         [--nms_radius NMS_RADIUS]
+        "
+LoFTR,configs\loftr\indoor\scannet\loftr_ds_eval.py,False,"Traceback (most recent call last):
+  File ""D:\coding\C\GMTracker\external\scannet_baselines\LoFTR\configs\loftr\indoor\scannet\loftr_ds_eval.py"", line 11, in <module>
+    from src.config.default import _CN as cfg
+ModuleNotFoundError: No module named 'src'"
+QuadTreeAttention,FeatureMatching\configs\loftr\indoor\buggy_pos_enc\loftr_ds.py,False,"Traceback (most recent call last):
+  File ""D:\coding\C\GMTracker\external\scannet_baselines\QuadTreeAttention\FeatureMatching\configs\loftr\indoor\buggy_pos_enc\loftr_ds.py"", line 1, in <module>
+    from src.config.default import _CN as cfg
+ModuleNotFoundError: No module named 'src'"

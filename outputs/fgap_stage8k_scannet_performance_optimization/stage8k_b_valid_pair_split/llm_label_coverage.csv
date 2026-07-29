@@ -1,0 +1,10 @@
+pair_id,split,llm_label_available
+scene0711_00_frame-001680_scene0711_00_frame-001995_matches,tune,True
+scene0713_00_frame-001320_scene0713_00_frame-002025_matches,tune,True
+scene0722_00_frame-000045_scene0722_00_frame-000735_matches,tune,True
+scene0726_00_frame-000135_scene0726_00_frame-000210_matches,eval,False
+scene0738_00_frame-000885_scene0738_00_frame-001065_matches,eval,False
+scene0743_00_frame-000000_scene0743_00_frame-001275_matches,eval,False
+scene0752_00_frame-000075_scene0752_00_frame-001440_matches,eval,False
+scene0755_00_frame-000120_scene0755_00_frame-002055_matches,eval,False
+scene0758_00_frame-000165_scene0758_00_frame-000510_matches,eval,False

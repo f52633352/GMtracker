@@ -1,0 +1,2 @@
+checkpoint_found,checkpoint_downloaded,checkpoint_path,checkpoint_url,checkpoint_size_bytes,status,release_page_url
+True,False,external/threedmatch_baselines/checkpoints/geotransformer/geotransformer-3dmatch.pth.tar,,39433572,ALREADY_PRESENT,https://github.com/qinzheng93/GeoTransformer/releases

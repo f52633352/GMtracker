@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{3DMatch-mini 点云配准结果}
+\label{tab:3dmatch_mini_submission}
+\begin{tabular}{lccc}
+\toprule
+Method & Main Metric & Candidate Reduction & Runtime \\
+\midrule
+Full Matching & RR 0.2000 / RRE 30.5873 / RTE 0.6914 & 0.0000 & NA \\
+Random Top-$k$ & Ret. 0.0083 & 0.9892 & NA \\
+Affinity Top-$k$ & RR 0.4000 / RRE 16.0255 / RTE 0.3624 & 0.9879 & NA \\
+Sensitivity Top-$k$ & RR 0.4000 / RRE 14.3329 / RTE 0.3702 & 0.9862 & NA \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：受控子集实验；非全量 3DMatch 评测。RRE 单位为 degree，RTE 单位为 meter。}
+\end{table}

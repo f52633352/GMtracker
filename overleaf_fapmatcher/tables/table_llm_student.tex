@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Stage 7 LLM Teacher and Student Distillation controlled results.}
+\label{tab:llm_student}
+\begin{tabular}{lrrrr}
+\toprule
+Item / Method & Cases/Rows & Main Metric & Candidate Red. & Agreement \\
+\midrule
+LLM teacher parsed labels & 20 cases & parse success 1.0000 & NA & NA \\
+Node student & 256 node rows & ROC-AUC 0.7964 / F1 0.7294 & NA & NA \\
+Edge student & 848 edge rows & ROC-AUC 0.7238 / F1 0.0976 & NA & NA \\
+Strategy student & 20 graph rows & Acc. 0.3333 / macro-F1 0.2500 & NA & NA \\
+fgap\_no\_llm & 6 held-out cases & invariant 1.0000 & 0.4531 & 1.0000 \\
+llm\_hybrid & 6 held-out cases & invariant 1.0000 & 0.5807 & 1.0000 \\
+student\_probe\_selection & 6 held-out cases & invariant 1.0000 & 0.6589 & 1.0000 \\
+student\_candidate\_prior & 6 held-out cases & invariant 1.0000 & 0.6641 & 1.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

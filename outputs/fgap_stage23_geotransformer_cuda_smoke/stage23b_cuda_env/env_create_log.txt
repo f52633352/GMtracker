@@ -1,0 +1,3 @@
+CUDA environment creation skipped.
+Reason: BLOCKED_SYSTEM_COMPILER
+The official GeoTransformer extension uses torch CUDAExtension. On this machine the required system compiler/toolchain is not ready within the approved scope.

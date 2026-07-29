@@ -1,0 +1,2 @@
+- Run official CUDA/TrackEval routes only if stronger official benchmark claims are needed.
+- Otherwise proceed to patched freeze audit.

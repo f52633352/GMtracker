@@ -1,0 +1,85 @@
+\section{实验}
+
+本章汇总当前冻结版本中的实验结果。所有结果均来自已有输出文件，未运行新的实验。除非特别说明，实验均为 controlled internal evaluation 或 mini experiment，不是公开评测服务器提交，也不构成外部排行榜结论。
+
+\subsection{Experimental Setup}
+
+实验围绕 \FAP 的四类能力展开：第一，验证 sensitivity-guided candidate pruning 是否能降低候选规模；第二，验证 LLM Teacher 与 Student Distillation 是否能提供有用风险先验；第三，验证 edge forgetting 与 patch overlap correction 是否补充 node forgetting；第四，在 MOT、ScanNet-mini 与 3DMatch-mini 上检查不同任务形态下的可迁移性。
+
+冻结审计显示，Stage 7 已被纳入 final freeze v2：Stage 7A dry mode 生成 30 条 graph summaries 与 30 条 prompts；Stage 7A API smoke 生成 3 条 parsed predictions；Stage 7A budget teacher 生成 20 条 parsed predictions；Stage 7B 使用 20 个 teacher cases，构造 256 条 node rows 与 848 条 edge rows；Stage 7C/D 和 Stage 7E 均在 20 个 controlled MOT cases 上运行。审计未发现 API key 泄露或 prompt 中的 GT/baseline/metric leakage。
+
+\subsection{Datasets and Controlled Evaluation Protocol}
+
+MOT 实验使用 MOT17 controlled subsets。Stage 2H paper-aligned 输出覆盖 MOT17-02、MOT17-05、MOT17-09 与 MOT17-10 的 50-frame controlled setting；另有 completed-six controlled summary 用于候选压缩与稳定性描述。Stage 7 主要使用 MOT17-05、MOT17-09、MOT17-10 的小规模 graph cases。
+
+ScanNet-mini 实验使用 15 个 descriptor pair。该实验只评估 controlled descriptor matching，不代表完整 ScanNet benchmark。3DMatch-mini 实验检测到 8 个 scenes、433 个 \texttt{.ply} fragments，并构造 10 个 valid pairs，feature mode 为 \texttt{descriptor\_official\_3dmatch}。这些实验均用于内部方法分析。
+
+\subsection{Metrics}
+
+候选剪枝质量主要用 candidate reduction 衡量：
+\[
+R_{\mathrm{cand}}=1-\frac{|\Omega|}{n_s n_t}.
+\]
+当 component partition 可用时，还报告 component cost reduction。匹配一致性使用 assignment agreement with full 或 assignment agreement with frozen。MOT controlled evaluation 报告 MOTA、IDF1、IDs 等 motmetrics-style 指标；ScanNet-mini 报告 MatchPrecision、MatchingScore、match retention 与 match accuracy；3DMatch-mini 报告 RR、RRE、RTE、IR、FMR proxy、correspondence retention 与 match accuracy。所有 GT-related retention 只作为 post-hoc reporting，不用于剪枝和参数选择。
+
+\subsection{Baselines}
+
+主要比较对象包括：完整 Graph Matching baseline、non-LLM FGAP baseline、LLM-guided variants、student-guided variants、edge-only sensitivity、node-edge fusion、patch-corrected variants 以及 final calibrated edge+patch variant。Stage 2H 中冻结的强 non-LLM 策略为 \texttt{adaptive\_k\_affinity\_motion\_union}。Stage 7E 中的参数选择不使用 GT labels。
+
+\subsection{Synthetic Graph Matching Results}
+
+当前 freeze package 主要保留 MOT、ScanNet-mini、3DMatch-mini 与 Stage 7 controlled graph cases。若需要单独 synthetic graph matching 表格，当前输出中没有独立的 final synthetic table，因此本节不补造数值。后续写作可将 Stage 1/Stage 2 的内部 probing 结果作为补充材料整理，但本稿不在没有冻结表格的情况下填写 synthetic 指标。
+
+\subsection{MOT Controlled Results}
+
+表~\ref{tab:mot_controlled} 汇总 MOT controlled results。Paper-aligned frozen CSV 中，baseline overall MOTA 为 0.7330，IDF1 为 0.7797；FGAP adaptive union overall MOTA 为 0.7333，IDF1 为 0.7786。对应 sequence-level candidate reduction 在 MOT17-02、05、09、10 上分别为 0.5497、0.0493、0.1244、0.5969，overall 行中的 candidate reduction 为 NA，因此表中将 paper-aligned overall candidate reduction 记为 NA。
+
+用户冻结记录中还保留了 completed-six controlled summary：candidate reduction 为 0.4033，invariant pass rate 为 1.0000，repair rate 为 0，NaN/Inf 为 0；baseline MOTA/IDF1 为 0.7920/0.8065，FGAP MOTA/IDF1 为 0.7897/0.8088，switches 从 21 到 35。该结果应被描述为 controlled completed-six summary，而不是公开评测结论。MOT17-04 exact large run 曾因 runtime 被阻塞，因此不应把该部分写成完整全序列结论。
+
+\input{tables/table_mot_controlled}
+
+\subsection{LLM Teacher and Student Distillation}
+
+Stage 7A 证明 compact graph summary 可以被 LLM Teacher 用于风险先验生成。3-case smoke parse success rate 为 1.0000；20-case teacher set parse success rate 为 1.0000，实际 API cost 约为 \$0.0203。LLM prompt 仅包含 graph statistics，不包含 GT identity、GT match、baseline assignment 或 final metric。
+
+Stage 7B 将 teacher guidance 蒸馏到本地轻量 student。Node student 的 ROC-AUC 为 0.7964，F1 为 0.7294，precision 为 0.8378，recall 为 0.6458；Edge student 的 ROC-AUC 为 0.7238，但 F1 仅为 0.0976，主要受 label imbalance 与小 teacher set 限制；Strategy student accuracy 为 0.3333，macro-F1 为 0.2500。
+
+下游 held-out comparison 显示，student-guided pruning 可以在保持 assignment agreement 为 1.0000 的情况下提高 candidate reduction。student\_probe\_selection 为 0.6589，student\_candidate\_prior 为 0.6641，均高于 fgap\_no\_llm 的 0.4531。该结果说明 LLM/student branch 是有效的风险先验，但由于 teacher cases 只有 20 个，不能声称泛化已经充分验证。
+
+\input{tables/table_llm_student}
+
+\subsection{Edge Forgetting and Patch Ablation}
+
+Stage 7C/D/E 对 edge forgetting 与 patch overlap correction 进行 controlled ablation。Stage 7C/D 中，frozen\_fgap\_no\_llm candidate reduction 为 0.3796；edge\_only\_sensitivity 提升到 0.4370，且 assignment agreement 为 1.0000、invariant pass rate 为 1.0000、NaN/Inf 为 0/0。未校准的 node\_edge\_sensitivity 为 0.3713，说明简单融合会过度保守。
+
+Stage 7E 对 edge fusion 和 patch parameters 做 calibration。最佳 edge fusion 使用 $\beta_n=0.25$、$\beta_e=0.10$、top-$k$ mean incident edge aggregation 与 rank percentile normalization，candidate reduction 为 0.4238。最佳 edge+patch combined candidate reduction 为 0.4126，overlap reduction 为 0.0344，assignment agreement 仍为 1.0000。最终 calibrated edge+patch 方法优于 frozen FGAP，但低于 student-only pruning branches。因此，edge/patch 模块补强了原始方法设计，但当前最强剪枝仍来自 student prior。
+
+\input{tables/table_edge_patch}
+
+\subsection{ScanNet-mini Image Matching Results}
+
+ScanNet-mini descriptor experiments 使用 15 个 sample pairs。Stage 4D 中，sensitivity\_topk candidate reduction 为 0.9743，retention 为 0.2472，match accuracy 为 0.1092；affinity\_topk candidate reduction 为 0.9754，retention 为 0.2754，match accuracy 为 0.0823；random\_topk retention 仅为约 0.0122。Stage 4E 进一步包含 15 个 descriptor pairs、12 个 ablation cells、48 rows；sensitivity 在每个设置中均优于 random，candidate reduction 范围为 0.9278 到 0.9882，best sensitivity retention 为 0.4473，best sensitivity accuracy 为 0.2224。
+
+这些结果说明 sensitivity-guided pruning 在 image descriptor matching 中比随机剪枝更能保留有效匹配，但由于这是 ScanNet-mini controlled descriptor experiment，不应扩展为完整数据集结论。
+
+\input{tables/table_scannet_mini}
+
+\subsection{3DMatch-mini Point Cloud Registration Results}
+
+3DMatch-mini 输出显示，实验检测到 8 个 scenes 与 433 个 \texttt{.ply} fragments，并构造 10 个 valid pairs。在 correspondence-level 指标上，sensitivity\_topk candidate reduction 为 0.9862，retention 为 0.0683，match accuracy 为 0.0178；affinity\_topk candidate reduction 为 0.9879，retention 为 0.0633，match accuracy 为 0.0250；random\_topk retention 为 0.0083。
+
+在 registration-style 指标上，sensitivity\_topk 的 RRE 为 14.3329 度，RTE 为 0.3702 m，RR 为 0.4000；affinity\_topk 的 RRE 为 16.0255 度，RTE 为 0.3624 m，RR 为 0.4000；full\_matching 的 RRE 为 30.5873 度，RTE 为 0.6914 m，RR 为 0.2000。FMR 是 controlled proxy，不能等同于外部协议中的完整 FMR。
+
+\input{tables/table_3dmatch_mini}
+
+\subsection{Runtime and Scalability Analysis}
+
+Runtime profiling 表明，精确 forgetting 的主要瓶颈来自重复 GraphNet/CVXPY/SCS 调用。Stage 3C 中，exact no-cache 5 frames 运行 1128.3s；exact cache 10 frames 运行 2608.2s；budgeted cache 30 frames 运行 698.5s。模型缓存可以减少模型加载开销，但不能消除 solver bottleneck。因此，预算化 sensitivity、student risk prediction 和 candidate partition 是扩展到更大图的关键。
+
+\input{tables/table_runtime}
+
+\subsection{Limitations}
+
+本实验仍有若干限制。第一，MOT 结果是 controlled internal MOT-style evaluation，不是公开评测服务器结果，HOTA/MT/ML 在当前 evaluator 中不可用。第二，ScanNet 与 3DMatch 均为 mini experiments，而不是完整数据集评测。第三，Stage 7B 的 teacher cases 只有 20 个，edge student 和 strategy student 的性能仍弱。第四，Stage 7E 显示 edge+patch calibrated method 可以改善 frozen FGAP，但仍低于 student-only pruning variants。第五，精确 forgetting 的计算成本较高，真正的大图扩展仍依赖预算探测、student 近似与 component partition。
+
+因此，当前安全结论是：\FAP 在 controlled internal evaluations 中展示了基于遗忘敏感性的候选压缩、LLM/student 风险先验、edge forgetting 与 patch correction 的可行性；但不能将这些结果表述为公开评测、完整数据集或排行榜结论。

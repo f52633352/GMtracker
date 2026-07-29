@@ -1,0 +1,16 @@
+pair_order,pair_id,image0,image1,image0_path_exists,image1_path_exists,original_image0_size,original_image1_size,rot0,rot1,K0_available,K1_available,relative_pose_available,pose_direction_assumed,line_has_resize_metadata
+0,scene0711_00_frame-001680_scene0711_00_frame-001995_matches,scene0711_00_frame-001680.jpg,scene0711_00_frame-001995.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+1,scene0713_00_frame-001320_scene0713_00_frame-002025_matches,scene0713_00_frame-001320.jpg,scene0713_00_frame-002025.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+2,scene0721_00_frame-000375_scene0721_00_frame-002745_matches,scene0721_00_frame-000375.jpg,scene0721_00_frame-002745.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+3,scene0722_00_frame-000045_scene0722_00_frame-000735_matches,scene0722_00_frame-000045.jpg,scene0722_00_frame-000735.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+4,scene0726_00_frame-000135_scene0726_00_frame-000210_matches,scene0726_00_frame-000135.jpg,scene0726_00_frame-000210.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+5,scene0737_00_frame-000930_scene0737_00_frame-001095_matches,scene0737_00_frame-000930.jpg,scene0737_00_frame-001095.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+6,scene0738_00_frame-000885_scene0738_00_frame-001065_matches,scene0738_00_frame-000885.jpg,scene0738_00_frame-001065.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+7,scene0743_00_frame-000000_scene0743_00_frame-001275_matches,scene0743_00_frame-000000.jpg,scene0743_00_frame-001275.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+8,scene0744_00_frame-000585_scene0744_00_frame-002310_matches,scene0744_00_frame-000585.jpg,scene0744_00_frame-002310.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+9,scene0747_00_frame-000000_scene0747_00_frame-001530_matches,scene0747_00_frame-000000.jpg,scene0747_00_frame-001530.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+10,scene0752_00_frame-000075_scene0752_00_frame-001440_matches,scene0752_00_frame-000075.jpg,scene0752_00_frame-001440.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+11,scene0755_00_frame-000120_scene0755_00_frame-002055_matches,scene0755_00_frame-000120.jpg,scene0755_00_frame-002055.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+12,scene0758_00_frame-000165_scene0758_00_frame-000510_matches,scene0758_00_frame-000165.jpg,scene0758_00_frame-000510.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+13,scene0768_00_frame-001095_scene0768_00_frame-003435_matches,scene0768_00_frame-001095.jpg,scene0768_00_frame-003435.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False
+14,scene0806_00_frame-000225_scene0806_00_frame-001095_matches,scene0806_00_frame-000225.jpg,scene0806_00_frame-001095.jpg,True,True,1296x968,1296x968,0,0,True,True,True,T_0to1_from_pair_list,False

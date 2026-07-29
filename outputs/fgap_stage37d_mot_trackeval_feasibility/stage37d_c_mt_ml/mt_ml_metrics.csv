@@ -1,0 +1,16 @@
+method,sequence,gt_trajectories,MT,ML,PT,mean_coverage,iou_threshold
+baseline_full_gm_adapter,MOT17-02,25,15,5,5,0.6733447823494335,0.5
+baseline_full_gm_adapter,MOT17-05,11,4,2,5,0.592691225476848,0.5
+baseline_full_gm_adapter,MOT17-09,8,5,1,2,0.7659523809523809,0.5
+baseline_full_gm_adapter,MOT17-10,24,19,0,5,0.8941666666666667,0.5
+baseline_full_gm_adapter,OVERALL,68,43,8,17,0.7315387638613323,0.5
+Stage33A_FGAP_adaptive_k_affinity_motion_union,MOT17-02,25,15,5,5,0.6733447823494335,0.5
+Stage33A_FGAP_adaptive_k_affinity_motion_union,MOT17-05,11,4,2,5,0.592691225476848,0.5
+Stage33A_FGAP_adaptive_k_affinity_motion_union,MOT17-09,8,5,1,2,0.7659523809523809,0.5
+Stage33A_FGAP_adaptive_k_affinity_motion_union,MOT17-10,24,19,0,5,0.8941666666666667,0.5
+Stage33A_FGAP_adaptive_k_affinity_motion_union,OVERALL,68,43,8,17,0.7315387638613323,0.5
+Stage36B_38D_full_fidelity,MOT17-02,25,15,5,5,0.6733447823494335,0.5
+Stage36B_38D_full_fidelity,MOT17-05,11,4,2,5,0.592691225476848,0.5
+Stage36B_38D_full_fidelity,MOT17-09,8,5,1,2,0.7659523809523809,0.5
+Stage36B_38D_full_fidelity,MOT17-10,24,19,0,5,0.8941666666666667,0.5
+Stage36B_38D_full_fidelity,OVERALL,68,43,8,17,0.7315387638613323,0.5

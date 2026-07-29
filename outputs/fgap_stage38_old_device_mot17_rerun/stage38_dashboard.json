@@ -1,0 +1,16 @@
+{
+  "protected_source_diff": "CLEAN",
+  "old_device_runtime_ready": true,
+  "stage36b_rerun_success": false,
+  "stage37b_rerun_success": false,
+  "old_device_stage36b_metrics": {},
+  "old_device_stage37b_metrics": {},
+  "cross_device_comparison_status": "OLD_DEVICE_RERUN_BLOCKED",
+  "migration_caused_quality_drop": null,
+  "method_tradeoff_confirmed": false,
+  "blockers": [
+    "OLD_DEVICE_STAGE36B_RERUN_BLOCKED_RETAINED_ASSOCIATION_EMITTER_MISSING",
+    "OLD_DEVICE_STAGE37B_RERUN_BLOCKED_CALIBRATION_RUNNER_MISSING"
+  ],
+  "recommended_next_action": "Copy or recreate the Stage36B retained-association emitter/calibration code on the old device, then rerun Stage38."
+}

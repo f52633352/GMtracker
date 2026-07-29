@@ -1,0 +1,234 @@
+{
+  "command": "python experiments\\fgap_stage7\\run_stage7b_llm_distillation.py --mot_root D:\\coding\\C\\MOT17\\train --npy_root npytrain_gt --teacher_output_dir outputs\\fgap_stage7a_llm_guided_fgap_api_budget --api_key_file D:\\coding\\C\\api --llm_model gpt-4.1-mini --max_teacher_cases 20 --max_usd 3.00 --probe_budget_nodes 8 --student_model_type random_forest --eval_split case --output_dir outputs\\fgap_stage7b_llm_distillation",
+  "teacher_info": {
+    "ran_teacher": false,
+    "teacher_cases": 20,
+    "command": "python experiments\\fgap_stage7\\run_stage7a_llm_guided_fgap.py --mot_root D:\\coding\\C\\MOT17\\train --npy_root npytrain_gt --sequences MOT17-05 MOT17-09 MOT17-10 --max_frames 20 --llm_mode api --api_key_file D:\\coding\\C\\api --llm_model gpt-4.1-mini --max_cases 20 --max_usd 3.0 --max_output_tokens 500 --probe_budget_nodes 8 --methods fgap_no_llm llm_probe_selection llm_candidate_prior llm_strategy_gate llm_hybrid --output_dir outputs\\fgap_stage7a_llm_guided_fgap_api_budget",
+    "cost_summary": {
+      "api_cases_attempted": 20,
+      "api_cases_completed": 20,
+      "estimated_input_tokens": 24485.0,
+      "estimated_output_tokens": 10000.0,
+      "estimated_cost_usd": 0.025794,
+      "actual_prompt_tokens": 33209,
+      "actual_completion_tokens": 4376,
+      "actual_total_tokens": 37585,
+      "actual_cost_usd": 0.020285200000000003,
+      "models_used": [
+        "gpt-4.1-mini-2025-04-14"
+      ]
+    },
+    "parse_success_rate": 1.0
+  },
+  "dataset_summary": {
+    "cases": 20,
+    "node_rows": 256,
+    "positive_node_label_rate": 0.5625,
+    "edge_rows": 848,
+    "positive_edge_label_rate": 0.10495283018867925,
+    "strategy_label_distribution": {
+      "affinity_union": 18,
+      "adaptive_k": 1,
+      "motion_union": 1
+    },
+    "missing_feature_counts": {},
+    "teacher_output_dir": "outputs\\fgap_stage7a_llm_guided_fgap_api_budget"
+  },
+  "training_summary": {
+    "split_mode": "case_holdout_70_30",
+    "train_cases": [
+      "MOT17-05_frame2_n4_case0",
+      "MOT17-05_frame3_n5_case1",
+      "MOT17-05_frame4_n5_case2",
+      "MOT17-05_frame5_n5_case3",
+      "MOT17-05_frame6_n6_case4",
+      "MOT17-05_frame7_n6_case5",
+      "MOT17-05_frame8_n7_case6",
+      "MOT17-09_frame2_n6_case0",
+      "MOT17-09_frame3_n6_case1",
+      "MOT17-09_frame4_n6_case2",
+      "MOT17-09_frame5_n6_case3",
+      "MOT17-09_frame6_n6_case4",
+      "MOT17-09_frame7_n6_case5",
+      "MOT17-09_frame8_n6_case6"
+    ],
+    "val_cases": [
+      "MOT17-10_frame2_n8_case0",
+      "MOT17-10_frame3_n8_case1",
+      "MOT17-10_frame4_n8_case2",
+      "MOT17-10_frame5_n8_case3",
+      "MOT17-10_frame6_n8_case4",
+      "MOT17-10_frame7_n8_case5"
+    ],
+    "model_paths": {
+      "node": "outputs\\fgap_stage7b_llm_distillation\\models\\node_student.pkl",
+      "edge": "outputs\\fgap_stage7b_llm_distillation\\models\\edge_student.pkl",
+      "strategy": "outputs\\fgap_stage7b_llm_distillation\\models\\strategy_student.pkl"
+    },
+    "train_metrics": [
+      {
+        "status": "trained",
+        "train_rows": 160,
+        "task": "node",
+        "roc_auc": 0.96923828125,
+        "f1": 0.8961748633879781,
+        "precision": 0.9425287356321839,
+        "recall": 0.8541666666666666,
+        "positive_rate": 0.6
+      },
+      {
+        "status": "trained",
+        "train_rows": 464,
+        "task": "edge",
+        "roc_auc": 0.9219059405940594,
+        "f1": 0.6013071895424836,
+        "precision": 0.4946236559139785,
+        "recall": 0.7666666666666667,
+        "positive_rate": 0.12931034482758622
+      },
+      {
+        "task": "strategy",
+        "status": "trained",
+        "train_rows": 14,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    ],
+    "val_metrics": [
+      {
+        "status": "trained",
+        "val_rows": 96,
+        "task": "node",
+        "roc_auc": 0.7964409722222222,
+        "f1": 0.7294117647058823,
+        "precision": 0.8378378378378378,
+        "recall": 0.6458333333333334,
+        "positive_rate": 0.5
+      },
+      {
+        "status": "trained",
+        "val_rows": 384,
+        "task": "edge",
+        "roc_auc": 0.7237979601748423,
+        "f1": 0.0975609756097561,
+        "precision": 0.16666666666666666,
+        "recall": 0.06896551724137931,
+        "positive_rate": 0.07552083333333333
+      },
+      {
+        "task": "strategy",
+        "status": "trained",
+        "val_rows": 6,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.25
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "method": "fgap_no_llm",
+      "cases": 6,
+      "candidate_reduction": 0.453125,
+      "component_cost_reduction": 0.0,
+      "agreement_with_no_llm": 1.0,
+      "agreement_with_llm": 1.0,
+      "probe_count": 8.0,
+      "GraphNet/SCS_calls": "9.00/9.00",
+      "runtime_ms": 331.84783335309476,
+      "API_cost": 0.0,
+      "invariant_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "NaN/Inf": "0/0",
+      "notes": "controlled internal LLM-distillation experiment"
+    },
+    {
+      "method": "llm_hybrid",
+      "cases": 6,
+      "candidate_reduction": 0.5807291666666666,
+      "component_cost_reduction": 0.0,
+      "agreement_with_no_llm": 1.0,
+      "agreement_with_llm": 1.0,
+      "probe_count": 8.0,
+      "GraphNet/SCS_calls": "9.00/9.00",
+      "runtime_ms": 352.99165003622574,
+      "API_cost": "",
+      "invariant_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "NaN/Inf": "0/0",
+      "notes": "controlled internal LLM-distillation experiment"
+    },
+    {
+      "method": "student_probe_selection",
+      "cases": 6,
+      "candidate_reduction": 0.6588541666666666,
+      "component_cost_reduction": 0.0,
+      "agreement_with_no_llm": 1.0,
+      "agreement_with_llm": 1.0,
+      "probe_count": 8.0,
+      "GraphNet/SCS_calls": "9.00/9.00",
+      "runtime_ms": 342.4470833269879,
+      "API_cost": 0.0,
+      "invariant_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "NaN/Inf": "0/0",
+      "notes": "controlled internal LLM-distillation experiment"
+    },
+    {
+      "method": "student_candidate_prior",
+      "cases": 6,
+      "candidate_reduction": 0.6640625,
+      "component_cost_reduction": 0.0,
+      "agreement_with_no_llm": 1.0,
+      "agreement_with_llm": 1.0,
+      "probe_count": 8.0,
+      "GraphNet/SCS_calls": "9.00/9.00",
+      "runtime_ms": 1.2499666578757267,
+      "API_cost": 0.0,
+      "invariant_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "NaN/Inf": "0/0",
+      "notes": "controlled internal LLM-distillation experiment"
+    },
+    {
+      "method": "student_strategy_gate",
+      "cases": 6,
+      "candidate_reduction": 0.5364583333333334,
+      "component_cost_reduction": 0.0,
+      "agreement_with_no_llm": 1.0,
+      "agreement_with_llm": 1.0,
+      "probe_count": 8.0,
+      "GraphNet/SCS_calls": "9.00/9.00",
+      "runtime_ms": 1.0455166338942945,
+      "API_cost": 0.0,
+      "invariant_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "NaN/Inf": "0/0",
+      "notes": "controlled internal LLM-distillation experiment"
+    },
+    {
+      "method": "student_hybrid",
+      "cases": 6,
+      "candidate_reduction": 0.5286458333333334,
+      "component_cost_reduction": 0.0,
+      "agreement_with_no_llm": 1.0,
+      "agreement_with_llm": 1.0,
+      "probe_count": 8.0,
+      "GraphNet/SCS_calls": "9.00/9.00",
+      "runtime_ms": 0.9916833175035814,
+      "API_cost": 0.0,
+      "invariant_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "NaN/Inf": "0/0",
+      "notes": "controlled internal LLM-distillation experiment"
+    }
+  ],
+  "original_gmtracker_source_modified": false,
+  "api_key_private": true,
+  "caveat": "controlled internal LLM distillation experiment, not official benchmark"
+}

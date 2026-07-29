@@ -1,0 +1,25 @@
+{
+  "device": "cpu",
+  "model_loaded": true,
+  "checkpoint_keys": "epoch;iteration;model",
+  "missing_keys": "",
+  "unexpected_keys": "",
+  "adapter_info": {
+    "adapter": "GEOTRANSFORMER_CPU_SMOKE_ADAPTER",
+    "operators": [
+      "grid_subsampling",
+      "radius_neighbors"
+    ],
+    "notes": "Pure Python CPU smoke adapter injected via sys.modules; no upstream source files modified."
+  },
+  "cuda_patch": {
+    "patched": true,
+    "reason": "cpu_only_smoke",
+    "notes": "Patched torch.Tensor.cuda to no-op inside this process to bypass GeoTransformer hardcoded CPU->CUDA SVD calls."
+  },
+  "view_patch": {
+    "patched": true,
+    "reason": "torch_2_noncontiguous_view_compat",
+    "notes": "Patched torch.Tensor.view to fall back to reshape for CPU smoke only."
+  }
+}

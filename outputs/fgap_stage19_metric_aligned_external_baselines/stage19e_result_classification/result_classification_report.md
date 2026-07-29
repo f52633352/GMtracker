@@ -1,0 +1,4 @@
+# Result Classification
+
+- ScanNet: FAPMATCHER_EXTERNAL_BASELINE_INTEGRATION
+- 3DMatch: MINI_PROXY_ONLY

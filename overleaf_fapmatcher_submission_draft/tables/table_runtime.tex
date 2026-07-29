@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{遗忘敏感性估计的运行时间分析。}
+\label{tab:runtime_submission}
+\begin{tabular}{lrrl}
+\toprule
+设置 & Frames & Runtime (s) & 主要瓶颈 \\
+\midrule
+Exact no-cache & 5 & 1128.3 & repeated GraphNet/CVXPY/SCS calls \\
+Exact cache & 10 & 2608.2 & solver bottleneck remains \\
+Budgeted cache & 30 & 698.5 & fewer probe calls \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：缓存降低模型加载开销，但精确遗忘仍受重复求解器调用限制。}
+\end{table}

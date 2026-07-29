@@ -1,0 +1,27 @@
+step,importable,origin,returncode,detail
+initial_import,False,,0,
+pip_install_trackeval_target,False,,0,"7f_hota_attempt\vendor\trackeval_pip\packaging already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\packaging-26.2.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\PIL already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\pillow-12.3.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\pycocotools already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\pycocotools-2.0.11.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\pylab.py already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\pyparsing already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\pyparsing-3.3.2.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\python_dateutil-2.9.0.post0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\scipy already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\scipy-1.18.0-cp313-cp313-win_amd64.whl already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\scipy-1.18.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\scipy.libs already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\six-1.17.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\six.py already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\tabulate already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\tabulate-0.10.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\trackeval already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\trackeval-1.3.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\__pycache__ already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\bin already exists. Specify --upgrade to force replacement.
+WARNING: Target directory D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\share already exists. Specify --upgrade to force replacement.
+"
+post_pip_import,True,D:\coding\C\GMTracker\outputs\fgap_stage37f_hota_attempt\vendor\trackeval_pip\trackeval\__init__.py,0,

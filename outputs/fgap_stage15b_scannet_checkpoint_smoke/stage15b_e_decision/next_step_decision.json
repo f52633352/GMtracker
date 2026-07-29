@@ -1,0 +1,7 @@
+{
+  "decision_status": "DEPENDENCY_SETUP_REQUIRED",
+  "loftr_smoke_ready": false,
+  "quadtree_smoke_ready": false,
+  "dependency_setup_needed": true,
+  "next_recommended_action": "Install missing Python dependencies in an isolated environment, then rerun Stage 15B smoke."
+}

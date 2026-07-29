@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{3DMatch 点云配准主结果对比。}
+\label{tab:3dmatch_mini_submission}
+\begin{tabular}{lccc}
+\toprule
+Method & Main Metric & Candidate Reduction & Runtime \\
+\midrule
+Baseline-1 (original paper) & NA & NA & NA \\
+Baseline-2 (original paper) & NA & NA & NA \\
+Original Graph Matching Pipeline & RR 0.2000 / RRE 30.5873 / RTE 0.6914 & 0.0000 & NA \\
+Original FAPMatcher & RR 0.4000 / RRE 14.3329 / RTE 0.3702 & 0.9862 & NA \\
+Ours (Full FAPMatcher) & NA & NA & NA \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\footnotesize{注：Baseline-1/2 对应原论文已有对比方法；当前评估记录未提供可直接对应的数值，因此记为 NA。Ours 的完整 LLM/student/patch 分支当前未提供 3DMatch registration-style 结果，故不填数值。}
+\end{table}

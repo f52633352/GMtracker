@@ -1,0 +1,16 @@
+{
+  "matched_lines": {},
+  "metrics": {},
+  "missing_metrics": [
+    "PIR",
+    "FMR",
+    "IR",
+    "RR",
+    "mean_RRE",
+    "mean_RTE",
+    "median_RRE",
+    "median_RTE"
+  ],
+  "source_file": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage42b_linux_geotransformer_runtime_restore\\official_geotransformer_baseline\\raw_logs\\geotransformer_eval_lgr.log",
+  "status": "MISSING_EVAL_LGR_LOG"
+}

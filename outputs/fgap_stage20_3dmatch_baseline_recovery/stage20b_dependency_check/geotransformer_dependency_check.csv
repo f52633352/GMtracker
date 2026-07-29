@@ -1,0 +1,6 @@
+baseline,module,available,status,blocker_type
+GeoTransformer,torch,True,OK,
+GeoTransformer,numpy,True,OK,
+GeoTransformer,scipy,True,OK,
+GeoTransformer,sklearn,True,OK,
+GeoTransformer,open3d,False,ModuleNotFoundError: No module named 'open3d',BLOCKED_HEAVY_DEPENDENCY

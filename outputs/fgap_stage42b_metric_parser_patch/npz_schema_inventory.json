@@ -1,0 +1,23 @@
+{
+  "candidate_correspondence_keys": {
+    "corr_scores": [],
+    "estimated_transform": [],
+    "ground_truth_transform": [],
+    "overlap_or_pir_labels": [],
+    "ref_corr_indices": [],
+    "ref_points": [],
+    "scene_or_pair_id": [],
+    "src_corr_indices": [],
+    "src_points": []
+  },
+  "errors": [],
+  "geotransformer_root": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer",
+  "key_mapping_note": "Heuristic candidates are inventory only; key mapping remains unverified until confirmed against the official GeoTransformer schema.",
+  "key_mapping_verified": false,
+  "npz_files_found": 0,
+  "npz_files_sampled": 0,
+  "required_candidate_groups_present": false,
+  "samples": [],
+  "search_root": "D:\\coding\\C\\GMTracker\\external\\threedmatch_baselines\\GeoTransformer\\output\\geotransformer.3dmatch.stage4.gse.k3.max.oacl.stage2.sinkhorn\\features\\3DMatch",
+  "status": "NPZ_SCHEMA_NOT_AVAILABLE"
+}

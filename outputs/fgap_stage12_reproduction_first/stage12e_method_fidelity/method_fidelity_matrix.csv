@@ -1,0 +1,7 @@
+task,method,method_type,llm_teacher,student_importance,diffusion_node_forgetting,edge_forgetting,relaxed_or_valid_distribution_sensitivity,measured_sensitivity,sensitivity_partition,local_matching,patch_anchor_overlap_correction,forbidden_fallback_used,proxy_only,fidelity_status
+MOT17,baseline_full_gm_adapter,baseline,False,False,False,False,False,False,False,False,False,False,False,BASELINE_ONLY
+MOT17,adaptive_k_affinity_motion_union,fapmatcher,True,True,False,True,True,True,True,True,True,False,False,PARTIAL_FAPMATCHER
+ScanNet,SuperGlue-Sanity-RecoveredConvention,baseline,False,False,False,False,False,False,False,False,False,False,False,BASELINE_ONLY
+ScanNet,FAPMatcher-SG Anchor-Preserving,fapmatcher,True,True,True,True,True,True,True,True,True,False,False,FULL_FIDELITY_FAPMATCHER
+3DMatch,Full Matching mini baseline,baseline,False,False,False,False,False,False,False,False,False,False,False,BASELINE_ONLY
+3DMatch,FAPMatcher 3DMatch-mini proxy,fapmatcher,False,False,False,True,False,True,False,True,False,False,True,PROXY_FAPMATCHER

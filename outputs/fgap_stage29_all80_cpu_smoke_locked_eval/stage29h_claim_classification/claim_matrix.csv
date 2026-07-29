@@ -1,0 +1,7 @@
+claim,supported,reason
+official_geotransformer_benchmark,False,CPU-smoke adapter path only
+official_3dmatch_benchmark,False,CPU-smoke local recovered pairs only
+candidate_reduction,True,positive reduction from retained raw correspondence IDs
+llm_student_causal_effect,True,retained IDs differ from local proxy
+metric_improvement,True,fresh metrics compared against LOCAL_PROXY_ONLY
+claim_strength,STRONG_CPU_SMOKE,conservative CPU-smoke classification

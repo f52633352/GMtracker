@@ -1,0 +1,9 @@
+{
+  "command": "python experiments\\fgap_paper_metrics\\collect_paper_metric_tables.py --outputs_root outputs --superglue_root external\\SuperGluePretrainedNetwork --output_dir outputs\\fgap_paper_metric_aligned",
+  "original_gmtracker_source_files_modified": false,
+  "mot_rows": 10,
+  "scannet_rows": 48,
+  "threedmatch_rows": 4,
+  "output_dir": "outputs\\fgap_paper_metric_aligned",
+  "caveat": "small controlled subsets, not official benchmarks"
+}

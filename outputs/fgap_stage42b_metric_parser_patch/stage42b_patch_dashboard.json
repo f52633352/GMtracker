@@ -1,0 +1,36 @@
+{
+  "baseline_route_status": "UNKNOWN_OR_BLOCKED",
+  "blockers": [
+    "BLOCKED_OFFICIAL_EVAL_LGR_AGGREGATE_NOT_PARSED",
+    "BLOCKED_TEST_PY_FINAL_SUMMARY_NOT_PRESERVED",
+    "BLOCKED_NO_OFFICIAL_GEOTRANSFORMER_NPZ_FILES_FOUND",
+    "BLOCKED_NPZ_SCHEMA_NOT_INSPECTED",
+    "BLOCKED_STAGE42C_KEY_MAPPING_UNVERIFIED"
+  ],
+  "candidate_correspondence_keys": {
+    "corr_scores": [],
+    "estimated_transform": [],
+    "ground_truth_transform": [],
+    "overlap_or_pir_labels": [],
+    "ref_corr_indices": [],
+    "ref_points": [],
+    "scene_or_pair_id": [],
+    "src_corr_indices": [],
+    "src_points": []
+  },
+  "fixed_aggregate_metrics_available": false,
+  "key_mapping_verified": "no",
+  "npz_files_found": 0,
+  "old_parser_issue_detected": false,
+  "protected_source_diff_status": "CLEAN",
+  "readiness_report_requested": true,
+  "recommended_next_action": "Verify official NPZ key mapping against GeoTransformer output schema before computing FAPMatcher official metrics.",
+  "schema_inspected": false,
+  "source_paths": {
+    "eval_lgr_log": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage42b_linux_geotransformer_runtime_restore\\official_geotransformer_baseline\\raw_logs\\geotransformer_eval_lgr.log",
+    "stage42b_dir": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage42b_linux_geotransformer_runtime_restore",
+    "test_log": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage42b_linux_geotransformer_runtime_restore\\official_geotransformer_baseline\\raw_logs\\geotransformer_test.log"
+  },
+  "stage42c_ready": "no",
+  "test_summary_preserved": false
+}

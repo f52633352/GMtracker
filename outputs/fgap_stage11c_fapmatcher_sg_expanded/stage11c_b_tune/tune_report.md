@@ -1,0 +1,53 @@
+Selected AUC config:
+{
+  "config_id": 78,
+  "graph_type": "SG+spatial-neighborhood expansion",
+  "expansion_k": 4,
+  "candidate_reduction_target_expanded": 0.25,
+  "min_candidates_per_source": 1,
+  "minimum_preserved_sg_matches": "top75",
+  "sensitivity_keep_weight": 1.0,
+  "edge_sensitivity_weight": 1.0,
+  "patch_protect_weight": 0.25,
+  "overlap_penalty": 0.1,
+  "aggregation": "highest_corrected_score",
+  "num_pairs": 3,
+  "AUC@5": 21.675036192939164,
+  "AUC@10": 27.504184763136248,
+  "AUC@20": 46.524333172366624,
+  "P": 36.153705732018985,
+  "MS": 26.302083333333332,
+  "method": "cfg_78",
+  "Cand.Red.Full": 0.9750773111979166,
+  "Cand.Red.SGMatch": -10.667826086956522,
+  "Cand.Red.Expanded": 0.24200374549211492,
+  "mean_retained_matches": 91.33333333333333,
+  "mean_expanded_candidates": 538.6666666666666
+}
+
+Selected balanced config:
+{
+  "config_id": 78,
+  "graph_type": "SG+spatial-neighborhood expansion",
+  "expansion_k": 4,
+  "candidate_reduction_target_expanded": 0.25,
+  "min_candidates_per_source": 1,
+  "minimum_preserved_sg_matches": "top75",
+  "sensitivity_keep_weight": 1.0,
+  "edge_sensitivity_weight": 1.0,
+  "patch_protect_weight": 0.25,
+  "overlap_penalty": 0.1,
+  "aggregation": "highest_corrected_score",
+  "num_pairs": 3,
+  "AUC@5": 21.675036192939164,
+  "AUC@10": 27.504184763136248,
+  "AUC@20": 46.524333172366624,
+  "P": 36.153705732018985,
+  "MS": 26.302083333333332,
+  "method": "cfg_78",
+  "Cand.Red.Full": 0.9750773111979166,
+  "Cand.Red.SGMatch": -10.667826086956522,
+  "Cand.Red.Expanded": 0.24200374549211492,
+  "mean_retained_matches": 91.33333333333333,
+  "mean_expanded_candidates": 538.6666666666666
+}

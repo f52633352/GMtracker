@@ -1,0 +1,7 @@
+{
+  "matched_line": null,
+  "metrics": {},
+  "source_file": "D:\\coding\\C\\GMTracker\\outputs\\fgap_stage42b_linux_geotransformer_runtime_restore\\official_geotransformer_baseline\\raw_logs\\geotransformer_test.log",
+  "source_kind": "test_py_pair_generation_summary",
+  "status": "MISSING_TEST_PY_LOG"
+}

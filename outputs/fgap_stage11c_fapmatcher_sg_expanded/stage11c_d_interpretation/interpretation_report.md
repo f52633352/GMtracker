@@ -1,0 +1,6 @@
+- expanded_graph_used: True (FAPMatcher-SG-Expanded-AUC)
+- candidate_reduction_relative_to_expanded_graph_nonzero: True (0.24682898134559292)
+- beats_confidence_top_p: False (24.780790940885627 vs 37.65994197278385)
+- beats_descriptor_top_p: False (24.780790940885627 vs 44.87198496489413)
+- beats_sg_matches_only: True (24.780790940885627 vs 59.28133286394532)
+- beats_superglue: True (24.780790940885627 vs 59.28133286394532)

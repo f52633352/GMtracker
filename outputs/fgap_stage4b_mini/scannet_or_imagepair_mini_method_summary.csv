@@ -1,0 +1,5 @@
+method,k,feature_mode,sensitivity_mode,pairs,mean_candidate_reduction,mean_gt_retention,mean_match_accuracy,mean_precision_at_matched,mean_assignment_agreement_with_full,nan_count,inf_count
+affinity_topk,2,coordinate_feature_fallback,affinity_topk,20,0.9771697998046875,0.9985294117647058,0.5949636103543463,0.22937851226310374,0.08518691841388361,0,0
+full_matching,0,coordinate_feature_fallback,exact_full,20,0.0,1.0,0.13647875907941784,0.0390625,1.0,0,0
+random_topk,2,coordinate_feature_fallback,random_topk,20,0.978485107421875,0.018432378397123923,0.013248993104624383,0.003927976971628546,0.004347246373310576,0,0
+sensitivity_topk,2,coordinate_feature_fallback,approx_budgeted_sensitivity,20,0.97274169921875,0.8172441117019187,0.48415794494302034,0.19644526183720948,0.07421652821370003,0,0

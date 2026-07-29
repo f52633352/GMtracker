@@ -1,0 +1,2 @@
+selected_pair_count,successful_pair_count,raw_serialization,stable_ids,fresh_metrics,retained_ids,candidate_reduction,expansion_to_80_ready,blockers
+20,20,True,True,True,True,0.6000010633390768,True,

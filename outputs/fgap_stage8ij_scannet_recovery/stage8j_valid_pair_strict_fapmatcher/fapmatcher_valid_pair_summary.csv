@@ -1,0 +1,2 @@
+num_pairs,AUC@5,AUC@10,AUC@20,P,MS,method,Cand.Red.,local_graphnet_success_rate,aggregation_success_rate,low_minus_high_cut_rate
+3,0.0,0.0,0.0,30.208333333333332,30.208333333333332,FAPMatcher,0.875,1.0,1.0,0.01191427474331952

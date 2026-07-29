@@ -1,0 +1,3 @@
+tune_pairs: ['scene0711_00_frame-001680_scene0711_00_frame-001995_matches', 'scene0713_00_frame-001320_scene0713_00_frame-002025_matches', 'scene0722_00_frame-000045_scene0722_00_frame-000735_matches']
+eval_pairs: ['scene0726_00_frame-000135_scene0726_00_frame-000210_matches', 'scene0738_00_frame-000885_scene0738_00_frame-001065_matches', 'scene0743_00_frame-000000_scene0743_00_frame-001275_matches', 'scene0752_00_frame-000075_scene0752_00_frame-001440_matches', 'scene0755_00_frame-000120_scene0755_00_frame-002055_matches', 'scene0758_00_frame-000165_scene0758_00_frame-000510_matches']
+No additional LLM calls used; eval labels are not required for tune-trained Student inference.

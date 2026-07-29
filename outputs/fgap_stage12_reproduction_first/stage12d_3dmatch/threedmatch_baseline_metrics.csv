@@ -1,0 +1,2 @@
+method,result_type,num_pairs,PIR,PIR_proxy,FMR,IR,RR,RRE,RTE,CandidateReduction,Retention,metric_status,metric_notes
+Full Matching mini baseline,MINI_PROXY_ONLY,10.0,NA,0.0032379150390625,0.0,0.012109375,0.2,30.587347999145173,0.6913935064819187,0.0,1.0,ok,"controlled 3DMatch-mini; PIR exact unavailable, PIR_proxy reported; SVD registration no RANSAC"

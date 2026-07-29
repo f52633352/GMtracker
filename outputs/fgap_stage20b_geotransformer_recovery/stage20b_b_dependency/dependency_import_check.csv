@@ -1,0 +1,10 @@
+module,available,version,status,blocker
+open3d,False,,ModuleNotFoundError: No module named 'open3d',MISSING_DEPENDENCY
+torch,True,2.11.0+cpu,OK,
+numpy,True,2.1.3,OK,
+scipy,True,1.15.3,OK,
+sklearn,True,1.6.1,OK,
+yaml,True,6.0.2,OK,
+easydict,True,,OK,
+einops,True,0.3.0,OK,
+tqdm,True,4.67.1,OK,

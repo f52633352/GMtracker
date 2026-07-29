@@ -1,0 +1,10 @@
+- status: GEOTRANSFORMER_CODE_FOUND_NO_CHECKPOINT
+- local_hit_count: 181
+- geotransformer_code_ready: True
+- checkpoint_found: False
+- official_eval_found: False
+- exact_pir_labels_found: False
+- minimal_smoke_ready: False
+- checkpoint_needed: True
+- checkpoint_approval_needed: True
+- dataset_approval_needed: True
